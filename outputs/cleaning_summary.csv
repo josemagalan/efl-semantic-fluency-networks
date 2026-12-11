@@ -1,0 +1,9 @@
+item,value
+tokens_original,9070
+repetition_tokens_removed,26
+intrusion_flags_dropped,14
+tokens_clean,9030
+tasks,724
+types_flag_vegetable_in_fruits,52
+types_flag_manual,11
+types_flag_not_in_category_norms,293

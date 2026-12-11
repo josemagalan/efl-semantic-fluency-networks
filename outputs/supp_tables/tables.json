@@ -1,0 +1,1991 @@
+{
+ "S1": {
+  "title": "Lexical norms: sources, scales and assignment to responses.",
+  "cols": [
+   "Property",
+   "Coding",
+   "Source",
+   "Reference population",
+   "Scale",
+   "Spanish responses",
+   "English responses"
+  ],
+  "rows": [
+   [
+    "AoA",
+    "primary",
+    "Alonso et al. (2015)",
+    "Spanish adults (subjective AoA estimates)",
+    "years",
+    "direct",
+    "via Spanish translation equivalent"
+   ],
+   [
+    "Frequency",
+    "primary",
+    "SUBTLEX-ESP (Cuetos et al., 2011), via Alonso et al. (2015) file",
+    "Spanish film subtitles",
+    "log10 frequency",
+    "direct",
+    "via Spanish translation equivalent"
+   ],
+   [
+    "Familiarity",
+    "primary",
+    "Moreno-Martínez et al. (2014)",
+    "Spanish adults",
+    "1–5 rating",
+    "direct",
+    "via Spanish translation equivalent"
+   ],
+   [
+    "Typicality",
+    "primary",
+    "Moreno-Martínez et al. (2014)",
+    "Spanish adults",
+    "1–5 rating",
+    "direct",
+    "via Spanish translation equivalent"
+   ],
+   [
+    "AoA",
+    "S1",
+    "Moreno-Martínez et al. (2014)",
+    "Spanish adults",
+    "1–7 rating",
+    "direct",
+    "via Spanish translation equivalent"
+   ],
+   [
+    "AoA",
+    "S2",
+    "Alonso et al. (2015) / Scott et al. (2019, Glasgow Norms)",
+    "Spanish adults / British adults",
+    "z within full norm",
+    "direct (Alonso)",
+    "direct (Glasgow)"
+   ]
+  ]
+ },
+ "S2": {
+  "title": "Proportion of response tokens with a value for each norm, by language and category.",
+  "cols": [
+   "Language",
+   "Category",
+   "Tokens",
+   "Mapped to concept",
+   "AoA",
+   "Frequency",
+   "Familiarity / typicality",
+   "AoA S1",
+   "AoA S2"
+  ],
+  "rows": [
+   [
+    "Spanish",
+    "Animals",
+    "1595",
+    "1.00",
+    "0.91",
+    "0.90",
+    "0.73",
+    "0.73",
+    "0.91"
+   ],
+   [
+    "Spanish",
+    "Body parts",
+    "1525",
+    "1.00",
+    "0.95",
+    "0.94",
+    "0.88",
+    "0.88",
+    "0.95"
+   ],
+   [
+    "Spanish",
+    "Fruits & vegetables",
+    "1263",
+    "1.00",
+    "0.83",
+    "0.83",
+    "0.91",
+    "0.91",
+    "0.83"
+   ],
+   [
+    "Spanish",
+    "Clothing",
+    "1260",
+    "1.00",
+    "0.87",
+    "0.79",
+    "0.71",
+    "0.71",
+    "0.87"
+   ],
+   [
+    "English",
+    "Animals",
+    "953",
+    "1.00",
+    "0.97",
+    "0.97",
+    "0.83",
+    "0.83",
+    "0.97"
+   ],
+   [
+    "English",
+    "Body parts",
+    "1019",
+    "0.99",
+    "0.99",
+    "0.99",
+    "0.98",
+    "0.98",
+    "0.91"
+   ],
+   [
+    "English",
+    "Fruits & vegetables",
+    "665",
+    "0.99",
+    "0.95",
+    "0.95",
+    "0.95",
+    "0.95",
+    "0.91"
+   ],
+   [
+    "English",
+    "Clothing",
+    "790",
+    "1.00",
+    "0.99",
+    "0.97",
+    "0.82",
+    "0.82",
+    "0.80"
+   ],
+   [
+    "Spanish",
+    "All",
+    "5643",
+    "1.00",
+    "0.89",
+    "0.87",
+    "0.81",
+    "0.81",
+    "0.89"
+   ],
+   [
+    "English",
+    "All",
+    "3427",
+    "1.00",
+    "0.98",
+    "0.97",
+    "0.90",
+    "0.90",
+    "0.90"
+   ]
+  ]
+ },
+ "S3": {
+  "title": "Corpus preparation.",
+  "cols": [
+   "Item",
+   "Value"
+  ],
+  "rows": [
+   [
+    "Written responses transcribed",
+    "9,070"
+   ],
+   [
+    "Within-task repetitions removed",
+    "26"
+   ],
+   [
+    "Responses excluded as non-members or non-words (English)",
+    "14"
+   ],
+   [
+    "Valid responses analysed",
+    "9,030"
+   ],
+   [
+    "Task sequences (child × language × category)",
+    "724"
+   ],
+   [
+    "Vegetables among fruits-and-vegetables responses, Spanish",
+    "34%"
+   ],
+   [
+    "Vegetables among fruits-and-vegetables responses, English",
+    "33%"
+   ]
+  ]
+ },
+ "S4": {
+  "title": "Mixed-effects model of the number of valid responses per task (Gaussian, REML; random intercept for child). Reference levels: Spanish, Grade 4, animals, girl.",
+  "cols": [
+   "Term",
+   "Estimate",
+   "SE",
+   "95% CI",
+   "p"
+  ],
+  "rows": [
+   [
+    "(Intercept)",
+    "15.50",
+    "0.54",
+    "[14.44, 16.55]",
+    "< .001"
+   ],
+   [
+    "Language [English]",
+    "-4.84",
+    "0.62",
+    "[-6.06, -3.63]",
+    "< .001"
+   ],
+   [
+    "Grade 5",
+    "1.50",
+    "0.55",
+    "[0.43, 2.57]",
+    ".006"
+   ],
+   [
+    "Grade 6",
+    "5.45",
+    "0.56",
+    "[4.36, 6.55]",
+    "< .001"
+   ],
+   [
+    "Category [body parts]",
+    "-0.51",
+    "0.53",
+    "[-1.55, 0.53]",
+    ".335"
+   ],
+   [
+    "Category [fruits & veg.]",
+    "-3.70",
+    "0.41",
+    "[-4.49, -2.90]",
+    "< .001"
+   ],
+   [
+    "Category [clothing]",
+    "-3.42",
+    "0.53",
+    "[-4.46, -2.38]",
+    "< .001"
+   ],
+   [
+    "Sex [boy]",
+    "-1.49",
+    "0.40",
+    "[-2.27, -0.71]",
+    "< .001"
+   ],
+   [
+    "Language [English] × Grade 5",
+    "-1.23",
+    "0.51",
+    "[-2.23, -0.22]",
+    ".017"
+   ],
+   [
+    "Language [English] × Grade 6",
+    "-3.34",
+    "0.52",
+    "[-4.35, -2.32]",
+    "< .001"
+   ],
+   [
+    "Language [English] × Category [body parts]",
+    "0.88",
+    "0.89",
+    "[-0.87, 2.63]",
+    ".323"
+   ],
+   [
+    "Language [English] × Category [fruits & veg.]",
+    "0.23",
+    "0.58",
+    "[-0.91, 1.37]",
+    ".688"
+   ],
+   [
+    "Language [English] × Category [clothing]",
+    "1.61",
+    "0.89",
+    "[-0.14, 3.36]",
+    ".072"
+   ],
+   [
+    "SD child intercept",
+    "2.31",
+    "—",
+    "",
+    ""
+   ],
+   [
+    "SD residual",
+    "2.76",
+    "—",
+    "",
+    ""
+   ]
+  ]
+ },
+ "S5": {
+  "title": "Spanish − English difference in valid responses (estimated marginal means from Table S4). Adding the language × grade × category interaction improved fit, χ²(12) = 81.0, p < .001.",
+  "cols": [
+   "By",
+   "Level",
+   "Difference",
+   "SE",
+   "95% CI",
+   "z",
+   "p"
+  ],
+  "rows": [
+   [
+    "Grade",
+    "4",
+    "4.16",
+    "0.38",
+    "[3.42, 4.90]",
+    "11.04",
+    "< .001"
+   ],
+   [
+    "Grade",
+    "5",
+    "5.39",
+    "0.35",
+    "[4.71, 6.07]",
+    "15.48",
+    "< .001"
+   ],
+   [
+    "Grade",
+    "6",
+    "7.50",
+    "0.35",
+    "[6.81, 8.19]",
+    "21.23",
+    "< .001"
+   ],
+   [
+    "Category",
+    "Animals",
+    "6.36",
+    "0.53",
+    "[5.32, 7.41]",
+    "11.95",
+    "< .001"
+   ],
+   [
+    "Category",
+    "Body parts",
+    "5.48",
+    "0.53",
+    "[4.44, 6.53]",
+    "10.31",
+    "< .001"
+   ],
+   [
+    "Category",
+    "Fruits & vegetables",
+    "6.13",
+    "0.53",
+    "[5.09, 7.17]",
+    "11.56",
+    "< .001"
+   ],
+   [
+    "Category",
+    "Clothing",
+    "4.75",
+    "0.54",
+    "[3.70, 5.81]",
+    "8.86",
+    "< .001"
+   ]
+  ]
+ },
+ "S6": {
+  "title": "Individual variation: children who completed tasks in both languages (mean Spanish minus mean English valid responses per child).",
+  "cols": [
+   "Grade",
+   "Children",
+   "Mean difference",
+   "SD",
+   "Range",
+   "Spanish > English",
+   "SD Spanish",
+   "SD English"
+  ],
+  "rows": [
+   [
+    "4",
+    "55",
+    "4.30",
+    "2.99",
+    "-3.5 to 11.0",
+    "93%",
+    "3.08",
+    "2.83"
+   ],
+   [
+    "5",
+    "65",
+    "5.32",
+    "2.95",
+    "-1.5 to 17.0",
+    "95%",
+    "3.34",
+    "2.84"
+   ],
+   [
+    "6",
+    "61",
+    "7.50",
+    "3.26",
+    "0.0 to 16.5",
+    "98%",
+    "3.57",
+    "3.26"
+   ]
+  ]
+ },
+ "S7": {
+  "title": "Spanish − English difference in the serial-position slope of age of acquisition (per 10 positions), by grade, for the primary coding, the two sensitivity codings and the coding used in the original submission. ‘All’: difference averaged over grades; the language × grade × position terms were not significant (Table S8). Models as in Table S8; positive values = steeper increase in Spanish.",
+  "cols": [
+   "Outcome",
+   "Coding",
+   "Grade",
+   "Difference",
+   "SE",
+   "z",
+   "p"
+  ],
+  "rows": [
+   [
+    "AoA (Alonso, years)",
+    "Primary",
+    "4",
+    "0.218",
+    "0.144",
+    "1.52",
+    ".129"
+   ],
+   [
+    "AoA (Alonso, years)",
+    "Primary",
+    "5",
+    "0.356",
+    "0.121",
+    "2.94",
+    ".003"
+   ],
+   [
+    "AoA (Alonso, years)",
+    "Primary",
+    "6",
+    "0.158",
+    "0.096",
+    "1.65",
+    ".099"
+   ],
+   [
+    "AoA (Alonso, years)",
+    "Primary",
+    "All",
+    "0.244",
+    "0.071",
+    "3.44",
+    "< .001"
+   ],
+   [
+    "AoA (Moreno, 1-7)",
+    "Sensitivity S1",
+    "4",
+    "0.105",
+    "0.080",
+    "1.32",
+    ".188"
+   ],
+   [
+    "AoA (Moreno, 1-7)",
+    "Sensitivity S1",
+    "5",
+    "0.159",
+    "0.069",
+    "2.32",
+    ".020"
+   ],
+   [
+    "AoA (Moreno, 1-7)",
+    "Sensitivity S1",
+    "6",
+    "0.099",
+    "0.055",
+    "1.79",
+    ".074"
+   ],
+   [
+    "AoA (Moreno, 1-7)",
+    "Sensitivity S1",
+    "All",
+    "0.121",
+    "0.040",
+    "3.02",
+    ".003"
+   ],
+   [
+    "AoA (native norms, z)",
+    "Sensitivity S2",
+    "4",
+    "0.153",
+    "0.070",
+    "2.19",
+    ".029"
+   ],
+   [
+    "AoA (native norms, z)",
+    "Sensitivity S2",
+    "5",
+    "0.200",
+    "0.057",
+    "3.53",
+    "< .001"
+   ],
+   [
+    "AoA (native norms, z)",
+    "Sensitivity S2",
+    "6",
+    "0.114",
+    "0.046",
+    "2.51",
+    ".012"
+   ],
+   [
+    "AoA (native norms, z)",
+    "Sensitivity S2",
+    "All",
+    "0.156",
+    "0.034",
+    "4.59",
+    "< .001"
+   ],
+   [
+    "AoA as submitted (mixed scales)",
+    "As submitted (mixed scales)",
+    "4",
+    "0.568",
+    "0.190",
+    "2.99",
+    ".003"
+   ],
+   [
+    "AoA as submitted (mixed scales)",
+    "As submitted (mixed scales)",
+    "5",
+    "0.426",
+    "0.159",
+    "2.69",
+    ".007"
+   ],
+   [
+    "AoA as submitted (mixed scales)",
+    "As submitted (mixed scales)",
+    "6",
+    "-0.026",
+    "0.126",
+    "-0.21",
+    ".835"
+   ],
+   [
+    "AoA as submitted (mixed scales)",
+    "As submitted (mixed scales)",
+    "All",
+    "0.323",
+    "0.093",
+    "3.46",
+    "< .001"
+   ]
+  ]
+ },
+ "S8": {
+  "title": "Mixed-effects model of age of acquisition (Alonso et al., 2015, years; concept level) by serial position (responses 1–30). A random slope for serial position was tried and dropped because the fit was singular.",
+  "cols": [
+   "Term",
+   "Estimate",
+   "SE",
+   "95% CI",
+   "p"
+  ],
+  "rows": [
+   [
+    "(Intercept)",
+    "3.332",
+    "0.075",
+    "[3.186, 3.479]",
+    "< .001"
+   ],
+   [
+    "Language [English]",
+    "-0.164",
+    "0.113",
+    "[-0.386, 0.059]",
+    ".149"
+   ],
+   [
+    "Grade 5",
+    "-0.238",
+    "0.088",
+    "[-0.410, -0.065]",
+    ".007"
+   ],
+   [
+    "Grade 6",
+    "0.006",
+    "0.086",
+    "[-0.164, 0.175]",
+    ".945"
+   ],
+   [
+    "Serial position (/10)",
+    "0.734",
+    "0.076",
+    "[0.585, 0.883]",
+    "< .001"
+   ],
+   [
+    "Category [body parts]",
+    "-0.205",
+    "0.049",
+    "[-0.301, -0.110]",
+    "< .001"
+   ],
+   [
+    "Category [fruits & veg.]",
+    "0.484",
+    "0.052",
+    "[0.382, 0.585]",
+    "< .001"
+   ],
+   [
+    "Category [clothing]",
+    "0.481",
+    "0.053",
+    "[0.378, 0.584]",
+    "< .001"
+   ],
+   [
+    "Sex [boy]",
+    "0.065",
+    "0.031",
+    "[0.005, 0.125]",
+    ".033"
+   ],
+   [
+    "Language [English] × Grade 5",
+    "0.227",
+    "0.136",
+    "[-0.040, 0.494]",
+    ".096"
+   ],
+   [
+    "Language [English] × Grade 6",
+    "-0.080",
+    "0.133",
+    "[-0.340, 0.180]",
+    ".548"
+   ],
+   [
+    "Language [English] × Serial position (/10)",
+    "-0.218",
+    "0.144",
+    "[-0.499, 0.064]",
+    ".130"
+   ],
+   [
+    "Grade 5 × Serial position (/10)",
+    "0.024",
+    "0.097",
+    "[-0.165, 0.214]",
+    ".802"
+   ],
+   [
+    "Grade 6 × Serial position (/10)",
+    "-0.044",
+    "0.089",
+    "[-0.219, 0.131]",
+    ".621"
+   ],
+   [
+    "Language [English] × Category [body parts]",
+    "-0.321",
+    "0.078",
+    "[-0.475, -0.168]",
+    "< .001"
+   ],
+   [
+    "Language [English] × Category [fruits & veg.]",
+    "-0.163",
+    "0.084",
+    "[-0.328, 0.003]",
+    ".054"
+   ],
+   [
+    "Language [English] × Category [clothing]",
+    "0.096",
+    "0.084",
+    "[-0.069, 0.262]",
+    ".253"
+   ],
+   [
+    "Language [English] × Grade 5 × Serial position (/10)",
+    "-0.139",
+    "0.187",
+    "[-0.505, 0.228]",
+    ".459"
+   ],
+   [
+    "Language [English] × Grade 6 × Serial position (/10)",
+    "0.059",
+    "0.172",
+    "[-0.278, 0.397]",
+    ".730"
+   ],
+   [
+    "SD child intercept",
+    "0.079",
+    "",
+    "",
+    ""
+   ],
+   [
+    "SD residual",
+    "1.262",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ "S9": {
+  "title": "Spanish − English differences in lexical properties of the words produced. A: response tokens, random intercept for child; B: one value per word type × grade × category (linear model). Both include language × grade and language × category.",
+  "cols": [
+   "Property",
+   "Specification",
+   "Difference",
+   "SE",
+   "p"
+  ],
+  "rows": [
+   [
+    "AoA (Alonso, years)",
+    "A",
+    "0.366",
+    "0.030",
+    "< .001"
+   ],
+   [
+    "AoA (Alonso, years)",
+    "B",
+    "0.956",
+    "0.103",
+    "< .001"
+   ],
+   [
+    "AoA S1 (Moreno, 1–7)",
+    "A",
+    "0.215",
+    "0.017",
+    "< .001"
+   ],
+   [
+    "AoA S1 (Moreno, 1–7)",
+    "B",
+    "0.463",
+    "0.059",
+    "< .001"
+   ],
+   [
+    "AoA S2 (native norms, z)",
+    "A",
+    "0.137",
+    "0.014",
+    "< .001"
+   ],
+   [
+    "AoA S2 (native norms, z)",
+    "B",
+    "0.505",
+    "0.050",
+    "< .001"
+   ],
+   [
+    "Familiarity (Moreno)",
+    "A",
+    "-0.095",
+    "0.011",
+    "< .001"
+   ],
+   [
+    "Familiarity (Moreno)",
+    "B",
+    "-0.228",
+    "0.037",
+    "< .001"
+   ],
+   [
+    "Frequency (SUBTLEX-ESP, log)",
+    "A",
+    "-0.097",
+    "0.013",
+    "< .001"
+   ],
+   [
+    "Frequency (SUBTLEX-ESP, log)",
+    "B",
+    "-0.258",
+    "0.041",
+    "< .001"
+   ],
+   [
+    "Typicality (Moreno)",
+    "A",
+    "-0.069",
+    "0.011",
+    "< .001"
+   ],
+   [
+    "Typicality (Moreno)",
+    "B",
+    "-0.224",
+    "0.038",
+    "< .001"
+   ]
+  ]
+ },
+ "S10": {
+  "title": "Network metrics observed and after equating data volume (1,000 resamples per grade × category). Means over the 12 grade × category networks; interval = 2.5th–97.5th percentile of the mean difference across resamples.",
+  "cols": [
+   "Metric",
+   "Condition",
+   "Spanish",
+   "English",
+   "Difference [range]",
+   "Cells Spanish > English (of 12)"
+  ],
+  "rows": [
+   [
+    "Nodes",
+    "Observed",
+    "87.917",
+    "38.833",
+    "",
+    ""
+   ],
+   [
+    "Nodes",
+    "Transition-matched",
+    "79.710",
+    "38.833",
+    "40.876 [39.417, 42.250]",
+    "12"
+   ],
+   [
+    "Nodes",
+    "Child-matched",
+    "86.269",
+    "38.774",
+    "47.495 [46.667, 48.250]",
+    "12"
+   ],
+   [
+    "Edges",
+    "Observed",
+    "295.167",
+    "144.833",
+    "",
+    ""
+   ],
+   [
+    "Edges",
+    "Transition-matched",
+    "188.052",
+    "144.833",
+    "43.218 [40.665, 45.917]",
+    "12"
+   ],
+   [
+    "Edges",
+    "Child-matched",
+    "283.452",
+    "144.225",
+    "139.227 [137.167, 141.417]",
+    "12"
+   ],
+   [
+    "Density",
+    "Observed",
+    "0.088",
+    "0.222",
+    "",
+    ""
+   ],
+   [
+    "Density",
+    "Transition-matched",
+    "0.069",
+    "0.222",
+    "-0.153 [-0.156, -0.151]",
+    "0"
+   ],
+   [
+    "Density",
+    "Child-matched",
+    "0.088",
+    "0.222",
+    "-0.134 [-0.137, -0.132]",
+    "0"
+   ],
+   [
+    "Local clustering",
+    "Observed",
+    "0.274",
+    "0.456",
+    "",
+    ""
+   ],
+   [
+    "Local clustering",
+    "Transition-matched",
+    "0.209",
+    "0.456",
+    "-0.247 [-0.265, -0.228]",
+    "0"
+   ],
+   [
+    "Local clustering",
+    "Child-matched",
+    "0.269",
+    "0.454",
+    "-0.186 [-0.194, -0.178]",
+    "0.2"
+   ],
+   [
+    "Modularity (Louvain)",
+    "Observed",
+    "0.339",
+    "0.240",
+    "",
+    ""
+   ],
+   [
+    "Modularity (Louvain)",
+    "Transition-matched",
+    "0.401",
+    "0.239",
+    "0.161 [0.152, 0.171]",
+    "12"
+   ],
+   [
+    "Modularity (Louvain)",
+    "Child-matched",
+    "0.342",
+    "0.240",
+    "0.102 [0.098, 0.107]",
+    "12"
+   ]
+  ]
+ },
+ "S11": {
+  "title": "Networks restricted to an identical node set: the Spanish concepts produced in both languages in each grade × category (English words mapped to their Spanish concept). Paired Wilcoxon signed-rank tests over the 12 grade × category cells.",
+  "cols": [
+   "Metric",
+   "Spanish",
+   "English",
+   "Cells Spanish > English",
+   "p"
+  ],
+  "rows": [
+   [
+    "Nodes (identical)",
+    "31.8",
+    "31.8",
+    "—",
+    "—"
+   ],
+   [
+    "Edges",
+    "125.7",
+    "123.8",
+    "7",
+    ".663"
+   ],
+   [
+    "Density",
+    "0.293",
+    "0.281",
+    "7",
+    ".424"
+   ],
+   [
+    "Local clustering",
+    "0.475",
+    "0.491",
+    "5",
+    ".569"
+   ],
+   [
+    "Average shortest path",
+    "2.248",
+    "2.331",
+    "4",
+    ".380"
+   ],
+   [
+    "Modularity (Louvain, mean of 50 runs)",
+    "0.285",
+    "0.217",
+    "12",
+    "< .001"
+   ]
+  ]
+ },
+ "S12": {
+  "title": "Metrics relative to null models (1,000 degree-preserving rewirings and 1,000 Erdős–Rényi graphs with the same numbers of nodes and edges per network). Paired Wilcoxon tests over the 12 cells.",
+  "cols": [
+   "Metric",
+   "Spanish",
+   "English",
+   "Cells Spanish > English",
+   "p"
+  ],
+  "rows": [
+   [
+    "Clustering / random clustering",
+    "3.333",
+    "2.087",
+    "12",
+    "< .001"
+   ],
+   [
+    "Path length / random path length",
+    "1.052",
+    "1.068",
+    "4",
+    ".266"
+   ],
+   [
+    "Small-world index σ",
+    "3.170",
+    "1.963",
+    "12",
+    "< .001"
+   ],
+   [
+    "Modularity (unweighted)",
+    "0.288",
+    "0.195",
+    "12",
+    "< .001"
+   ],
+   [
+    "Modularity of degree-preserving null",
+    "0.276",
+    "0.196",
+    "12",
+    "< .001"
+   ],
+   [
+    "Modularity above null",
+    "0.012",
+    "-0.001",
+    "11",
+    ".005"
+   ],
+   [
+    "Modularity above null (z)",
+    "1.391",
+    "-0.040",
+    "11",
+    ".002"
+   ]
+  ]
+ },
+ "S13": {
+  "title": "Children and transitions that the Spanish data need to reach the size (nodes) of the English network, adding whole sequences in random order (1,000 iterations), and distinct words at equal numbers of transitions (accumulation curves, 200 orders).",
+  "cols": [
+   "Grade",
+   "Category",
+   "English nodes",
+   "English children",
+   "Spanish children needed",
+   "% of English children",
+   "Spanish transitions needed",
+   "% of English transitions",
+   "Distinct words at equal transitions (Spanish / English)"
+  ],
+  "rows": [
+   [
+    "4",
+    "Animals",
+    "46",
+    "26",
+    "6.5",
+    "25%",
+    "87",
+    "49%",
+    "67 / 45 (at 170)"
+   ],
+   [
+    "4",
+    "Body parts",
+    "25",
+    "26",
+    "2.8",
+    "11%",
+    "39",
+    "18%",
+    "60 / 25 (at 220)"
+   ],
+   [
+    "4",
+    "Fruits & vegetables",
+    "25",
+    "28",
+    "5.1",
+    "18%",
+    "50",
+    "27%",
+    "43 / 25 (at 180)"
+   ],
+   [
+    "4",
+    "Clothing",
+    "32",
+    "26",
+    "5.5",
+    "21%",
+    "62",
+    "26%",
+    "58 / 32 (at 230)"
+   ],
+   [
+    "5",
+    "Animals",
+    "58",
+    "30",
+    "8.2",
+    "27%",
+    "124",
+    "42%",
+    "89 / 57 (at 290)"
+   ],
+   [
+    "5",
+    "Body parts",
+    "33",
+    "35",
+    "4.9",
+    "14%",
+    "77",
+    "22%",
+    "62 / 33 (at 350)"
+   ],
+   [
+    "5",
+    "Fruits & vegetables",
+    "28",
+    "30",
+    "4.2",
+    "14%",
+    "50",
+    "30%",
+    "48 / 28 (at 160)"
+   ],
+   [
+    "5",
+    "Clothing",
+    "34",
+    "32",
+    "6.3",
+    "20%",
+    "71",
+    "31%",
+    "58 / 34 (at 230)"
+   ],
+   [
+    "6",
+    "Animals",
+    "67",
+    "31",
+    "5.6",
+    "18%",
+    "112",
+    "29%",
+    "126 / 66 (at 380)"
+   ],
+   [
+    "6",
+    "Body parts",
+    "35",
+    "30",
+    "3.4",
+    "11%",
+    "59",
+    "17%",
+    "87 / 35 (at 330)"
+   ],
+   [
+    "6",
+    "Fruits & vegetables",
+    "35",
+    "31",
+    "4.5",
+    "14%",
+    "69",
+    "31%",
+    "58 / 35 (at 220)"
+   ],
+   [
+    "6",
+    "Clothing",
+    "48",
+    "29",
+    "5.4",
+    "19%",
+    "87",
+    "39%",
+    "79 / 47 (at 220)"
+   ]
+  ]
+ },
+ "S14": {
+  "title": "Sensitivity analysis with window-based networks (responses up to two positions apart linked; cf. Goñi et al., 2011). Identical node sets and null-model ratios as in Tables S11–S12.",
+  "cols": [
+   "Metric",
+   "Spanish",
+   "English",
+   "Cells Spanish > English",
+   "p"
+  ],
+  "rows": [
+   [
+    "Density (identical nodes)",
+    "0.443",
+    "0.411",
+    "8",
+    ".110"
+   ],
+   [
+    "Local clustering (identical nodes)",
+    "0.663",
+    "0.727",
+    "2",
+    ".012"
+   ],
+   [
+    "Average shortest path (identical nodes)",
+    "2.025",
+    "2.092",
+    "4",
+    ".233"
+   ],
+   [
+    "Modularity (identical nodes)",
+    "0.199",
+    "0.130",
+    "12",
+    "< .001"
+   ],
+   [
+    "Clustering / random clustering",
+    "2.803",
+    "1.849",
+    "12",
+    "< .001"
+   ],
+   [
+    "Small-world index σ",
+    "2.630",
+    "1.769",
+    "12",
+    "< .001"
+   ],
+   [
+    "Modularity above null",
+    "0.042",
+    "0.016",
+    "12",
+    "< .001"
+   ]
+  ]
+ },
+ "S15": {
+  "title": "Spanish concepts in each Spanish network that were also produced in English by children of the same grade (each English word mapped to one Spanish concept through translation pairs and the authors' dictionary; see S1).",
+  "cols": [
+   "Grade",
+   "Category",
+   "Spanish concepts",
+   "Also produced in English",
+   "Proportion",
+   "Mean L1 strength, shared",
+   "Mean L1 strength, not shared"
+  ],
+  "rows": [
+   [
+    "4",
+    "Animals",
+    "98",
+    "38",
+    "0.39",
+    "14.6",
+    "3.0"
+   ],
+   [
+    "4",
+    "Body parts",
+    "73",
+    "21",
+    "0.29",
+    "24.6",
+    "5.0"
+   ],
+   [
+    "4",
+    "Fruits & vegetables",
+    "50",
+    "23",
+    "0.46",
+    "18.7",
+    "4.3"
+   ],
+   [
+    "4",
+    "Clothing",
+    "63",
+    "29",
+    "0.46",
+    "15.2",
+    "5.4"
+   ],
+   [
+    "5",
+    "Animals",
+    "111",
+    "49",
+    "0.44",
+    "16.1",
+    "3.4"
+   ],
+   [
+    "5",
+    "Body parts",
+    "71",
+    "26",
+    "0.37",
+    "30.5",
+    "4.7"
+   ],
+   [
+    "5",
+    "Fruits & vegetables",
+    "66",
+    "24",
+    "0.36",
+    "25.5",
+    "4.6"
+   ],
+   [
+    "5",
+    "Clothing",
+    "67",
+    "22",
+    "0.33",
+    "22.5",
+    "4.8"
+   ],
+   [
+    "6",
+    "Animals",
+    "155",
+    "58",
+    "0.37",
+    "15.3",
+    "4.0"
+   ],
+   [
+    "6",
+    "Body parts",
+    "106",
+    "28",
+    "0.26",
+    "25.3",
+    "4.8"
+   ],
+   [
+    "6",
+    "Fruits & vegetables",
+    "74",
+    "29",
+    "0.39",
+    "25.6",
+    "5.4"
+   ],
+   [
+    "6",
+    "Clothing",
+    "114",
+    "34",
+    "0.30",
+    "18.8",
+    "4.5"
+   ]
+  ]
+ },
+ "S16": {
+  "title": "L1 centrality as a predictor of L2 production of the same concept. Unit: Spanish concept × grade × category. Quasi-binomial model of the proportion of children of the same grade who produced the concept in English. All models control for the number of Spanish producers (z), grade and category; ‘+ lexical’ adds the concept's AoA, frequency and typicality. OR per SD of centrality within network.",
+  "cols": [
+   "L1 centrality",
+   "Network",
+   "Controls",
+   "n",
+   "OR",
+   "95% CI",
+   "p"
+  ],
+  "rows": [
+   [
+    "Strength",
+    "Adjacent",
+    "producers, grade, category",
+    "1048",
+    "0.27",
+    "[0.08, 1.06]",
+    ".054"
+   ],
+   [
+    "Strength",
+    "Adjacent",
+    "+ lexical",
+    "531",
+    "0.37",
+    "[0.11, 1.37]",
+    ".130"
+   ],
+   [
+    "Degree",
+    "Adjacent",
+    "producers, grade, category",
+    "1048",
+    "0.51",
+    "[0.32, 0.80]",
+    ".004"
+   ],
+   [
+    "Degree",
+    "Adjacent",
+    "+ lexical",
+    "531",
+    "0.67",
+    "[0.44, 1.01]",
+    ".056"
+   ],
+   [
+    "Eigenvector",
+    "Adjacent",
+    "producers, grade, category",
+    "1048",
+    "1.40",
+    "[1.22, 1.63]",
+    "< .001"
+   ],
+   [
+    "Eigenvector",
+    "Adjacent",
+    "+ lexical",
+    "531",
+    "1.25",
+    "[1.11, 1.42]",
+    "< .001"
+   ],
+   [
+    "Eigenvector",
+    "Window 2",
+    "producers, grade, category",
+    "1048",
+    "1.50",
+    "[1.26, 1.79]",
+    "< .001"
+   ],
+   [
+    "Eigenvector",
+    "Window 2",
+    "+ lexical",
+    "531",
+    "1.34",
+    "[1.14, 1.58]",
+    "< .001"
+   ],
+   [
+    "PageRank",
+    "Adjacent",
+    "producers, grade, category",
+    "1048",
+    "1.35",
+    "[1.00, 1.82]",
+    ".049"
+   ],
+   [
+    "PageRank",
+    "Adjacent",
+    "+ lexical",
+    "531",
+    "1.43",
+    "[1.09, 1.86]",
+    ".010"
+   ],
+   [
+    "PageRank",
+    "Window 2",
+    "producers, grade, category",
+    "1048",
+    "1.38",
+    "[1.01, 1.87]",
+    ".041"
+   ],
+   [
+    "PageRank",
+    "Window 2",
+    "+ lexical",
+    "531",
+    "1.40",
+    "[1.06, 1.85]",
+    ".019"
+   ]
+  ]
+ },
+ "S17": {
+  "title": "Louvain communities and Guimerà–Amaral word roles (hub: within-community strength z ≥ 2.5; connector: participation coefficient P > 0.62), with and without control for network size. Means over the 12 grade × category networks; paired Wilcoxon tests over cells.",
+  "cols": [
+   "Measure",
+   "Comparison",
+   "Spanish",
+   "English",
+   "Cells Spanish > English",
+   "p"
+  ],
+  "rows": [
+   [
+    "Nodes",
+    "Observed",
+    "87.9",
+    "38.8",
+    "12",
+    "—"
+   ],
+   [
+    "Nodes",
+    "Identical node sets",
+    "31.3",
+    "31.7",
+    "0",
+    "—"
+   ],
+   [
+    "Communities",
+    "Observed",
+    "6.92",
+    "4.33",
+    "11",
+    "< .001"
+   ],
+   [
+    "Communities",
+    "Identical node sets",
+    "4.25",
+    "4.33",
+    "4",
+    "1.000"
+   ],
+   [
+    "Largest community (share of nodes)",
+    "Observed",
+    "0.247",
+    "0.328",
+    "0",
+    "< .001"
+   ],
+   [
+    "Largest community (share of nodes)",
+    "Identical node sets",
+    "0.342",
+    "0.341",
+    "7",
+    ".700"
+   ],
+   [
+    "Hubs (share of nodes)",
+    "Observed",
+    "0.015",
+    "0.011",
+    "7",
+    ".240"
+   ],
+   [
+    "Hubs (share of nodes)",
+    "Identical node sets",
+    "0.000",
+    "0.000",
+    "0",
+    "1.000"
+   ],
+   [
+    "Connectors (share of nodes)",
+    "Observed",
+    "0.300",
+    "0.321",
+    "4",
+    ".569"
+   ],
+   [
+    "Connectors (share of nodes)",
+    "Identical node sets",
+    "0.290",
+    "0.395",
+    "2",
+    ".014"
+   ],
+   [
+    "Mean participation coefficient",
+    "Observed",
+    "0.439",
+    "0.463",
+    "3",
+    ".129"
+   ],
+   [
+    "Mean participation coefficient",
+    "Identical node sets",
+    "0.475",
+    "0.496",
+    "4",
+    ".204"
+   ],
+   [
+    "Modularity (best of 100 Louvain runs)",
+    "Observed",
+    "0.346",
+    "0.243",
+    "12",
+    "< .001"
+   ],
+   [
+    "Modularity (best of 100 Louvain runs)",
+    "Identical node sets",
+    "0.287",
+    "0.221",
+    "12",
+    "< .001"
+   ]
+  ]
+ },
+ "S18": {
+  "title": "Continuity of community structure across consecutive grades, within language and category. NMI between the two partitions over the words present in both grades; best-match Jaccard: mean overlap of each community with its most similar community in the next grade; same quadrant: share of communities whose best match lies in the same thematic quadrant.",
+  "cols": [
+   "Language",
+   "Category",
+   "Grades",
+   "Common words",
+   "NMI",
+   "Best-match Jaccard",
+   "Same quadrant"
+  ],
+  "rows": [
+   [
+    "Spanish",
+    "Animals",
+    "4→5",
+    "77",
+    "0.26",
+    "0.20",
+    "29%"
+   ],
+   [
+    "Spanish",
+    "Animals",
+    "5→6",
+    "89",
+    "0.31",
+    "0.25",
+    "50%"
+   ],
+   [
+    "Spanish",
+    "Body parts",
+    "4→5",
+    "50",
+    "0.38",
+    "0.24",
+    "50%"
+   ],
+   [
+    "Spanish",
+    "Body parts",
+    "5→6",
+    "58",
+    "0.34",
+    "0.18",
+    "75%"
+   ],
+   [
+    "Spanish",
+    "Fruits & vegetables",
+    "4→5",
+    "42",
+    "0.33",
+    "0.22",
+    "33%"
+   ],
+   [
+    "Spanish",
+    "Fruits & vegetables",
+    "5→6",
+    "53",
+    "0.40",
+    "0.30",
+    "60%"
+   ],
+   [
+    "Spanish",
+    "Clothing",
+    "4→5",
+    "49",
+    "0.29",
+    "0.22",
+    "50%"
+   ],
+   [
+    "Spanish",
+    "Clothing",
+    "5→6",
+    "56",
+    "0.41",
+    "0.21",
+    "71%"
+   ],
+   [
+    "English",
+    "Animals",
+    "4→5",
+    "39",
+    "0.23",
+    "0.19",
+    "80%"
+   ],
+   [
+    "English",
+    "Animals",
+    "5→6",
+    "47",
+    "0.17",
+    "0.17",
+    "67%"
+   ],
+   [
+    "English",
+    "Body parts",
+    "4→5",
+    "25",
+    "0.40",
+    "0.45",
+    "0%"
+   ],
+   [
+    "English",
+    "Body parts",
+    "5→6",
+    "30",
+    "0.33",
+    "0.33",
+    "50%"
+   ],
+   [
+    "English",
+    "Fruits & vegetables",
+    "4→5",
+    "20",
+    "0.14",
+    "0.24",
+    "50%"
+   ],
+   [
+    "English",
+    "Fruits & vegetables",
+    "5→6",
+    "25",
+    "0.14",
+    "0.21",
+    "67%"
+   ],
+   [
+    "English",
+    "Clothing",
+    "4→5",
+    "22",
+    "0.29",
+    "0.20",
+    "0%"
+   ],
+   [
+    "English",
+    "Clothing",
+    "5→6",
+    "27",
+    "0.27",
+    "0.21",
+    "75%"
+   ]
+  ]
+ },
+ "S19": {
+  "title": "Correspondence between English and Spanish communities (same grade and category). For each English community, its concepts were compared with each Spanish community; best match by Jaccard index. Correspondence: high ≥ .50, medium .25–.49, low < .25.",
+  "cols": [
+   "Grade",
+   "Category",
+   "English communities",
+   "Mean Jaccard",
+   "English concepts in best Spanish community",
+   "High / medium",
+   "Same thematic quadrant"
+  ],
+  "rows": [
+   [
+    "4",
+    "Animals",
+    "5",
+    "0.20",
+    "40%",
+    "0% / 20%",
+    "40%"
+   ],
+   [
+    "4",
+    "Body parts",
+    "3",
+    "0.23",
+    "61%",
+    "0% / 33%",
+    "67%"
+   ],
+   [
+    "4",
+    "Fruits & vegetables",
+    "2",
+    "0.27",
+    "32%",
+    "0% / 50%",
+    "50%"
+   ],
+   [
+    "4",
+    "Clothing",
+    "5",
+    "0.21",
+    "49%",
+    "0% / 40%",
+    "40%"
+   ],
+   [
+    "5",
+    "Animals",
+    "6",
+    "0.22",
+    "44%",
+    "17% / 17%",
+    "33%"
+   ],
+   [
+    "5",
+    "Body parts",
+    "4",
+    "0.24",
+    "52%",
+    "0% / 50%",
+    "25%"
+   ],
+   [
+    "5",
+    "Fruits & vegetables",
+    "3",
+    "0.27",
+    "58%",
+    "0% / 33%",
+    "67%"
+   ],
+   [
+    "5",
+    "Clothing",
+    "4",
+    "0.23",
+    "51%",
+    "0% / 50%",
+    "25%"
+   ],
+   [
+    "6",
+    "Animals",
+    "5",
+    "0.21",
+    "44%",
+    "0% / 20%",
+    "40%"
+   ],
+   [
+    "6",
+    "Body parts",
+    "4",
+    "0.24",
+    "56%",
+    "0% / 50%",
+    "50%"
+   ],
+   [
+    "6",
+    "Fruits & vegetables",
+    "5",
+    "0.19",
+    "55%",
+    "0% / 0%",
+    "60%"
+   ],
+   [
+    "6",
+    "Clothing",
+    "6",
+    "0.13",
+    "34%",
+    "0% / 0%",
+    "50%"
+   ]
+  ]
+ }
+}

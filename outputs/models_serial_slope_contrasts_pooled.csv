@@ -1,0 +1,8 @@
+outcome,label,role,random,n_tokens,contrast,estimate,SE,df,z.ratio,p.value
+aoa_alonso,"AoA (Alonso, years)",primary,intercept,8354,espanol - ingles,0.2440336206638436,0.07098837491036186,Inf,3.4376561087923014,5.867723814186104e-4
+freq_subtlex,Frequency (SUBTLEX-ESP log),primary,intercept,8203,espanol - ingles,-0.016314974202348363,0.029923551155245927,Inf,-0.5452218594546112,0.5856009390262569
+fam_moreno,Familiarity (Moreno),primary,intercept,7581,espanol - ingles,-0.016733342272795562,0.025326450486281314,Inf,-0.6607061768035589,0.5088007618199907
+typ_moreno,Typicality (Moreno),primary,intercept,7581,espanol - ingles,-0.05963683799329393,0.026103770971468983,Inf,-2.2846062378679335,0.022335926845676646
+aoa_moreno,"AoA (Moreno, 1-7)",S1,intercept,7581,espanol - ingles,0.12112405728201925,0.04008685269577089,Inf,3.021540708153366,0.002514918216075037
+aoa_native_z,"AoA (native norms, z)",S2,intercept,8069,espanol - ingles,0.15594143407458538,0.03396189048968225,Inf,4.591659410772818,4.397355734103502e-6
+aoa_submitted,AoA as submitted (mixed scales),submitted,intercept,8500,espanol - ingles,0.3225651464479597,0.09334979075387385,Inf,3.4554458434559887,5.493835459662287e-4

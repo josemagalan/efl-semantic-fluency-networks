@@ -1,0 +1,7 @@
+property,coding,source,reference_population,scale,assignment_spanish,assignment_english
+AoA,primary,Alonso et al. (2015),Spanish adults (subjective AoA estimates),years,direct,via Spanish translation equivalent
+Frequency,primary,"SUBTLEX-ESP (Cuetos et al., 2011), via Alonso et al. (2015) file",Spanish film subtitles,log10 frequency,direct,via Spanish translation equivalent
+Familiarity,primary,Moreno-Martínez et al. (2014),Spanish adults,1–5 rating,direct,via Spanish translation equivalent
+Typicality,primary,Moreno-Martínez et al. (2014),Spanish adults,1–5 rating,direct,via Spanish translation equivalent
+AoA,S1,Moreno-Martínez et al. (2014),Spanish adults,1–7 rating,direct,via Spanish translation equivalent
+AoA,S2,"Alonso et al. (2015) / Scott et al. (2019, Glasgow Norms)",Spanish adults / British adults,z within full norm,direct (Alonso),direct (Glasgow)

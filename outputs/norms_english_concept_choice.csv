@@ -1,0 +1,26 @@
+category,word_clean,concept_es,n_es_children,concept_candidates,map_source
+animales,fox,zorro,10,raposo | zorro,norm translation pairs
+animales,lizard,lagartija,12,lagartija | lagarto,norm translation pairs
+animales,monkey,mono,42,mono | mono/s,norm translation pairs
+animales,pig,cerdo,22,cerdo | gorrino,norm translation pairs
+animales,snake,serpiente,36,culebra | serpiente,norm translation pairs
+cuerpo,ear,oreja,68,oido | oreja,norm translation pairs
+cuerpo,hair,pelo,39,cabello | pelo,norm translation pairs
+cuerpo,stomach,estomago,6,estomago | vientre,norm translation pairs
+cuerpo,wrist,muneca,30,muneca | muneca/s,norm translation pairs
+frutas,cherry,cereza,24,cereza | guinda | picota,norm translation pairs
+frutas,peach,melocoton,30,fresquilla | melocoton,norm translation pairs
+ropa,belt,cinturon,5,cinturon | correa,norm translation pairs
+ropa,bra,sujetador,5,sujetado | sujetador,norm translation pairs
+ropa,hat,gorro,36,gorro | sombrero,norm translation pairs
+ropa,jacket,chaqueta,53,americana | cazadora | chaqueta,norm translation pairs
+ropa,jeans,jeans,3,jeans | tejano,norm translation pairs
+ropa,pants,pantalon,75,braga | calzoncillo | pantalon,norm translation pairs
+ropa,raincoat,chubasquero,14,chubasquero | gabardina | impermeable,norm translation pairs
+ropa,sock,calcetin,76,calcetin | ejecutivos,norm translation pairs
+ropa,sweater,jersey,47,jersey | sudadera,norm translation pairs
+ropa,t-shirt,camiseta,82,camiseta | niqui,norm translation pairs
+ropa,tights,medias,16,medias | panty,norm translation pairs
+ropa,trainers,zapatilla,10,deportiva | zapatilla,norm translation pairs
+ropa,trousers,pantalon,75,pantalon | pantaloon,norm translation pairs
+ropa,underpants,calzoncillo,13,calzoncillo | calzones,norm translation pairs

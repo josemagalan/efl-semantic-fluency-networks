@@ -1,0 +1,1522 @@
+language,curso,category,node,community,P,w,z,role
+espanol,4,animales,abeja,1,0.2777777777777777,5,0.7098778354903802,R2 peripheral
+espanol,4,animales,aguila,2,0.5,4,-0.06165073893850542,R2 peripheral
+espanol,4,animales,alpaca,3,0,1,-0.7071067811865475,R1 ultraperipheral
+espanol,4,animales,arana,1,0.5,1,-0.7388524410205998,R2 peripheral
+espanol,4,animales,ardilla,4,0.625,2,-0.10524233638174614,R3 non-hub connector
+espanol,4,animales,avestruz,5,0.5,1,-0.6052099385894467,R2 peripheral
+espanol,4,animales,avispa,1,0,2,-0.3766698718928548,R1 ultraperipheral
+espanol,4,animales,ballena,2,0.5804988662131518,13,2.2964900254593266,R2 peripheral
+espanol,4,animales,buho,5,0.5,1,-0.6052099385894467,R2 peripheral
+espanol,4,animales,burro,1,0.625,2,-0.3766698718928548,R3 non-hub connector
+espanol,4,animales,caballito de mar,2,0,2,-0.5856820199158014,R1 ultraperipheral
+espanol,4,animales,caballo,2,0.5454545454545454,7,0.7243961825274385,R2 peripheral
+espanol,4,animales,cabra,1,0,2,-0.3766698718928548,R1 ultraperipheral
+espanol,4,animales,cacatua,2,0,1,-0.8476976604044494,R1 ultraperipheral
+espanol,4,animales,camaleon,6,0.5,1,-0.8366600265340756,R2 peripheral
+espanol,4,animales,cangrejo,6,0.5,1,-0.8366600265340756,R2 peripheral
+espanol,4,animales,canguro,3,0,4,1.414213562373095,R1 ultraperipheral
+espanol,4,animales,capibara,7,0,2,-0.7497990245957807,R1 ultraperipheral
+espanol,4,animales,caracol,3,0.625,2,0,R3 non-hub connector
+espanol,4,animales,cebra,7,0.4444444444444444,2,-0.7497990245957807,R2 peripheral
+espanol,4,animales,cerdo,2,0.75,3,-0.32366637942715343,R3 non-hub connector
+espanol,4,animales,chimpance,7,0.2777777777777777,5,-0.41084878060042784,R2 peripheral
+espanol,4,animales,ciervo,2,0.375,3,-0.32366637942715343,R2 peripheral
+espanol,4,animales,cobra,7,0,2,-0.7497990245957807,R1 ultraperipheral
+espanol,4,animales,cocodrilo,7,0.6011342155009453,13,0.4930185367205133,R2 peripheral
+espanol,4,animales,colibri,1,0.5,1,-0.7388524410205998,R2 peripheral
+espanol,4,animales,conejo,6,0.8163265306122449,4,1.6733200530681511,R4 non-hub kinless
+espanol,4,animales,cuervo,1,0,1,-0.7388524410205998,R1 ultraperipheral
+espanol,4,animales,delfin,2,0.6799999999999999,5,0.20036490155014255,R3 non-hub connector
+espanol,4,animales,elefante,7,0.3801652892561984,17,0.9449521953809839,R2 peripheral
+espanol,4,animales,emu,3,0.5,1,-0.7071067811865475,R2 peripheral
+espanol,4,animales,escarabajo,1,0,1,-0.7388524410205998,R1 ultraperipheral
+espanol,4,animales,foca,1,0.5,1,-0.7388524410205998,R2 peripheral
+espanol,4,animales,galgo,6,0.5,1,-0.8366600265340756,R2 peripheral
+espanol,4,animales,gallina,1,0.5,1,-0.7388524410205998,R2 peripheral
+espanol,4,animales,gato,5,0.6655328798185941,22,1.5130248464736167,R3 non-hub connector
+espanol,4,animales,gorila,7,0.53125,5,-0.41084878060042784,R2 peripheral
+espanol,4,animales,guepardo,7,0.44628099173553715,8,-0.0718985366050749,R2 peripheral
+espanol,4,animales,gusano,1,0,2,-0.3766698718928548,R1 ultraperipheral
+espanol,4,animales,hamster,4,0.75,2,-0.10524233638174614,R3 non-hub connector
+espanol,4,animales,hiena,4,0.5,1,-0.5262116819087307,R2 peripheral
+espanol,4,animales,hipopotamo,7,0.5484764542936289,12,0.3800351220553957,R2 peripheral
+espanol,4,animales,hormiga,4,0.5,1,-0.5262116819087307,R2 peripheral
+espanol,4,animales,iberico,1,0.5,1,-0.7388524410205998,R2 peripheral
+espanol,4,animales,iguana,7,0,2,-0.7497990245957807,R1 ultraperipheral
+espanol,4,animales,jirafa,7,0.5917159763313609,16,0.8319687807158662,R2 peripheral
+espanol,4,animales,koala,3,0.7040816326530612,5,2.1213203435596424,R3 non-hub connector
+espanol,4,animales,lagartija,1,0.4444444444444444,2,-0.3766698718928548,R2 peripheral
+espanol,4,animales,leon,7,0.502267573696145,29,2.3007531713623957,R2 peripheral
+espanol,4,animales,leopardo,7,0.17999999999999994,9,0.04108487806004274,R2 peripheral
+espanol,4,animales,liebre,6,0,2,0,R1 ultraperipheral
+espanol,4,animales,lince,2,0,2,-0.5856820199158014,R1 ultraperipheral
+espanol,4,animales,lobo,1,0.375,3,-0.014487302765109811,R2 peripheral
+espanol,4,animales,loro,1,0.75,3,-0.014487302765109811,R3 non-hub connector
+espanol,4,animales,mariposa,5,0.6938775510204083,3,-0.4034732923929645,R3 non-hub connector
+espanol,4,animales,medusa,1,0,2,-0.3766698718928548,R1 ultraperipheral
+espanol,4,animales,mofeta,7,0,2,-0.7497990245957807,R1 ultraperipheral
+espanol,4,animales,mono,7,0.1562500000000001,22,1.509869268706572,R2 peripheral
+espanol,4,animales,morsa,2,0,2,-0.5856820199158014,R1 ultraperipheral
+espanol,4,animales,mosca,1,0,2,-0.3766698718928548,R1 ultraperipheral
+espanol,4,animales,nandu,3,0.5,1,-0.7071067811865475,R2 peripheral
+espanol,4,animales,nutria,4,0.5,1,-0.5262116819087307,R2 peripheral
+espanol,4,animales,orangutan,7,0.375,3,-0.6368156099306631,R2 peripheral
+espanol,4,animales,orca,2,0,1,-0.8476976604044494,R1 ultraperipheral
+espanol,4,animales,oso,1,0.6875,8,1.7964255428736151,R3 non-hub connector
+espanol,4,animales,oso pardo,5,0,2,-0.5043416154912056,R1 ultraperipheral
+espanol,4,animales,oveja,1,0.4444444444444444,4,0.34769526636263515,R2 peripheral
+espanol,4,animales,pajaro,1,0.7288888888888889,5,0.7098778354903802,R3 non-hub connector
+espanol,4,animales,pantera,6,0.6122448979591837,3,0.8366600265340756,R2 peripheral
+espanol,4,animales,pato,1,0.6666666666666667,3,-0.014487302765109811,R3 non-hub connector
+espanol,4,animales,perezoso,7,0.5,1,-0.8627824392608984,R2 peripheral
+espanol,4,animales,perro,5,0.5733070348454963,24,1.714761492670099,R2 peripheral
+espanol,4,animales,pez,2,0.629757785467128,9,1.2484274635047345,R3 non-hub connector
+espanol,4,animales,pinguino,7,0,2,-0.7497990245957807,R1 ultraperipheral
+espanol,4,animales,rana,6,0.6666666666666667,3,0.8366600265340756,R3 non-hub connector
+espanol,4,animales,rata,4,0.5,2,-0.10524233638174614,R2 peripheral
+espanol,4,animales,raton,4,0.5798816568047337,8,2.420573736780161,R2 peripheral
+espanol,4,animales,sapo,6,0.5,1,-0.8366600265340756,R2 peripheral
+espanol,4,animales,serpiente,1,0.6284722222222223,13,3.6073383885123405,R6 connector hub
+espanol,4,animales,tiburon,2,0.6446280991735538,12,2.0344743849706783,R3 non-hub connector
+espanol,4,animales,tigre,7,0.5746691871455576,29,2.3007531713623957,R2 peripheral
+espanol,4,animales,vaca,1,0.49382716049382713,6,1.072060404618125,R2 peripheral
+espanol,4,animales,oruga,2,0,1,-0.8476976604044494,R1 ultraperipheral
+espanol,4,animales,tortuga,2,0.7603305785123967,4,-0.06165073893850542,R3 non-hub connector
+espanol,4,animales,llama,3,0,2,0,R1 ultraperipheral
+espanol,4,animales,termita,4,0.5,1,-0.5262116819087307,R2 peripheral
+espanol,4,animales,yegua,2,0,2,-0.5856820199158014,R1 ultraperipheral
+espanol,4,animales,ornitorrinco,3,0.625,2,0,R3 non-hub connector
+espanol,4,animales,oso panda,3,0.6666666666666667,1,-0.7071067811865475,R3 non-hub connector
+espanol,4,animales,jabali,2,0.5,1,-0.8476976604044494,R2 peripheral
+espanol,4,animales,lagarto,7,0,2,-0.7497990245957807,R1 ultraperipheral
+espanol,4,animales,rinoceronte,7,0.5625,5,-0.41084878060042784,R2 peripheral
+espanol,4,animales,zorro,1,0.31999999999999984,4,0.34769526636263515,R2 peripheral
+espanol,4,animales,mariquita,5,0,2,-0.5043416154912056,R1 ultraperipheral
+espanol,4,animales,pelicano,3,0.5,1,-0.7071067811865475,R2 peripheral
+espanol,4,animales,petirrojo,7,0,2,-0.7497990245957807,R1 ultraperipheral
+espanol,4,animales,mosquito,1,0,1,-0.7388524410205998,R1 ultraperipheral
+espanol,4,animales,panda,5,0.5,1,-0.6052099385894467,R2 peripheral
+espanol,4,cuerpo,antebrazo,1,0.4444444444444444,2,-0.564016732744611,R2 peripheral
+espanol,4,cuerpo,aparato digestivo,2,0.5,1,-0.6479058044686545,R2 peripheral
+espanol,4,cuerpo,barbilla,2,0.6666666666666667,1,-0.6479058044686545,R3 non-hub connector
+espanol,4,cuerpo,barriga,3,0.6149584487534626,11,-0.029425173693757464,R2 peripheral
+espanol,4,cuerpo,boca,4,0.4366448542534206,30,1.4282283539351004,R2 peripheral
+espanol,4,cuerpo,brazo,3,0.3673469387755103,22,1.2005470867053027,R2 peripheral
+espanol,4,cuerpo,cabeza,4,0.6056191467221644,17,0.40384387938854566,R2 peripheral
+espanol,4,cuerpo,cadera,3,0.375,3,-0.9239504539839831,R2 peripheral
+espanol,4,cuerpo,cara,4,0.5,4,-0.6205405951580092,R2 peripheral
+espanol,4,cuerpo,cartilago,5,0.6666666666666667,1,-0.8366600265340756,R3 non-hub connector
+espanol,4,cuerpo,ceja,4,0.44897959183673464,10,-0.14774776075190693,R2 peripheral
+espanol,4,cuerpo,cerebro,6,0.6111111111111112,2,-0.3618136134933163,R2 peripheral
+espanol,4,cuerpo,cintura,3,0.2777777777777777,5,-0.7003191339114266,R2 peripheral
+espanol,4,cuerpo,codo,3,0.405,15,0.41783746645135533,R2 peripheral
+espanol,4,cuerpo,columna vertebral,4,0.375,3,-0.6993394008923596,R2 peripheral
+espanol,4,cuerpo,corazon,2,0.49382716049382713,6,2.128833357539865,R2 peripheral
+espanol,4,cuerpo,craneo,6,0,2,-0.3618136134933163,R1 ultraperipheral
+espanol,4,cuerpo,cubito,6,0.375,3,0.30151134457776363,R2 peripheral
+espanol,4,cuerpo,cuello,1,0.6982248520710059,3,-0.23500697197692122,R3 non-hub connector
+espanol,4,cuerpo,cuerpo,4,0.5,1,-0.8569370123610602,R2 peripheral
+espanol,4,cuerpo,culo,3,0.375,3,-0.9239504539839831,R2 peripheral
+espanol,4,cuerpo,dedo,3,0.5390625,21,1.0887314266690247,R2 peripheral
+espanol,4,cuerpo,dedo de la mano,2,0,2,-0.09255797206695057,R1 ultraperipheral
+espanol,4,cuerpo,dedo del pie,2,0.5,1,-0.6479058044686545,R2 peripheral
+espanol,4,cuerpo,diente,5,0.734375,4,1.6733200530681511,R3 non-hub connector
+espanol,4,cuerpo,espalda,5,0.6875,3,0.8366600265340756,R3 non-hub connector
+espanol,4,cuerpo,espinilla,5,0,2,0,R1 ultraperipheral
+espanol,4,cuerpo,estomago,4,0,2,-0.7781382066267098,R1 ultraperipheral
+espanol,4,cuerpo,femur,6,0.53125,5,1.6281612607199234,R2 peripheral
+espanol,4,cuerpo,frente,4,0,2,-0.7781382066267098,R1 ultraperipheral
+espanol,4,cuerpo,gemelo,3,0,2,-1.0357661140202612,R1 ultraperipheral
+espanol,4,cuerpo,gluteo,6,0.7777777777777778,1,-1.0251385715643961,R3 non-hub connector
+espanol,4,cuerpo,higado,2,0.625,1,-0.6479058044686545,R3 non-hub connector
+espanol,4,cuerpo,hombro,3,0.3571428571428572,11,-0.029425173693757464,R2 peripheral
+espanol,4,cuerpo,hueso,1,0.654320987654321,9,1.7390515926292167,R3 non-hub connector
+espanol,4,cuerpo,intestino,6,0.5,1,-1.0251385715643961,R2 peripheral
+espanol,4,cuerpo,lengua,5,0.375,1,-0.8366600265340756,R2 peripheral
+espanol,4,cuerpo,ligamento,6,0.5,1,-1.0251385715643961,R2 peripheral
+espanol,4,cuerpo,mano,3,0.47633136094674555,17,0.6414687865239117,R2 peripheral
+espanol,4,cuerpo,mejilla,1,0.5,1,-0.8930264935123006,R2 peripheral
+espanol,4,cuerpo,muneca,3,0.6799999999999999,5,-0.7003191339114266,R3 non-hub connector
+espanol,4,cuerpo,musculo,1,0.6428571428571428,7,1.0810320710938375,R3 non-hub connector
+espanol,4,cuerpo,muslo,3,0.31999999999999984,4,-0.8121347939477049,R2 peripheral
+espanol,4,cuerpo,nariz,4,0.17414818820984324,39,2.137417605544254,R2 peripheral
+espanol,4,cuerpo,nudillo,2,0.5,1,-0.6479058044686545,R2 peripheral
+espanol,4,cuerpo,oca,4,0.5,1,-0.8569370123610602,R2 peripheral
+espanol,4,cuerpo,oido,4,0.375,3,-0.6993394008923596,R2 peripheral
+espanol,4,cuerpo,ojo,4,0.4652777777777777,34,1.743423576872502,R2 peripheral
+espanol,4,cuerpo,oreja,4,0.6776859504132231,16,0.32504507365419527,R3 non-hub connector
+espanol,4,cuerpo,parpado,1,0.5,2,-0.564016732744611,R2 peripheral
+espanol,4,cuerpo,pelo,4,0.5331632653061225,18,0.482642685122896,R2 peripheral
+espanol,4,cuerpo,perone,6,0.4444444444444444,4,0.9648363026488436,R2 peripheral
+espanol,4,cuerpo,pie,3,0.47917793401838826,30,2.0950723669955282,R2 peripheral
+espanol,4,cuerpo,pierna,3,0.5062458908612755,25,1.5359940668141374,R2 peripheral
+espanol,4,cuerpo,pulmon,2,0.2777777777777777,5,1.5734855251381612,R2 peripheral
+espanol,4,cuerpo,rinon,2,0,2,-0.09255797206695057,R1 ultraperipheral
+espanol,4,cuerpo,rodilla,3,0.3758573388203018,21,1.0887314266690247,R2 peripheral
+espanol,4,cuerpo,talon,5,0.5,1,-0.8366600265340756,R2 peripheral
+espanol,4,cuerpo,tobillo,3,0.5798816568047337,8,-0.3648721538025921,R2 peripheral
+espanol,4,cuerpo,ombligo,3,0.2777777777777777,5,-0.7003191339114266,R2 peripheral
+espanol,4,cuerpo,radio,6,0.5625,5,1.6281612607199234,R2 peripheral
+espanol,4,cuerpo,tibia,6,0.5,2,-0.3618136134933163,R2 peripheral
+espanol,4,cuerpo,pecho,5,0.6111111111111112,3,0.8366600265340756,R2 peripheral
+espanol,4,cuerpo,pestana,4,0.17999999999999994,9,-0.22654656648625732,R2 peripheral
+espanol,4,cuerpo,tronco,3,0.40816326530612246,5,-0.7003191339114266,R2 peripheral
+espanol,4,cuerpo,una,2,0.7083333333333334,4,1.0181376927364574,R3 non-hub connector
+espanol,4,cuerpo,piel,3,0,1,-1.1475817740565395,R1 ultraperipheral
+espanol,4,cuerpo,esofago,2,0,1,-0.6479058044686545,R1 ultraperipheral
+espanol,4,cuerpo,organo,2,0,1,-0.6479058044686545,R1 ultraperipheral
+espanol,4,cuerpo,nuez,1,0,2,-0.564016732744611,R1 ultraperipheral
+espanol,4,cuerpo,garganta,5,0,1,-0.8366600265340756,R1 ultraperipheral
+espanol,4,cuerpo,tendon,6,0,2,-0.3618136134933163,R1 ultraperipheral
+espanol,4,cuerpo,oveja,4,0.5,1,-0.8569370123610602,R2 peripheral
+espanol,4,frutas,aguacate,1,0.7222222222222222,2,-0.324037034920393,R3 non-hub connector
+espanol,4,frutas,ajo,2,0.5,4,0.6728869111442476,R2 peripheral
+espanol,4,frutas,albahaca,2,0.5,1,-0.7149423430907631,R2 peripheral
+espanol,4,frutas,arandano,3,0.5,4,0.7378647873726218,R2 peripheral
+espanol,4,frutas,berenjena,1,0.6938775510204083,2,-0.324037034920393,R3 non-hub connector
+espanol,4,frutas,berza,1,0.5,1,-0.7560864148142503,R2 peripheral
+espanol,4,frutas,brocoli,4,0.6776859504132231,5,-0.6382502803975517,R3 non-hub connector
+espanol,4,frutas,calabacin,3,0.6111111111111112,3,0.21081851067789192,R2 peripheral
+espanol,4,frutas,calabaza,3,0.5,1,-0.8432740427115679,R2 peripheral
+espanol,4,frutas,cebolla,2,0.7811634349030472,6,1.598106413967588,R3 non-hub connector
+espanol,4,frutas,cereza,3,0.6666666666666667,1,-0.8432740427115679,R3 non-hub connector
+espanol,4,frutas,chile,2,0,1,-0.7149423430907631,R1 ultraperipheral
+espanol,4,frutas,ciruela,2,0.5,1,-0.7149423430907631,R2 peripheral
+espanol,4,frutas,coco,3,0,2,-0.316227766016838,R1 ultraperipheral
+espanol,4,frutas,col,1,0.5,1,-0.7560864148142503,R2 peripheral
+espanol,4,frutas,coliflor,1,0.6666666666666667,2,-0.324037034920393,R3 non-hub connector
+espanol,4,frutas,esparrago,1,0.72,2,-0.324037034920393,R3 non-hub connector
+espanol,4,frutas,frambuesa,3,0.375,3,0.21081851067789192,R2 peripheral
+espanol,4,frutas,fresa,3,0.7681755829903978,7,2.319003617456812,R3 non-hub connector
+espanol,4,frutas,fruta del dragon,4,0,1,-1.00296472633901,R1 ultraperipheral
+espanol,4,frutas,garbanzo,2,0.5,1,-0.7149423430907631,R2 peripheral
+espanol,4,frutas,judia,2,0.625,2,-0.25233259167909283,R3 non-hub connector
+espanol,4,frutas,kiwi,5,0.53125,5,0.14256648712805012,R2 peripheral
+espanol,4,frutas,lechuga,4,0.5793650793650793,26,1.2765005607951034,R2 peripheral
+espanol,4,frutas,lima,4,0.5,1,-1.00296472633901,R2 peripheral
+espanol,4,frutas,limon,6,0.7098765432098766,8,-0.04724555912615353,R3 non-hub connector
+espanol,4,frutas,mandarina,6,0.6764705882352942,17,1.4409895533476789,R3 non-hub connector
+espanol,4,frutas,mango,6,0.7222222222222222,5,-0.5433239299507643,R3 non-hub connector
+espanol,4,frutas,manzana,4,0.6599999999999999,20,0.7294288918829163,R3 non-hub connector
+espanol,4,frutas,melocoton,5,0.7142857142857143,5,0.14256648712805012,R3 non-hub connector
+espanol,4,frutas,melon,5,0.7265625,7,0.9979654098963516,R3 non-hub connector
+espanol,4,frutas,naranja,6,0.6721763085399448,16,1.2756300964061418,R3 non-hub connector
+espanol,4,frutas,patata,1,0.72,4,0.5400617248673216,R3 non-hub connector
+espanol,4,frutas,pepino,2,0.625,2,-0.25233259167909283,R3 non-hub connector
+espanol,4,frutas,pera,6,0.629757785467128,7,-0.21260501606769044,R3 non-hub connector
+espanol,4,frutas,pimiento,2,0.37037037037037035,7,2.0607161653792585,R2 peripheral
+espanol,4,frutas,pina,5,0.7407407407407407,3,-0.7128324356402513,R3 non-hub connector
+espanol,4,frutas,platano,4,0.6462585034013605,23,1.00296472633901,R3 non-hub connector
+espanol,4,frutas,puerro,3,0.5,1,-0.8432740427115679,R2 peripheral
+espanol,4,frutas,sandia,5,0.6953125,7,0.9979654098963516,R3 non-hub connector
+espanol,4,frutas,tomate,4,0.7335600907029478,19,0.6382502803975517,R3 non-hub connector
+espanol,4,frutas,zanahoria,1,0.7599451303155007,8,2.268259244442751,R3 non-hub connector
+espanol,4,frutas,repollo,6,0.5714285714285714,4,-0.7086833868923013,R2 peripheral
+espanol,4,frutas,maiz,2,0.5,1,-0.7149423430907631,R2 peripheral
+espanol,4,frutas,rabano,2,0,2,-0.25233259167909283,R1 ultraperipheral
+espanol,4,frutas,uva,3,0.6938775510204083,3,0.21081851067789192,R3 non-hub connector
+espanol,4,frutas,papaya,3,0.5,1,-0.8432740427115679,R2 peripheral
+espanol,4,frutas,lenteja,4,0,1,-1.00296472633901,R1 ultraperipheral
+espanol,4,frutas,nabo,6,0,1,-1.204761757716912,R1 ultraperipheral
+espanol,4,frutas,nectarina,5,0,1,-1.568231358408553,R1 ultraperipheral
+espanol,4,ropa,abrigo,1,0.7448979591836735,11,0.9664989345476565,R3 non-hub connector
+espanol,4,ropa,banador,2,0.375,3,-0.49713702388180875,R2 peripheral
+espanol,4,ropa,bata,3,0.7777777777777778,2,-0.2750921221621507,R3 non-hub connector
+espanol,4,ropa,bikini,4,0.75,1,-0.5,R3 non-hub connector
+espanol,4,ropa,blusa,5,0.6122448979591837,4,-0.6352439616580596,R2 peripheral
+espanol,4,ropa,bota,1,0.625,2,-0.5825473030150259,R3 non-hub connector
+espanol,4,ropa,braga,4,0.375,3,1.5,R2 peripheral
+espanol,4,ropa,bufanda,6,0.7222222222222222,4,0.49403218175557084,R3 non-hub connector
+espanol,4,ropa,calcetin,2,0.6973140495867769,21,2.3152381397924238,R3 non-hub connector
+espanol,4,ropa,calzoncillo,2,0.4444444444444444,2,-0.6533800885303772,R2 peripheral
+espanol,4,ropa,camisa,5,0.6446280991735538,18,1.0860622570282956,R3 non-hub connector
+espanol,4,ropa,camiseta,5,0.5387755102040817,23,1.7008144779877084,R2 peripheral
+espanol,4,ropa,camiseta corta,1,0.5,1,-0.7546635516331017,R2 peripheral
+espanol,4,ropa,camison,3,0.7222222222222222,2,-0.2750921221621507,R3 non-hub connector
+espanol,4,ropa,cardigan,5,0,2,-0.8811448500418246,R1 ultraperipheral
+espanol,4,ropa,casco,2,0,1,-0.8096231531789456,R1 ultraperipheral
+espanol,4,ropa,chaleco,1,0.5714285714285714,4,-0.23831480577887426,R2 peripheral
+espanol,4,ropa,chancla,6,0.7361111111111112,4,0.49403218175557084,R3 non-hub connector
+espanol,4,ropa,chandal,2,0.375,6,-0.028407829936103333,R2 peripheral
+espanol,4,ropa,chaqueta,1,0.6466666666666667,15,1.6549639290199596,R3 non-hub connector
+espanol,4,ropa,chubasquero,1,0.4444444444444444,2,-0.5825473030150259,R2 peripheral
+espanol,4,ropa,codera,3,0,1,-0.6189572748648391,R1 ultraperipheral
+espanol,4,ropa,corbata,5,0.4444444444444444,2,-0.8811448500418246,R2 peripheral
+espanol,4,ropa,culote,3,0,2,-0.2750921221621507,R1 ultraperipheral
+espanol,4,ropa,deportiva,3,0,1,-0.6189572748648391,R1 ultraperipheral
+espanol,4,ropa,diadema,1,0.5,1,-0.7546635516331017,R2 peripheral
+espanol,4,ropa,falda,5,0.585,12,0.34835959187700055,R2 peripheral
+espanol,4,ropa,gafas,6,0.6399999999999999,2,-0.7410482726333565,R3 non-hub connector
+espanol,4,ropa,gorra,6,0.6776859504132231,5,1.1115724089500345,R3 non-hub connector
+espanol,4,ropa,gorro,6,0.6799999999999999,5,1.1115724089500345,R3 non-hub connector
+espanol,4,ropa,guante,1,0.6399999999999999,2,-0.5825473030150259,R3 non-hub connector
+espanol,4,ropa,guantes,6,0.5625,5,1.1115724089500345,R2 peripheral
+espanol,4,ropa,jeans,5,0,2,-0.8811448500418246,R1 ultraperipheral
+espanol,4,ropa,jersey,1,0.6858710562414266,12,1.1386151831657323,R3 non-hub connector
+espanol,4,ropa,leggins,1,0.5,1,-0.7546635516331017,R2 peripheral
+espanol,4,ropa,leotardo,6,0.5,1,-1.3585884998278202,R2 peripheral
+espanol,4,ropa,mallas,1,0.5,1,-0.7546635516331017,R2 peripheral
+espanol,4,ropa,manopla,3,0.5,1,-0.6189572748648391,R2 peripheral
+espanol,4,ropa,medias,3,0.44897959183673464,5,0.7565033359459147,R2 peripheral
+espanol,4,ropa,mono,3,0,2,-0.2750921221621507,R1 ultraperipheral
+espanol,4,ropa,pantalon,5,0.6727430555555556,23,1.7008144779877084,R3 non-hub connector
+espanol,4,ropa,pantalon corto,2,0.72,4,-0.3408939592332403,R3 non-hub connector
+espanol,4,ropa,pantalon largo,2,0,2,-0.6533800885303772,R1 ultraperipheral
+espanol,4,ropa,peto,6,0.75,1,-1.3585884998278202,R3 non-hub connector
+espanol,4,ropa,pijama,3,0,5,0.7565033359459147,R1 ultraperipheral
+espanol,4,ropa,playero,2,0.485207100591716,9,0.4403213640096021,R2 peripheral
+espanol,4,ropa,polo,5,0.5714285714285714,4,-0.6352439616580596,R2 peripheral
+espanol,4,ropa,rodillera,3,0.6213151927437641,12,3.1635594048647335,R6 connector hub
+espanol,4,ropa,ropa interior,2,0,2,-0.6533800885303772,R1 ultraperipheral
+espanol,4,ropa,sombrero,6,0.6666666666666667,3,-0.12350804543889285,R3 non-hub connector
+espanol,4,ropa,sudadera,1,0.5138888888888888,16,1.8270801776380354,R2 peripheral
+espanol,4,ropa,top,3,0.7222222222222222,4,0.4126381832432262,R3 non-hub connector
+espanol,4,ropa,vaquero,5,0.5408163265306122,9,-0.020491740698647013,R2 peripheral
+espanol,4,ropa,vestido,5,0.609375,9,-0.020491740698647013,R2 peripheral
+espanol,4,ropa,zapatilla,3,0.5,2,-0.2750921221621507,R2 peripheral
+espanol,4,ropa,pajarita,6,0.625,2,-0.7410482726333565,R3 non-hub connector
+espanol,4,ropa,short,3,0.6666666666666667,1,-0.6189572748648391,R3 non-hub connector
+espanol,4,ropa,zapato,2,0.7239506172839507,15,1.3777797519010129,R3 non-hub connector
+espanol,4,ropa,leotardos,5,0,2,-0.8811448500418246,R1 ultraperipheral
+espanol,4,ropa,sujetador,4,0,1,-0.5,R1 ultraperipheral
+espanol,4,ropa,tirante,4,0.5,1,-0.5,R2 peripheral
+espanol,4,ropa,sueter,3,0.5,1,-0.6189572748648391,R2 peripheral
+espanol,4,ropa,uniforme,2,0.6666666666666667,3,-0.49713702388180875,R3 non-hub connector
+espanol,4,ropa,tacon,3,0.5,1,-0.6189572748648391,R2 peripheral
+espanol,4,ropa,prendedor,1,0,2,-0.5825473030150259,R1 ultraperipheral
+espanol,5,animales,abeja,1,0.3571428571428572,11,1.1597851860281614,R2 peripheral
+espanol,5,animales,aguila,2,0.6111111111111112,3,0.17474632357369826,R2 peripheral
+espanol,5,animales,ajolote,3,0,1,-1.1541283851332664,R1 ultraperipheral
+espanol,5,animales,anguila,4,0.5,1,-0.812917831738228,R2 peripheral
+espanol,5,animales,arana,4,0.625,2,-0.5326013380353907,R3 non-hub connector
+espanol,5,animales,ardilla,4,0.5,4,0.028031649370283747,R2 peripheral
+espanol,5,animales,avestruz,4,0.375,3,-0.2522848443325535,R2 peripheral
+espanol,5,animales,avispa,1,0.375,3,-0.4484502719308891,R2 peripheral
+espanol,5,animales,ballena,5,0.4444444444444444,2,-0.7022627842462926,R2 peripheral
+espanol,5,animales,basilisco,2,0.5,1,-0.6195551472158394,R2 peripheral
+espanol,5,animales,buho,4,0.56,3,-0.2522848443325535,R2 peripheral
+espanol,5,animales,burro,1,0.2777777777777777,5,-0.04639140744112647,R2 peripheral
+espanol,5,animales,caballito de mar,2,0,1,-0.6195551472158394,R1 ultraperipheral
+espanol,5,animales,caballo,1,0.6783999999999999,13,1.561844050517924,R3 non-hub connector
+espanol,5,animales,cabra,1,0.41666666666666663,9,0.7577263215383988,R2 peripheral
+espanol,5,animales,caiman,2,0.5,1,-0.6195551472158394,R2 peripheral
+espanol,5,animales,camaleon,2,0.75,3,0.17474632357369826,R3 non-hub connector
+espanol,5,animales,camello,6,0.625,2,-0.6380657661547641,R3 non-hub connector
+espanol,5,animales,cangrejo,2,0.4444444444444444,2,-0.22240441182107054,R2 peripheral
+espanol,5,animales,canguro,5,0.6111111111111112,3,-0.47881553471338134,R2 peripheral
+espanol,5,animales,capibara,5,0.72,2,-0.7022627842462926,R3 non-hub connector
+espanol,5,animales,caracol,5,0.375,3,-0.47881553471338134,R2 peripheral
+espanol,5,animales,castor,2,0.5,1,-0.6195551472158394,R2 peripheral
+espanol,5,animales,cebra,6,0,2,-0.6380657661547641,R1 ultraperipheral
+espanol,5,animales,cerdo,1,0.43767313019390586,14,1.7628734827628056,R2 peripheral
+espanol,5,animales,ciguena,4,0,1,-0.812917831738228,R1 ultraperipheral
+espanol,5,animales,cisne,4,0,2,-0.5326013380353907,R1 ultraperipheral
+espanol,5,animales,cobaya,4,0,2,-0.5326013380353907,R1 ultraperipheral
+espanol,5,animales,cobra,4,0,1,-0.812917831738228,R1 ultraperipheral
+espanol,5,animales,cocodrilo,5,0.685,9,0.8618679624840863,R3 non-hub connector
+espanol,5,animales,colibri,4,0,2,-0.5326013380353907,R1 ultraperipheral
+espanol,5,animales,conejo,4,0.8032,7,0.8689811304787954,R4 non-hub kinless
+espanol,5,animales,delfin,5,0.48611111111111116,8,0.638420712951175,R2 peripheral
+espanol,5,animales,elefante,6,0.74609375,13,0.6097072876589967,R3 non-hub connector
+espanol,5,animales,escarabajo,2,0,2,-0.22240441182107054,R1 ultraperipheral
+espanol,5,animales,flamenco,4,0.375,3,-0.2522848443325535,R2 peripheral
+espanol,5,animales,foca,6,0,4,-0.4111979381886257,R1 ultraperipheral
+espanol,5,animales,gallina,1,0.625,9,0.7577263215383988,R3 non-hub connector
+espanol,5,animales,gallo,1,0.375,3,-0.4484502719308891,R2 peripheral
+espanol,5,animales,gato,3,0.7008868583714056,29,0.6085404212520861,R3 non-hub connector
+espanol,5,animales,gaviota,5,0,2,-0.7022627842462926,R1 ultraperipheral
+espanol,5,animales,gorila,2,0.5714285714285714,4,0.5718970589684671,R2 peripheral
+espanol,5,animales,gueco,2,0.5,1,-0.6195551472158394,R2 peripheral
+espanol,5,animales,guepardo,1,0,2,-0.6494797041757705,R1 ultraperipheral
+espanol,5,animales,gusano,2,0,1,-0.6195551472158394,R1 ultraperipheral
+espanol,5,animales,hamster,4,0.6799999999999999,5,0.308348143073121,R3 non-hub connector
+espanol,5,animales,hiena,6,0,2,-0.6380657661547641,R1 ultraperipheral
+espanol,5,animales,hipopotamo,6,0.375,3,-0.524631852171695,R2 peripheral
+espanol,5,animales,hormiga,1,0.6446280991735538,6,0.15463802480375485,R3 non-hub connector
+espanol,5,animales,hosca,1,0,1,-0.8505091364206517,R1 ultraperipheral
+espanol,5,animales,jabali,1,0.625,2,-0.6494797041757705,R3 non-hub connector
+espanol,5,animales,jaguar,2,0,2,-0.22240441182107054,R1 ultraperipheral
+espanol,5,animales,jirafa,6,0.6454293628808864,21,1.51717859952355,R3 non-hub connector
+espanol,5,animales,koala,5,0.5625,5,-0.03192103564755884,R2 peripheral
+espanol,5,animales,lagartija,2,0.7222222222222222,5,0.9690477943632358,R3 non-hub connector
+espanol,5,animales,lemur,2,0,2,-0.22240441182107054,R1 ultraperipheral
+espanol,5,animales,leon,6,0.6046511627906976,25,1.9709142554558268,R2 peripheral
+espanol,5,animales,leopardo,6,0.40625,6,-0.18433011022248738,R2 peripheral
+espanol,5,animales,liebre,2,0.5,1,-0.6195551472158394,R2 peripheral
+espanol,5,animales,lobo,5,0.5,4,-0.2553682851804701,R2 peripheral
+espanol,5,animales,loro,1,0.7346938775510204,3,-0.4484502719308891,R3 non-hub connector
+espanol,5,animales,macaco,2,0,2,-0.22240441182107054,R1 ultraperipheral
+espanol,5,animales,mariquita,1,0.625,2,-0.6494797041757705,R3 non-hub connector
+espanol,5,animales,medusa,1,0.625,2,-0.6494797041757705,R3 non-hub connector
+espanol,5,animales,mono,2,0.7676767676767677,13,4.146253677521386,R7 kinless hub
+espanol,5,animales,mosca,1,0.40816326530612246,5,-0.04639140744112647,R2 peripheral
+espanol,5,animales,mosquito,1,0.5625,5,-0.04639140744112647,R2 peripheral
+espanol,5,animales,nu,1,0.5,1,-0.8505091364206517,R2 peripheral
+espanol,5,animales,oca,5,0,1,-0.9257100337792039,R1 ultraperipheral
+espanol,5,animales,ornitorrinco,2,0.6122448979591837,4,0.5718970589684671,R2 peripheral
+espanol,5,animales,oso,5,0.71280276816609,8,0.638420712951175,R3 non-hub connector
+espanol,5,animales,oso panda,4,0.375,3,-0.2522848443325535,R2 peripheral
+espanol,5,animales,oveja,1,0.3842975206611571,17,2.3659617794974497,R2 peripheral
+espanol,5,animales,pajaro,4,0.740484429065744,7,0.8689811304787954,R3 non-hub connector
+espanol,5,animales,paloma,5,0.56,3,-0.47881553471338134,R2 peripheral
+espanol,5,animales,panda,5,0.2777777777777777,5,-0.03192103564755884,R2 peripheral
+espanol,5,animales,pantera,6,0.625,2,-0.6380657661547641,R3 non-hub connector
+espanol,5,animales,pato,6,0.72,4,-0.4111979381886257,R3 non-hub connector
+espanol,5,animales,perezoso,2,0.5,1,-0.6195551472158394,R2 peripheral
+espanol,5,animales,perro,3,0.6305705955851728,28,0.5455879638811806,R3 non-hub connector
+espanol,5,animales,pez,5,0.7658402203856749,13,1.7556569606157313,R3 non-hub connector
+espanol,5,animales,pez globo,5,0,2,-0.7022627842462926,R1 ultraperipheral
+espanol,5,animales,rana,2,0.6799999999999999,5,0.9690477943632358,R3 non-hub connector
+espanol,5,animales,rata,4,0.6776859504132231,5,0.308348143073121,R3 non-hub connector
+espanol,5,animales,raton,4,0.71280276816609,15,3.111513080101493,R6 connector hub
+espanol,5,animales,serpiente,4,0.752,10,1.709930611587307,R3 non-hub connector
+espanol,5,animales,tiburon,5,0.620752984389348,19,3.096340457813199,R6 connector hub
+espanol,5,animales,tigre,6,0.622906292440018,27,2.197782083421965,R3 non-hub connector
+espanol,5,animales,toro,1,0.5,1,-0.8505091364206517,R2 peripheral
+espanol,5,animales,saltamontes,2,0,2,-0.22240441182107054,R1 ultraperipheral
+espanol,5,animales,puma,6,0.2777777777777777,5,-0.29776402420555653,R2 peripheral
+espanol,5,animales,oruga,1,0,2,-0.6494797041757705,R1 ultraperipheral
+espanol,5,animales,pony,1,0,1,-0.8505091364206517,R1 ultraperipheral
+espanol,5,animales,potro,1,0.5,1,-0.8505091364206517,R2 peripheral
+espanol,5,animales,vaca,1,0.46712018140589573,15,1.963902915007687,R2 peripheral
+espanol,5,animales,iguana,2,0.5,1,-0.6195551472158394,R2 peripheral
+espanol,5,animales,lagarto,6,0.625,2,-0.6380657661547641,R3 non-hub connector
+espanol,5,animales,rinoceronte,5,0.6666666666666667,3,-0.47881553471338134,R3 non-hub connector
+espanol,5,animales,tortuga,5,0.4027777777777778,9,0.8618679624840863,R2 peripheral
+espanol,5,animales,pavo real,4,0,1,-0.812917831738228,R1 ultraperipheral
+espanol,5,animales,morsa,6,0.375,3,-0.524631852171695,R2 peripheral
+espanol,5,animales,pinguino,5,0.375,3,-0.47881553471338134,R2 peripheral
+espanol,5,animales,zorro,6,0.5,1,-0.7514996801378332,R2 peripheral
+espanol,5,animales,pollito,1,0.5,1,-0.8505091364206517,R2 peripheral
+espanol,5,animales,perra,2,0.5,1,-0.6195551472158394,R2 peripheral
+espanol,5,animales,topo,1,0,2,-0.6494797041757705,R1 ultraperipheral
+espanol,5,animales,simio,2,0,2,-0.22240441182107054,R1 ultraperipheral
+espanol,5,animales,sapo,2,0,3,0.17474632357369826,R1 ultraperipheral
+espanol,5,animales,oso polar,5,0,2,-0.7022627842462926,R1 ultraperipheral
+espanol,5,animales,panda rojo,5,0,2,-0.7022627842462926,R1 ultraperipheral
+espanol,5,animales,unicornio,4,0,1,-0.812917831738228,R1 ultraperipheral
+espanol,5,cuerpo,ano,1,0.5,1,-0.8303526662314563,R2 peripheral
+espanol,5,cuerpo,antebrazo,2,0.6666666666666667,1,-1.124087084154585,R3 non-hub connector
+espanol,5,cuerpo,barriga,1,0.6701388888888888,8,2.5769565503734846,R6 connector hub
+espanol,5,cuerpo,biceps,3,0,1,-0.8466163773786312,R1 ultraperipheral
+espanol,5,cuerpo,boca,3,0.3828125,37,1.5469587209693314,R2 peripheral
+espanol,5,cuerpo,brazo,2,0.6728181468665898,25,0.7660975669079017,R3 non-hub connector
+espanol,5,cuerpo,cabeza,4,0.7166337935568705,12,0.20440824299673907,R3 non-hub connector
+espanol,5,cuerpo,cadera,1,0.671280276816609,6,1.6034396313435015,R3 non-hub connector
+espanol,5,cuerpo,cara,3,0.4444444444444444,2,-0.7801281802022989,R2 peripheral
+espanol,5,cuerpo,ceja,3,0.395,15,0.08421838309002096,R2 peripheral
+espanol,5,cuerpo,cerebro,1,0.4444444444444444,2,-0.34359420671646473,R2 peripheral
+espanol,5,cuerpo,cintura,1,0.375,3,0.14316425279852685,R2 peripheral
+espanol,5,cuerpo,codo,2,0.4390243902439025,29,1.0811283420849827,R2 peripheral
+espanol,5,cuerpo,columna vertebral,4,0,2,-0.8176329719869563,R1 ultraperipheral
+espanol,5,cuerpo,corazon,1,0,4,0.6299227123135184,R1 ultraperipheral
+espanol,5,cuerpo,coxis,1,0.625,2,-0.34359420671646473,R3 non-hub connector
+espanol,5,cuerpo,cuello,4,0.6314878892733564,19,0.9198370934853258,R3 non-hub connector
+espanol,5,cuerpo,cuerpo,3,0,2,-0.7801281802022989,R1 ultraperipheral
+espanol,5,cuerpo,culo,5,0.6666666666666667,3,1.224744871391589,R3 non-hub connector
+espanol,5,cuerpo,dedo,2,0.5964181591003749,28,1.0023706482907124,R2 peripheral
+espanol,5,cuerpo,dedo de la mano,4,0,2,-0.8176329719869563,R1 ultraperipheral
+espanol,5,cuerpo,dedo del pie,4,0.5185185185185186,6,-0.40881648599347814,R2 peripheral
+espanol,5,cuerpo,diente,3,0.6272189349112426,7,-0.4476871943206374,R3 non-hub connector
+espanol,5,cuerpo,espalda,1,0.6446280991735538,5,1.11668117182851,R3 non-hub connector
+espanol,5,cuerpo,espinilla,1,0,2,-0.34359420671646473,R1 ultraperipheral
+espanol,5,cuerpo,estomago,6,0.375,3,1.5,R2 peripheral
+espanol,5,cuerpo,frente,3,0.5,4,-0.6471517858496343,R2 peripheral
+espanol,5,cuerpo,gemelo,4,0,2,-0.8176329719869563,R1 ultraperipheral
+espanol,5,cuerpo,hombre,4,0,2,-0.8176329719869563,R1 ultraperipheral
+espanol,5,cuerpo,hombro,2,0.6274238227146816,20,0.3723090979365503,R3 non-hub connector
+espanol,5,cuerpo,hueso,7,0.5,2,0,R2 peripheral
+espanol,5,cuerpo,labio,5,0.625,2,0,R3 non-hub connector
+espanol,5,cuerpo,lengua,3,0.6111111111111112,6,-0.5141753914969697,R2 peripheral
+espanol,5,cuerpo,mano,2,0.5151864667435602,34,1.474916811056334,R2 peripheral
+espanol,5,cuerpo,muneca,2,0.6538461538461539,14,-0.1002370648290713,R3 non-hub connector
+espanol,5,cuerpo,musculo,7,0.5,2,0,R2 peripheral
+espanol,5,cuerpo,muslo,3,0,2,-0.7801281802022989,R1 ultraperipheral
+espanol,5,cuerpo,nalga,1,0,2,-0.34359420671646473,R1 ultraperipheral
+espanol,5,cuerpo,nariz,3,0.32167352537722915,44,2.0123761012036576,R2 peripheral
+espanol,5,cuerpo,oido,3,0.625,2,-0.7801281802022989,R3 non-hub connector
+espanol,5,cuerpo,ojo,3,0.4177777777777779,33,1.2810059322640022,R2 peripheral
+espanol,5,cuerpo,ombligo,4,0.44897959183673464,5,-0.5110206074918476,R2 peripheral
+espanol,5,cuerpo,oreja,3,0.5589177643289427,33,1.2810059322640022,R2 peripheral
+espanol,5,cuerpo,papo,1,0.5,1,-0.8303526662314563,R2 peripheral
+espanol,5,cuerpo,pelo,3,0.57,11,-0.1817344056153082,R2 peripheral
+espanol,5,cuerpo,pelvis,4,0,2,-0.8176329719869563,R1 ultraperipheral
+espanol,5,cuerpo,pie,4,0.6135999999999999,27,1.737470065472282,R2 peripheral
+espanol,5,cuerpo,pierna,4,0.6343894624421502,25,1.533061822475543,R3 non-hub connector
+espanol,5,cuerpo,rodilla,4,0.5857438016528925,26,1.6352659439739126,R2 peripheral
+espanol,5,cuerpo,sistema digestivo,8,0.5,1,0,R2 peripheral
+espanol,5,cuerpo,talon,4,0.21875,7,-0.3066123644951086,R2 peripheral
+espanol,5,cuerpo,teta,5,0.5,1,-1.224744871391589,R2 peripheral
+espanol,5,cuerpo,tronco,2,0.6111111111111112,2,-1.0453293903603145,R2 peripheral
+espanol,5,cuerpo,pecho,1,0.625,4,0.6299227123135184,R3 non-hub connector
+espanol,5,cuerpo,tobillo,4,0.5622222222222222,19,0.9198370934853258,R2 peripheral
+espanol,5,cuerpo,torso,1,0.625,2,-0.34359420671646473,R3 non-hub connector
+espanol,5,cuerpo,una,2,0.6592,13,-0.17899475862334158,R3 non-hub connector
+espanol,5,cuerpo,intestino,6,0.5,1,-0.5,R2 peripheral
+espanol,5,cuerpo,pene,6,0.5,1,-0.5,R2 peripheral
+espanol,5,cuerpo,gluteo,2,0.5,1,-1.124087084154585,R2 peripheral
+espanol,5,cuerpo,pestana,3,0.345679012345679,7,-0.4476871943206374,R2 peripheral
+espanol,5,cuerpo,costilla,4,0,1,-0.9198370934853258,R1 ultraperipheral
+espanol,5,cuerpo,pulmon,1,0,1,-0.8303526662314563,R1 ultraperipheral
+espanol,5,cuerpo,vena,1,0.5,1,-0.8303526662314563,R2 peripheral
+espanol,5,cuerpo,nuca,4,0.375,3,-0.7154288504885867,R2 peripheral
+espanol,5,cuerpo,sobaco,5,0.625,2,0,R3 non-hub connector
+espanol,5,cuerpo,papila gustativa,1,0,1,-0.8303526662314563,R1 ultraperipheral
+espanol,5,cuerpo,timpano,6,0,1,-0.5,R1 ultraperipheral
+espanol,5,cuerpo,pompis,2,0,1,-1.124087084154585,R1 ultraperipheral
+espanol,5,cuerpo,sistema locomotor,8,0.5,1,0,R2 peripheral
+espanol,5,cuerpo,trasero,1,0.5,1,-0.8303526662314563,R2 peripheral
+espanol,5,frutas,aceituna,1,0.5,1,-0.6403837961957098,R2 peripheral
+espanol,5,frutas,acelga,1,0,1,-0.6403837961957098,R1 ultraperipheral
+espanol,5,frutas,aguacate,2,0.7022222222222222,7,-0.3058188677242055,R3 non-hub connector
+espanol,5,frutas,ajo,1,0.5,1,-0.6403837961957098,R2 peripheral
+espanol,5,frutas,albaricoque,3,0.625,2,-0.316227766016838,R3 non-hub connector
+espanol,5,frutas,alcachofa,1,0.5,1,-0.6403837961957098,R2 peripheral
+espanol,5,frutas,arandano,3,0.6599999999999999,4,0.7378647873726218,R3 non-hub connector
+espanol,5,frutas,banana,4,0,1,-0.8594194690069608,R1 ultraperipheral
+espanol,5,frutas,berenjena,5,0.48,3,-1.1059571358326148,R2 peripheral
+espanol,5,frutas,boniato,1,0,2,-0.5061097744127384,R1 ultraperipheral
+espanol,5,frutas,brocoli,1,0.6575963718820862,9,0.43380837806806155,R3 non-hub connector
+espanol,5,frutas,cacao,2,0.5,1,-1.223275470896822,R2 peripheral
+espanol,5,frutas,calabacin,1,0.56,6,0.03098631271914726,R2 peripheral
+espanol,5,frutas,calabaza,1,0.6111111111111112,3,-0.371835752629767,R2 peripheral
+espanol,5,frutas,cebolla,1,0.5318559556786704,12,0.8366304434169758,R2 peripheral
+espanol,5,frutas,cereza,2,0.6848072562358276,10,0.15290943386210276,R3 non-hub connector
+espanol,5,frutas,ciruela,2,0.6599999999999999,5,-0.611637735448411,R3 non-hub connector
+espanol,5,frutas,coco,3,0.625,1,-0.8432740427115679,R3 non-hub connector
+espanol,5,frutas,coliflor,4,0.7768595041322315,3,0.4774552605594228,R3 non-hub connector
+espanol,5,frutas,datil,3,0,2,-0.316227766016838,R1 ultraperipheral
+espanol,5,frutas,esparrago,1,0,4,-0.23756173084679558,R1 ultraperipheral
+espanol,5,frutas,espera,1,0.5,1,-0.6403837961957098,R2 peripheral
+espanol,5,frutas,frambuesa,3,0.345679012345679,7,2.319003617456812,R2 peripheral
+espanol,5,frutas,frejoles,4,0.5,1,-0.8594194690069608,R2 peripheral
+espanol,5,frutas,fresa,2,0.6245674740484428,18,1.3761849047589247,R3 non-hub connector
+espanol,5,frutas,fruta del dragon,5,0.4444444444444444,2,-1.188218410398677,R2 peripheral
+espanol,5,frutas,fruto rojo,3,0.5,1,-0.8432740427115679,R2 peripheral
+espanol,5,frutas,granada,4,0.7346938775510204,2,-0.190982104223769,R3 non-hub connector
+espanol,5,frutas,guindilla,1,0,1,-0.6403837961957098,R1 ultraperipheral
+espanol,5,frutas,guisante,1,0.375,3,-0.371835752629767,R2 peripheral
+espanol,5,frutas,kiwi,2,0.59375,12,0.4587283015863083,R2 peripheral
+espanol,5,frutas,lechuga,1,0.554421768707483,26,2.7164667483785756,R6 connector hub
+espanol,5,frutas,lima,4,0.64,5,1.8143299901258063,R3 non-hub connector
+espanol,5,frutas,limon,4,0.743801652892562,3,0.4774552605594228,R3 non-hub connector
+espanol,5,frutas,macedonia,1,0,1,-0.6403837961957098,R1 ultraperipheral
+espanol,5,frutas,maiz,1,0,2,-0.5061097744127384,R1 ultraperipheral
+espanol,5,frutas,mandarina,5,0.48652202498356345,27,0.8683134537528796,R2 peripheral
+espanol,5,frutas,mango,5,0.6172839506172839,5,-0.9414345867004902,R2 peripheral
+espanol,5,frutas,manzana,5,0.5586776859504132,34,1.4441423757153153,R2 peripheral
+espanol,5,frutas,maracuya,2,0,2,-1.0703660370347192,R1 ultraperipheral
+espanol,5,frutas,melocoton,2,0.5541022592152199,18,1.3761849047589247,R2 peripheral
+espanol,5,frutas,melon,2,0.4652777777777777,17,1.223275470896822,R2 peripheral
+espanol,5,frutas,mora,3,0.7,4,0.7378647873726218,R3 non-hub connector
+espanol,5,frutas,name,1,0.5,1,-0.6403837961957098,R2 peripheral
+espanol,5,frutas,naranja,5,0.566358024691358,22,0.45700708092256825,R2 peripheral
+espanol,5,frutas,nectarina,2,0.40625,6,-0.4587283015863083,R2 peripheral
+espanol,5,frutas,papaya,2,0.625,2,-1.0703660370347192,R3 non-hub connector
+espanol,5,frutas,paraguayo,3,0.78,2,-0.316227766016838,R3 non-hub connector
+espanol,5,frutas,patata,1,0.4970414201183433,9,0.43380837806806155,R2 peripheral
+espanol,5,frutas,pepinillo,1,0,2,-0.5061097744127384,R1 ultraperipheral
+espanol,5,frutas,pepino,1,0,3,-0.371835752629767,R1 ultraperipheral
+espanol,5,frutas,pera,5,0.5895316804407713,19,0.21022325722438148,R2 peripheral
+espanol,5,frutas,perejil,3,0.5,1,-0.8432740427115679,R2 peripheral
+espanol,5,frutas,pimiento,1,0.375,6,0.03098631271914726,R2 peripheral
+espanol,5,frutas,pina,5,0.698961937716263,8,-0.6946507630023034,R3 non-hub connector
+espanol,5,frutas,platano,5,0.664090368608799,28,0.9505747283189419,R3 non-hub connector
+espanol,5,frutas,puerro,1,0.4444444444444444,4,-0.23756173084679558,R2 peripheral
+espanol,5,frutas,seta,1,0.5,1,-0.6403837961957098,R2 peripheral
+espanol,5,frutas,tomate,1,0.6074380165289255,25,2.582192726595604,R6 connector hub
+espanol,5,frutas,uva,2,0.6439909297052154,10,0.15290943386210276,R3 non-hub connector
+espanol,5,frutas,zanahoria,1,0.43333333333333346,22,2.17937066124669,R2 peripheral
+espanol,5,frutas,repollo,1,0.375,3,-0.371835752629767,R2 peripheral
+espanol,5,frutas,sandia,2,0.43478260869565233,17,1.223275470896822,R2 peripheral
+espanol,5,frutas,remolacha,4,0.5,1,-0.8594194690069608,R2 peripheral
+espanol,5,frutas,uva roja,2,0.5,1,-1.223275470896822,R2 peripheral
+espanol,5,frutas,rabano,3,0,2,-0.316227766016838,R1 ultraperipheral
+espanol,5,ropa,abrigo,1,0.6682520808561236,9,2.934019938265213,R6 connector hub
+espanol,5,ropa,anillo,2,0.375,3,0,R2 peripheral
+espanol,5,ropa,anorak,1,0,2,-0.07156146190890757,R1 ultraperipheral
+espanol,5,ropa,banador,3,0.31999999999999984,4,0.4907285601011845,R2 peripheral
+espanol,5,ropa,bata,3,0.375,3,-0.061341070012648095,R2 peripheral
+espanol,5,ropa,bikini,1,0.5,1,-0.5009302333623533,R2 peripheral
+espanol,5,ropa,blusa,1,0.5,1,-0.5009302333623533,R2 peripheral
+espanol,5,ropa,bota,4,0.48979591836734704,3,-0.4307365214739601,R2 peripheral
+espanol,5,ropa,braga,5,0.6399999999999999,2,-0.22792115291927598,R3 non-hub connector
+espanol,5,ropa,bufanda,4,0.6278240190249703,16,1.8505717218881252,R3 non-hub connector
+espanol,5,ropa,calcetin,6,0.56476468138275715,30,0.7960546704532212,R2 peripheral
+espanol,5,ropa,calentador,5,0.5,1,-0.6267831705280088,R2 peripheral
+espanol,5,ropa,calzoncillo,5,0.39669421487603307,8,2.165250952733121,R2 peripheral
+espanol,5,ropa,camisa,6,0.45369406867845985,22,0.23176275215726688,R2 peripheral
+espanol,5,ropa,camiseta,6,0.42091836734693877,42,1.6424925478971526,R2 peripheral
+espanol,5,ropa,camiseta interior,5,0.71875,3,0.17094086468945685,R3 non-hub connector
+espanol,5,ropa,camison,1,0,2,-0.07156146190890757,R1 ultraperipheral
+espanol,5,ropa,chaleco,1,0.5925925925925926,4,0.787176080997984,R2 peripheral
+espanol,5,ropa,chancla,3,0.56,3,-0.061341070012648095,R2 peripheral
+espanol,5,ropa,chaqueta,6,0.44077134986225897,24,0.37283573173125545,R2 peripheral
+espanol,5,ropa,chubasquero,1,0.5,2,-0.07156146190890757,R2 peripheral
+espanol,5,ropa,cinturon,5,0.5,1,-0.6267831705280088,R2 peripheral
+espanol,5,ropa,collar,2,0.375,3,0,R2 peripheral
+espanol,5,ropa,corbata,6,0,1,-1.2495035333696132,R1 ultraperipheral
+espanol,5,ropa,culote,3,0,1,-1.1654803302403134,R1 ultraperipheral
+espanol,5,ropa,diadema,2,0,2,-1.118033988749895,R1 ultraperipheral
+espanol,5,ropa,falda,6,0.4421487603305785,16,-0.19145618656469884,R2 peripheral
+espanol,5,ropa,gabardina,1,0.5,1,-0.5009302333623533,R2 peripheral
+espanol,5,ropa,gafas de sol,4,0,1,-0.7817070204527424,R1 ultraperipheral
+espanol,5,ropa,gorra,4,0.591715976331361,7,0.27120447648360463,R2 peripheral
+espanol,5,ropa,gorro,4,0.5945303210463734,16,1.8505717218881252,R2 peripheral
+espanol,5,ropa,guante,4,0.5612244897959184,7,0.27120447648360463,R2 peripheral
+espanol,5,ropa,guantes,4,0.49586776859504145,5,-0.07976602249517774,R2 peripheral
+espanol,5,ropa,jersey,6,0.5710059171597632,16,-0.19145618656469884,R2 peripheral
+espanol,5,ropa,leggins,3,0.5,2,-0.6134107001264807,R2 peripheral
+espanol,5,ropa,leotardo,1,0.5,1,-0.5009302333623533,R2 peripheral
+espanol,5,ropa,medias,3,0.58,5,1.0427981902150172,R2 peripheral
+espanol,5,ropa,mono,3,0.5,1,-1.1654803302403134,R2 peripheral
+espanol,5,ropa,munequera,7,0.4444444444444444,1,0,R2 peripheral
+espanol,5,ropa,oreja,1,0.5,1,-0.5009302333623533,R2 peripheral
+espanol,5,ropa,orejeras,3,0.5,1,-1.1654803302403134,R2 peripheral
+espanol,5,ropa,pantalon,6,0.3208000000000001,41,1.5719560581101584,R2 peripheral
+espanol,5,ropa,pantalon campana,3,0,2,-0.6134107001264807,R1 ultraperipheral
+espanol,5,ropa,pantalon corto,3,0.6875,7,2.146937450442682,R3 non-hub connector
+espanol,5,ropa,pantalon largo,3,0.5,4,0.4907285601011845,R2 peripheral
+espanol,5,ropa,pendiente,2,0,4,1.118033988749895,R1 ultraperipheral
+espanol,5,ropa,playero,6,0.5,8,-0.7557481048606531,R2 peripheral
+espanol,5,ropa,polo,3,0.5416666666666666,4,0.4907285601011845,R2 peripheral
+espanol,5,ropa,short,3,0.4444444444444444,4,0.4907285601011845,R2 peripheral
+espanol,5,ropa,sombrero,3,0.7777777777777778,1,-1.1654803302403134,R3 non-hub connector
+espanol,5,ropa,sudadera,6,0.49722991689750695,26,0.5139087113052441,R2 peripheral
+espanol,5,ropa,tacon,6,0,2,-1.178967043582619,R1 ultraperipheral
+espanol,5,ropa,top,3,0.6,6,1.5948678203288498,R2 peripheral
+espanol,5,ropa,katiuska,1,0,1,-0.5009302333623533,R1 ultraperipheral
+espanol,5,ropa,ropa interior,3,0.31999999999999984,4,0.4907285601011845,R2 peripheral
+espanol,5,ropa,vaquero,6,0.375,3,-1.1084305537956247,R2 peripheral
+espanol,5,ropa,zapato,6,0.4920634920634921,29,0.7255181806662269,R2 peripheral
+espanol,5,ropa,pulsera,2,0,4,1.118033988749895,R1 ultraperipheral
+espanol,5,ropa,zapatilla,3,0.48,3,-0.061341070012648095,R2 peripheral
+espanol,5,ropa,traje,3,0.6666666666666667,1,-1.1654803302403134,R3 non-hub connector
+espanol,5,ropa,manopla,4,0.4444444444444444,2,-0.6062217709633513,R2 peripheral
+espanol,5,ropa,orejera,4,0.5,1,-0.7817070204527424,R2 peripheral
+espanol,5,ropa,panuelo,4,0.5,1,-0.7817070204527424,R2 peripheral
+espanol,5,ropa,peto,6,0,2,-1.178967043582619,R1 ultraperipheral
+espanol,5,ropa,vestido,2,0.6020408163265307,2,-1.118033988749895,R2 peripheral
+espanol,5,ropa,sujetador,5,0,2,-0.22792115291927598,R1 ultraperipheral
+espanol,5,ropa,pijama,1,0.5,1,-0.5009302333623533,R2 peripheral
+espanol,5,ropa,termica,5,0.5,1,-0.6267831705280088,R2 peripheral
+espanol,5,ropa,tacones,4,0.5,1,-0.7817070204527424,R2 peripheral
+espanol,5,ropa,tobillera,7,0,1,0,R1 ultraperipheral
+espanol,6,animales,abeja,1,0.4027777777777778,9,1.5511628238538036,R2 peripheral
+espanol,6,animales,aguila,2,0.7377777777777778,7,1.9225598974127653,R3 non-hub connector
+espanol,6,animales,ajolote,3,0,2,-0.693950519056695,R1 ultraperipheral
+espanol,6,animales,anaconda,4,0,2,-0.7071394714517547,R1 ultraperipheral
+espanol,6,animales,anguila electrica,1,0,1,-1.0461330672502398,R1 ultraperipheral
+espanol,6,animales,arana,1,0.611111111111111,7,0.9018388510777928,R2 peripheral
+espanol,6,animales,ardilla,1,0.6875,4,-0.07214710808622346,R3 non-hub connector
+espanol,6,animales,avestruz,3,0.5185185185185186,6,-0.16750529770334016,R2 peripheral
+espanol,6,animales,avispa,1,0.53125,5,0.25251487830178193,R2 peripheral
+espanol,6,animales,babosa,1,0.2777777777777777,5,0.25251487830178193,R2 peripheral
+espanol,6,animales,ballena,5,0.654320987654321,10,1.0152541782449074,R3 non-hub connector
+espanol,6,animales,ballena azul,3,0.5,1,-0.8255618243950338,R2 peripheral
+espanol,6,animales,ballena jorobada,5,0,2,-0.634533861403067,R1 ultraperipheral
+espanol,6,animales,bisonte,6,0.5,1,-1.1126972805283737,R2 peripheral
+espanol,6,animales,boa,1,0,2,-0.7214710808622343,R1 ultraperipheral
+espanol,6,animales,buey,2,0.5,1,-0.8459263548616169,R2 peripheral
+espanol,6,animales,bufalo,6,0.625,2,0.18544954675472886,R3 non-hub connector
+espanol,6,animales,buho,7,0,2,-0.4635235823621443,R1 ultraperipheral
+espanol,6,animales,buitre,6,0,2,0.18544954675472886,R1 ultraperipheral
+espanol,6,animales,burro,8,0.6122448979591837,4,-0.3749812076745462,R2 peripheral
+espanol,6,animales,caballo,8,0.6734693877551021,15,1.795962626230721,R3 non-hub connector
+espanol,6,animales,cabra,8,0.5625,5,-0.17762267731952192,R2 peripheral
+espanol,6,animales,cacatua,9,0.5,1,-0.8406728074767075,R2 peripheral
+espanol,6,animales,calamar,9,0.75,1,-0.8406728074767075,R3 non-hub connector
+espanol,6,animales,camaleon,7,0.7777777777777778,1,-0.7982906140681374,R3 non-hub connector
+espanol,6,animales,camello,9,0.72,2,-0.36028834606144605,R3 non-hub connector
+espanol,6,animales,cangrejo,9,0.75,3,0.12009611535381536,R3 non-hub connector
+espanol,6,animales,canguro,5,0,1,-0.8407573663590638,R1 ultraperipheral
+espanol,6,animales,capibara,6,0.48,3,1.4835963740378313,R2 peripheral
+espanol,6,animales,caracol,1,0.485207100591716,9,1.5511628238538036,R2 peripheral
+espanol,6,animales,cebra,3,0.75,3,-0.5623392137183564,R3 non-hub connector
+espanol,6,animales,cerdo,8,0.640625,9,0.6118114441005752,R3 non-hub connector
+espanol,6,animales,chimpance,9,0.6666666666666667,3,0.12009611535381536,R3 non-hub connector
+espanol,6,animales,ciempies,3,0.5,2,-0.693950519056695,R2 peripheral
+espanol,6,animales,ciervo,5,0.4444444444444444,2,-0.634533861403067,R2 peripheral
+espanol,6,animales,cisne,2,0.5,1,-0.8459263548616169,R2 peripheral
+espanol,6,animales,cocodrilo,3,0.7222222222222222,5,-0.29911660304167886,R3 non-hub connector
+espanol,6,animales,colibri,4,0.7222222222222222,2,-0.7071394714517547,R3 non-hub connector
+espanol,6,animales,conejo,5,0.76,7,0.396583663376917,R3 non-hub connector
+espanol,6,animales,cuervo,7,0.6666666666666667,1,-0.7982906140681374,R3 non-hub connector
+espanol,6,animales,delfin,5,0.6464,14,1.8401481980688945,R3 non-hub connector
+espanol,6,animales,dromedario,9,0,2,-0.36028834606144605,R1 ultraperipheral
+espanol,6,animales,elefante,3,0.640625,18,1.4118303663567244,R3 non-hub connector
+espanol,6,animales,escarabajo,1,0.625,2,-0.7214710808622343,R3 non-hub connector
+espanol,6,animales,escorpion,9,0.6172839506172839,5,1.080865038184338,R2 peripheral
+espanol,6,animales,fenix,4,0.5,1,-0.7751336513990388,R2 peripheral
+espanol,6,animales,foca,6,0.375,3,1.4835963740378313,R2 peripheral
+espanol,6,animales,gacela,5,0,2,-0.634533861403067,R1 ultraperipheral
+espanol,6,animales,gallina,8,0.2265625,14,1.5986040958756966,R2 peripheral
+espanol,6,animales,gallo,8,0.21875,7,0.21709438339052664,R2 peripheral
+espanol,6,animales,gamba,9,0,2,-0.36028834606144605,R1 ultraperipheral
+espanol,6,animales,gambon,9,0,2,-0.36028834606144605,R1 ultraperipheral
+espanol,6,animales,garrapata,1,0.5,1,-1.0461330672502398,R2 peripheral
+espanol,6,animales,gato,4,0.6224000000000001,29,1.1287033871249161,R3 non-hub connector
+espanol,6,animales,gaviota,1,0.375,3,-0.39680909447422885,R2 peripheral
+espanol,6,animales,gorila,9,0.49382716049382713,6,1.5612494995995996,R2 peripheral
+espanol,6,animales,gorrion,2,0.375,3,0.07690239589651056,R2 peripheral
+espanol,6,animales,grillo,1,0.5,1,-1.0461330672502398,R2 peripheral
+espanol,6,animales,guacamayo,8,0,2,-0.7696982683845948,R1 ultraperipheral
+espanol,6,animales,guepardo,3,0.375,6,-0.16750529770334016,R2 peripheral
+espanol,6,animales,gusano,1,0.78125,3,-0.39680909447422885,R3 non-hub connector
+espanol,6,animales,halcon,2,0.56,3,0.07690239589651056,R2 peripheral
+espanol,6,animales,hamster,8,0.75,3,-0.5723397380295705,R3 non-hub connector
+espanol,6,animales,hiena,3,0.6172839506172839,5,-0.29911660304167886,R2 peripheral
+espanol,6,animales,hipopotamo,3,0.4591836734693877,10,0.35893992365001476,R2 peripheral
+espanol,6,animales,hormiga,1,0.6390532544378698,7,0.9018388510777928,R3 non-hub connector
+espanol,6,animales,iguana,7,0,2,-0.4635235823621443,R1 ultraperipheral
+espanol,6,animales,jabali,8,0.7244897959183674,5,-0.17762267731952192,R3 non-hub connector
+espanol,6,animales,jaguar,3,0.5800000000000001,6,-0.16750529770334016,R2 peripheral
+espanol,6,animales,jirafa,3,0.6722164412070759,17,1.2802190610183857,R3 non-hub connector
+espanol,6,animales,koala,5,0,4,-0.2220868514910734,R1 ultraperipheral
+espanol,6,animales,lagartija,7,0.40625,6,0.8755445444618282,R2 peripheral
+espanol,6,animales,lagarto,1,0.6399999999999999,2,-0.7214710808622343,R3 non-hub connector
+espanol,6,animales,leon,3,0.5616319444444444,31,3.122777335755128,R6 connector hub
+espanol,6,animales,leon marino,6,0,2,0.18544954675472886,R1 ultraperipheral
+espanol,6,animales,leopardo,3,0.34666666666666657,12,0.6221625343266922,R2 peripheral
+espanol,6,animales,liebre,7,0.5,1,-0.7982906140681374,R2 peripheral
+espanol,6,animales,lince,8,0,2,-0.7696982683845948,R1 ultraperipheral
+espanol,6,animales,lobo,5,0.6666666666666667,3,-0.4283103564470702,R3 non-hub connector
+espanol,6,animales,lombriz,9,0.5,1,-0.8406728074767075,R2 peripheral
+espanol,6,animales,loro,2,0.82,3,0.07690239589651056,R4 non-hub kinless
+espanol,6,animales,lubina,5,0,4,-0.2220868514910734,R1 ultraperipheral
+espanol,6,animales,luciernaga,1,0,2,-0.7214710808622343,R1 ultraperipheral
+espanol,6,animales,macaco,8,0.625,2,-0.7696982683845948,R3 non-hub connector
+espanol,6,animales,mantarraya,5,0.625,2,-0.634533861403067,R3 non-hub connector
+espanol,6,animales,mariposa,1,0.5625,5,0.25251487830178193,R2 peripheral
+espanol,6,animales,mariquita,1,0.6172839506172839,5,0.25251487830178193,R2 peripheral
+espanol,6,animales,mono,9,0.7928994082840237,7,2.041633961014861,R3 non-hub connector
+espanol,6,animales,morsa,1,0.75,1,-1.0461330672502398,R3 non-hub connector
+espanol,6,animales,mosca,1,0.5510204081632653,9,1.5511628238538036,R2 peripheral
+espanol,6,animales,murcielago,6,0.625,2,0.18544954675472886,R3 non-hub connector
+espanol,6,animales,narval,5,0,2,-0.634533861403067,R1 ultraperipheral
+espanol,6,animales,nutria,5,0.75,3,-0.4283103564470702,R3 non-hub connector
+espanol,6,animales,orangutan,9,0.6446280991735538,6,1.5612494995995996,R3 non-hub connector
+espanol,6,animales,orca,5,0.375,3,-0.4283103564470702,R2 peripheral
+espanol,6,animales,ornitorrinco,2,0,3,0.07690239589651056,R1 ultraperipheral
+espanol,6,animales,oruga,7,0.5,1,-0.7982906140681374,R2 peripheral
+espanol,6,animales,oso,5,0.7100591715976331,6,0.19036015842092016,R3 non-hub connector
+espanol,6,animales,oso hormiguero,6,0,2,0.18544954675472886,R1 ultraperipheral
+espanol,6,animales,oso panda,6,0.375,3,1.4835963740378313,R2 peripheral
+espanol,6,animales,oso pardo,6,0.5,1,-1.1126972805283737,R2 peripheral
+espanol,6,animales,oveja,8,0.4297520661157025,8,0.41445291374555093,R2 peripheral
+espanol,6,animales,pajaro,2,0.7892561983471075,7,1.9225598974127653,R3 non-hub connector
+espanol,6,animales,panda,3,0,2,-0.693950519056695,R1 ultraperipheral
+espanol,6,animales,pantera,3,0.5,4,-0.4307279083800176,R2 peripheral
+espanol,6,animales,perro,4,0.6442307692307693,28,1.060709207177632,R3 non-hub connector
+espanol,6,animales,pez,5,0.744140625,14,1.8401481980688945,R3 non-hub connector
+espanol,6,animales,pez espada,6,0.6666666666666667,1,-1.1126972805283737,R3 non-hub connector
+espanol,6,animales,pez globo,5,0.5619834710743802,7,0.396583663376917,R2 peripheral
+espanol,6,animales,pez payaso,5,0.375,3,-0.4283103564470702,R2 peripheral
+espanol,6,animales,pinguino,5,0.375,3,-0.4283103564470702,R2 peripheral
+espanol,6,animales,pollo,8,0.40625,6,0.01973585303550236,R2 peripheral
+espanol,6,animales,rana,7,0.8165680473372781,4,0.20601048104984193,R4 non-hub kinless
+espanol,6,animales,rata,7,0.6505190311418685,9,1.8798456395798073,R3 non-hub connector
+espanol,6,animales,raton,7,0.768595041322314,9,1.8798456395798073,R3 non-hub connector
+espanol,6,animales,rinoceronte,3,0.6172839506172839,5,-0.29911660304167886,R2 peripheral
+espanol,6,animales,salmon,1,0.5,1,-1.0461330672502398,R2 peripheral
+espanol,6,animales,tiburon,5,0.54296875,21,3.283712732760872,R6 connector hub
+espanol,6,animales,tiburon blanco,5,0,4,-0.2220868514910734,R1 ultraperipheral
+espanol,6,animales,toro,8,0.6666666666666667,3,-0.5723397380295705,R3 non-hub connector
+espanol,6,animales,tortuga marina,5,0,2,-0.634533861403067,R1 ultraperipheral
+espanol,6,animales,vaca,8,0.33919999999999983,20,2.782755278005842,R6 connector hub
+espanol,6,animales,abejorro,1,0,1,-1.0461330672502398,R1 ultraperipheral
+espanol,6,animales,mosquito,1,0.17999999999999994,9,1.5511628238538036,R2 peripheral
+espanol,6,animales,saltamontes,1,0,4,-0.07214710808622346,R1 ultraperipheral
+espanol,6,animales,tucan,1,0.375,3,-0.39680909447422885,R2 peripheral
+espanol,6,animales,huron,3,0,2,-0.693950519056695,R1 ultraperipheral
+espanol,6,animales,sardina,1,0,2,-0.7214710808622343,R1 ultraperipheral
+espanol,6,animales,serpiente,1,0.7024793388429752,11,2.2004867966298143,R3 non-hub connector
+espanol,6,animales,zorro,8,0.7638888888888888,4,-0.3749812076745462,R3 non-hub connector
+espanol,6,animales,tigre,3,0.6660899653979239,18,1.4118303663567244,R3 non-hub connector
+espanol,6,animales,libelula,9,0.5,1,-0.8406728074767075,R2 peripheral
+espanol,6,animales,sapo,7,0.2777777777777777,5,0.5407775127558351,R2 peripheral
+espanol,6,animales,urogallo,8,0,2,-0.7696982683845948,R1 ultraperipheral
+espanol,6,animales,pato,8,0.7346938775510204,3,-0.5723397380295705,R3 non-hub connector
+espanol,6,animales,papagayo,6,0.5,1,-1.1126972805283737,R2 peripheral
+espanol,6,animales,perro de la pradera,6,0.5,1,-1.1126972805283737,R2 peripheral
+espanol,6,animales,gocho asturcelta,8,0,2,-0.7696982683845948,R1 ultraperipheral
+espanol,6,animales,perezoso,5,0.625,2,-0.634533861403067,R3 non-hub connector
+espanol,6,animales,petirrojo,2,0.5,1,-0.8459263548616169,R2 peripheral
+espanol,6,animales,hombre,3,0,2,-0.693950519056695,R1 ultraperipheral
+espanol,6,animales,pulpo,5,0.5,1,-0.8407573663590638,R2 peripheral
+espanol,6,animales,tortuga,5,0.7222222222222222,8,0.6028071683329138,R3 non-hub connector
+espanol,6,animales,tortuga terrestre,5,0,2,-0.634533861403067,R1 ultraperipheral
+espanol,6,animales,nu,3,0,2,-0.693950519056695,R1 ultraperipheral
+espanol,6,animales,medusa,9,0.5,1,-0.8406728074767075,R2 peripheral
+espanol,6,animales,periquito,9,0.5,1,-0.8406728074767075,R2 peripheral
+espanol,6,animales,ternero,8,0,2,-0.7696982683845948,R1 ultraperipheral
+espanol,6,animales,paloma,2,0.56,3,0.07690239589651056,R2 peripheral
+espanol,6,animales,licaon,3,0,1,-0.8255618243950338,R1 ultraperipheral
+espanol,6,animales,puma,7,0.5,1,-0.7982906140681374,R2 peripheral
+espanol,6,animales,salamandra,7,0,2,-0.4635235823621443,R1 ultraperipheral
+espanol,6,animales,suricato,2,0.5,1,-0.8459263548616169,R2 peripheral
+espanol,6,animales,pez piedra,2,0.5,1,-0.8459263548616169,R2 peripheral
+espanol,6,animales,oso polar,6,0,2,0.18544954675472886,R1 ultraperipheral
+espanol,6,cuerpo,abdominal,1,0.53125,5,0.5924903173212226,R2 peripheral
+espanol,6,cuerpo,abductor,1,0.5,2,-0.6771317912242545,R2 peripheral
+espanol,6,cuerpo,antebrazo,2,0.5,1,-1.025250449650789,R2 peripheral
+espanol,6,cuerpo,articulacion,3,0,1,-0.8638345693937997,R1 ultraperipheral
+espanol,6,cuerpo,asila,4,0.5,1,-0.6967316724192402,R2 peripheral
+espanol,6,cuerpo,barbilla,5,0.6875,4,0.13146843962443588,R3 non-hub connector
+espanol,6,cuerpo,barriga,5,0.6484375,7,1.1174817368077052,R3 non-hub connector
+espanol,6,cuerpo,biceps,1,0.33999999999999986,8,1.8621124258667,R2 peripheral
+espanol,6,cuerpo,bigote,3,0,3,-0.7139454660286655,R1 ultraperipheral
+espanol,6,cuerpo,boca,3,0.3792,39,1.9840583945437495,R2 peripheral
+espanol,6,cuerpo,brazo,2,0.7107750472589792,21,0.8970941434444405,R3 non-hub connector
+espanol,6,cuerpo,cabeza,3,0.6280276816608996,15,0.18538915416213958,R3 non-hub connector
+espanol,6,cuerpo,cadera,5,0.703125,7,1.1174817368077052,R3 non-hub connector
+espanol,6,cuerpo,caja toracica,1,0.5,1,-1.1003391607394135,R2 peripheral
+espanol,6,cuerpo,cara,3,0.6983471074380165,10,-0.18933360425069584,R3 non-hub connector
+espanol,6,cuerpo,ceja,3,0.1527777777777779,11,-0.11438905256812876,R2 peripheral
+espanol,6,cuerpo,cerebro,3,0.625,2,-0.7888900177112326,R3 non-hub connector
+espanol,6,cuerpo,cintura,2,0.6111111111111112,3,-0.833015990341266,R2 peripheral
+espanol,6,cuerpo,clavicula,5,0.75,1,-0.8545448575588335,R3 non-hub connector
+espanol,6,cuerpo,codo,4,0.6115702479338843,13,1.7761751085617248,R2 peripheral
+espanol,6,cuerpo,columna vertebral,1,0.6666666666666667,1,-1.1003391607394135,R3 non-hub connector
+espanol,6,cuerpo,corazon,1,0.40625,6,1.0156976868363816,R2 peripheral
+espanol,6,cuerpo,costilla,1,0.2777777777777777,5,0.5924903173212226,R2 peripheral
+espanol,6,cuerpo,craneo,1,0.6982248520710059,6,1.0156976868363816,R3 non-hub connector
+espanol,6,cuerpo,cuadriceps,1,0.3905325443786982,10,2.708527164897018,R6 connector hub
+espanol,6,cuerpo,cuello,5,0.7899408284023668,6,0.7888106377466154,R3 non-hub connector
+espanol,6,cuerpo,culo,5,0.625,2,-0.5258737584977436,R3 non-hub connector
+espanol,6,cuerpo,dedo,2,0.6048652202498356,23,1.0893286027539635,R2 peripheral
+espanol,6,cuerpo,dedo anular,4,0.5,1,-0.6967316724192402,R2 peripheral
+espanol,6,cuerpo,dedo de la mano,5,0.5,1,-0.8545448575588335,R2 peripheral
+espanol,6,cuerpo,dedo del pie,2,0.5,4,-0.7368987606865046,R2 peripheral
+espanol,6,cuerpo,dedo menique,4,0,2,-0.49065610733749315,R1 ultraperipheral
+espanol,6,cuerpo,diente,3,0.5138888888888888,8,-0.33922270761583,R2 peripheral
+espanol,6,cuerpo,entrepierna,5,0.5,1,-0.8545448575588335,R2 peripheral
+espanol,6,cuerpo,esofago,4,0,2,-0.49065610733749315,R1 ultraperipheral
+espanol,6,cuerpo,espalda,5,0.6599999999999999,5,0.46013953868552565,R3 non-hub connector
+espanol,6,cuerpo,esqueleto,4,0.5,1,-0.6967316724192402,R2 peripheral
+espanol,6,cuerpo,esternocleidomastoideo,1,0.7160493827160495,4,0.16928294780606357,R3 non-hub connector
+espanol,6,cuerpo,esternon,6,0.5,1,-0.9333333333333331,R2 peripheral
+espanol,6,cuerpo,estomago,4,0.375,3,-0.284580542255746,R2 peripheral
+espanol,6,cuerpo,femur,1,0.72,4,0.16928294780606357,R3 non-hub connector
+espanol,6,cuerpo,frente,6,0.5,2,0.2666666666666668,R2 peripheral
+espanol,6,cuerpo,gemelo,4,0.6111111111111112,3,-0.284580542255746,R2 peripheral
+espanol,6,cuerpo,gluteo,1,0.75,3,-0.25392442170909546,R3 non-hub connector
+espanol,6,cuerpo,higado,1,0,2,-0.6771317912242545,R1 ultraperipheral
+espanol,6,cuerpo,hombro,4,0.7548476454293629,13,1.7761751085617248,R3 non-hub connector
+espanol,6,cuerpo,hueso,6,0.5,1,-0.9333333333333331,R2 peripheral
+espanol,6,cuerpo,humero,1,0.4444444444444444,2,-0.6771317912242545,R2 peripheral
+espanol,6,cuerpo,intestino,1,0,1,-1.1003391607394135,R1 ultraperipheral
+espanol,6,cuerpo,labio,3,0.375,3,-0.7139454660286655,R2 peripheral
+espanol,6,cuerpo,laringe,6,0.5,1,-0.9333333333333331,R2 peripheral
+espanol,6,cuerpo,lengua,3,0.48611111111111116,8,-0.33922270761583,R2 peripheral
+espanol,6,cuerpo,mandibula,3,0,2,-0.7888900177112326,R1 ultraperipheral
+espanol,6,cuerpo,mano,2,0.5963718820861679,25,1.2815630620634864,R2 peripheral
+espanol,6,cuerpo,menisco,4,0.5,1,-0.6967316724192402,R2 peripheral
+espanol,6,cuerpo,moflete,6,0.375,3,1.4666666666666668,R2 peripheral
+espanol,6,cuerpo,muneca,4,0.5761772853185596,11,1.3640239783982306,R2 peripheral
+espanol,6,cuerpo,musculo,1,0,2,-0.6771317912242545,R1 ultraperipheral
+espanol,6,cuerpo,muslo,4,0.5454545454545454,7,0.5397217180712423,R2 peripheral
+espanol,6,cuerpo,nariz,3,0.38326446280991744,34,1.6093356361309141,R2 peripheral
+espanol,6,cuerpo,nuca,6,0.6666666666666667,3,1.4666666666666668,R3 non-hub connector
+espanol,6,cuerpo,oido,3,0.375,3,-0.7139454660286655,R2 peripheral
+espanol,6,cuerpo,ojo,3,0.37664649341402623,41,2.133947497908884,R2 peripheral
+espanol,6,cuerpo,ombligo,5,0.375,3,-0.19720265943665388,R2 peripheral
+espanol,6,cuerpo,omoplato,1,0.56,3,-0.25392442170909546,R2 peripheral
+espanol,6,cuerpo,oreja,3,0.5214814814814814,30,1.3095574294006458,R2 peripheral
+espanol,6,cuerpo,ovario,7,0.5,1,-1.0954451150103324,R2 peripheral
+espanol,6,cuerpo,ovulo,7,0,2,0.7302967433402213,R1 ultraperipheral
+espanol,6,cuerpo,paladar,3,0,2,-0.7888900177112326,R1 ultraperipheral
+espanol,6,cuerpo,palma,2,0.7222222222222222,2,-0.9291332199960275,R3 non-hub connector
+espanol,6,cuerpo,partes intimas,6,0.5,1,-0.9333333333333331,R2 peripheral
+espanol,6,cuerpo,pecho,5,0.5679012345679012,11,2.4321661330520645,R2 peripheral
+espanol,6,cuerpo,pectoral,1,0.6666666666666667,3,-0.25392442170909546,R3 non-hub connector
+espanol,6,cuerpo,pene,7,0,2,0.7302967433402213,R1 ultraperipheral
+espanol,6,cuerpo,perone,1,0.4444444444444444,4,0.16928294780606357,R2 peripheral
+espanol,6,cuerpo,pestana,3,0.2551020408163266,12,-0.03944450088556168,R2 peripheral
+espanol,6,cuerpo,pie,2,0.6710069444444444,24,1.185445832408725,R3 non-hub connector
+espanol,6,cuerpo,pierna,2,0.6979166666666666,23,1.0893286027539635,R3 non-hub connector
+espanol,6,cuerpo,planta del pie,4,0.5,1,-0.6967316724192402,R2 peripheral
+espanol,6,cuerpo,pupila,4,0.5,1,-0.6967316724192402,R2 peripheral
+espanol,6,cuerpo,rodilla,4,0.5800000000000001,17,2.600477368888713,R6 connector hub
+espanol,6,cuerpo,talon,4,0.5,4,-0.07850497717399897,R2 peripheral
+espanol,6,cuerpo,torax,2,0.375,3,-0.833015990341266,R2 peripheral
+espanol,6,cuerpo,nalga,5,0.5,1,-0.8545448575588335,R2 peripheral
+espanol,6,cuerpo,tibia,1,0.21875,7,1.4389050563515406,R2 peripheral
+espanol,6,cuerpo,triceps,1,0.5,4,0.16928294780606357,R2 peripheral
+espanol,6,cuerpo,pelo,3,0.6115702479338843,13,0.035500050797005404,R2 peripheral
+espanol,6,cuerpo,papo,5,0.5,1,-0.8545448575588335,R2 peripheral
+espanol,6,cuerpo,torso,6,0.7222222222222222,2,0.2666666666666668,R3 non-hub connector
+espanol,6,cuerpo,pelo hombro,1,0.5,1,-1.1003391607394135,R2 peripheral
+espanol,6,cuerpo,radio,2,0,2,-0.9291332199960275,R1 ultraperipheral
+espanol,6,cuerpo,tobillo,4,0.7107438016528925,4,-0.07850497717399897,R3 non-hub connector
+espanol,6,cuerpo,una,2,0.6814404432132964,9,-0.2563126124126972,R3 non-hub connector
+espanol,6,cuerpo,tronco,5,0.6666666666666667,3,-0.19720265943665388,R3 non-hub connector
+espanol,6,cuerpo,pelvis,4,0.4444444444444444,2,-0.49065610733749315,R2 peripheral
+espanol,6,cuerpo,tobillo mano,4,0.5,1,-0.6967316724192402,R2 peripheral
+espanol,6,cuerpo,falange,1,0,2,-0.6771317912242545,R1 ultraperipheral
+espanol,6,cuerpo,talon de aquiles,1,0,2,-0.6771317912242545,R1 ultraperipheral
+espanol,6,cuerpo,tobillo pierna,4,0,2,-0.49065610733749315,R1 ultraperipheral
+espanol,6,cuerpo,retina,4,0,2,-0.49065610733749315,R1 ultraperipheral
+espanol,6,cuerpo,pulmon,1,0,2,-0.6771317912242545,R1 ultraperipheral
+espanol,6,cuerpo,timpano,6,0,2,0.2666666666666668,R1 ultraperipheral
+espanol,6,cuerpo,trompa de eustaquio,7,0.5,1,-1.0954451150103324,R2 peripheral
+espanol,6,cuerpo,trapecio,5,0.5,1,-0.8545448575588335,R2 peripheral
+espanol,6,cuerpo,rotula,3,0,1,-0.8638345693937997,R1 ultraperipheral
+espanol,6,cuerpo,vulva,7,0,2,0.7302967433402213,R1 ultraperipheral
+espanol,6,frutas,aceituna,1,0.5,1,-0.7253066075845753,R2 peripheral
+espanol,6,frutas,aguacate,2,0.6814404432132964,9,0.028915746598311906,R3 non-hub connector
+espanol,6,frutas,ajo,1,0.485207100591716,9,0.17729717074289617,R2 peripheral
+espanol,6,frutas,albaricoque,3,0.375,3,0.33681653485430374,R2 peripheral
+espanol,6,frutas,apio,1,0,2,-0.6124811352936415,R1 ultraperipheral
+espanol,6,frutas,arandano,3,0.6122448979591837,4,1.1227217828476794,R2 peripheral
+espanol,6,frutas,banana,4,0.7777777777777778,1,-0.9935690651280801,R3 non-hub connector
+espanol,6,frutas,batata,5,0,2,1.1547005383792517,R1 ultraperipheral
+espanol,6,frutas,berenjena,4,0.6805555555555556,6,1.13550750300352,R3 non-hub connector
+espanol,6,frutas,boniato,5,0.5,1,-0.5773502691896256,R2 peripheral
+espanol,6,frutas,brocoli,1,0.6222222222222222,8,0.06447169845196223,R3 non-hub connector
+espanol,6,frutas,calabacin,1,0.5,2,-0.6124811352936415,R2 peripheral
+espanol,6,frutas,calabaza,6,0.7,3,-0.5150746982028543,R3 non-hub connector
+espanol,6,frutas,canonigo,1,0,2,-0.6124811352936415,R1 ultraperipheral
+espanol,6,frutas,cebolla,1,0.6432,13,0.6285990599066319,R3 non-hub connector
+espanol,6,frutas,cebolleta,7,0.5,1,-0.9822268819862735,R2 peripheral
+espanol,6,frutas,cereza,4,0.7851239669421488,7,1.56132281662984,R3 non-hub connector
+espanol,6,frutas,chirimoya,3,0.5,1,-1.2349939611324476,R2 peripheral
+espanol,6,frutas,ciruela,4,0.6799999999999999,5,0.7096921893772,R3 non-hub connector
+espanol,6,frutas,coco,2,0.625,2,-0.8481952335504858,R3 non-hub connector
+espanol,6,frutas,col,1,0.625,2,-0.6124811352936415,R3 non-hub connector
+espanol,6,frutas,coliflor,1,0.574074074074074,11,0.40294811532476404,R2 peripheral
+espanol,6,frutas,esparrago,1,0.4444444444444444,2,-0.6124811352936415,R2 peripheral
+espanol,6,frutas,espinaca,2,0.5714285714285714,4,-0.597592096365115,R2 peripheral
+espanol,6,frutas,espinacas,1,0.5,1,-0.7253066075845753,R2 peripheral
+espanol,6,frutas,faba,6,0.5,1,-0.729689155787377,R2 peripheral
+espanol,6,frutas,frambuesa,3,0.6875,3,0.33681653485430374,R3 non-hub connector
+espanol,6,frutas,fresa,7,0.7560815253122946,14,0.3090151988271422,R3 non-hub connector
+espanol,6,frutas,freson,4,0.5,1,-0.9935690651280801,R2 peripheral
+espanol,6,frutas,fruta del dragon,2,0.5277777777777778,8,-0.09638582199437347,R2 peripheral
+espanol,6,frutas,granada,6,0.7222222222222222,2,-0.6223819269951156,R3 non-hub connector
+espanol,6,frutas,guisante,2,0.6111111111111112,3,-0.7228936649578004,R2 peripheral
+espanol,6,frutas,jengibre,7,0,2,-0.8829005680775492,R1 ultraperipheral
+espanol,6,frutas,judia,4,0.375,3,-0.14193843787544008,R2 peripheral
+espanol,6,frutas,kaki,2,0.5866666666666667,9,0.028915746598311906,R2 peripheral
+espanol,6,frutas,kiwi,2,0.7177777777777778,11,0.27951888378368267,R3 non-hub connector
+espanol,6,frutas,lechuga,1,0.5461018155927377,34,2.9979339780162446,R6 connector hub
+espanol,6,frutas,lima,2,0,1,-0.9734968021431711,R1 ultraperipheral
+espanol,6,frutas,limon,2,0.6115702479338843,13,0.5301220209690534,R2 peripheral
+espanol,6,frutas,lombarda,1,0,2,-0.6124811352936415,R1 ultraperipheral
+espanol,6,frutas,maiz,1,0,3,-0.4996556630027075,R1 ultraperipheral
+espanol,6,frutas,mandarina,2,0.7085798816568047,23,1.7831377068959071,R3 non-hub connector
+espanol,6,frutas,mango,7,0.6933333333333334,7,-0.3862689985339278,R3 non-hub connector
+espanol,6,frutas,manzana,7,0.673525377229081,26,1.5009309657318335,R3 non-hub connector
+espanol,6,frutas,melocoton,6,0.703125,7,-0.08584578303380905,R3 non-hub connector
+espanol,6,frutas,melon,6,0.5231481481481481,24,1.7383771064346334,R2 peripheral
+espanol,6,frutas,nabo,1,0,2,-0.6124811352936415,R1 ultraperipheral
+espanol,6,frutas,naranja,2,0.6086956521739131,26,2.1590424126739634,R2 peripheral
+espanol,6,frutas,nectarina,6,0.6938775510204083,3,-0.5150746982028543,R3 non-hub connector
+espanol,6,frutas,papaya,6,0.743801652892562,4,-0.407767469410593,R3 non-hub connector
+espanol,6,frutas,paraguayo,6,0.4800000000000001,7,-0.08584578303380905,R2 peripheral
+espanol,6,frutas,patata,1,0.6942148760330579,11,0.40294811532476404,R3 non-hub connector
+espanol,6,frutas,pepino,2,0.6938775510204083,3,-0.7228936649578004,R3 non-hub connector
+espanol,6,frutas,pera,7,0.6795224977043158,16,0.5076678266445908,R3 non-hub connector
+espanol,6,frutas,perejil,3,0,2,-0.44908871313907195,R1 ultraperipheral
+espanol,6,frutas,pimiento,4,0.7083333333333333,3,-0.14193843787544008,R3 non-hub connector
+espanol,6,frutas,pina,7,0.7777777777777778,4,-0.6842479402601006,R3 non-hub connector
+espanol,6,frutas,pitahaya,7,0,2,-0.8829005680775492,R1 ultraperipheral
+espanol,6,frutas,platano,7,0.687871581450654,26,1.5009309657318335,R3 non-hub connector
+espanol,6,frutas,puerro,1,0.4600000000000001,7,-0.04835377383897172,R2 peripheral
+espanol,6,frutas,remolacha,1,0,2,-0.6124811352936415,R1 ultraperipheral
+espanol,6,frutas,sandia,6,0.5233399079552926,26,1.952991564019156,R2 peripheral
+espanol,6,frutas,tomate,1,0.6210955183340878,27,2.208155671979707,R3 non-hub connector
+espanol,6,frutas,uva,4,0.7674858223062382,7,1.56132281662984,R3 non-hub connector
+espanol,6,frutas,repollo,3,0.75,1,-1.2349939611324476,R3 non-hub connector
+espanol,6,frutas,mora,3,0,4,1.1227217828476794,R1 ultraperipheral
+espanol,6,frutas,rucula,5,0.5,1,-0.5773502691896256,R2 peripheral
+espanol,6,frutas,maracuya,4,0.5,1,-0.9935690651280801,R2 peripheral
+espanol,6,frutas,pomelo,4,0.375,3,-0.14193843787544008,R2 peripheral
+espanol,6,frutas,rabano,4,0.625,2,-0.5677537515017601,R3 non-hub connector
+espanol,6,frutas,zanahoria,1,0.703125,14,0.7414245321975659,R3 non-hub connector
+espanol,6,frutas,tomate cherry,2,0.4444444444444444,2,-0.8481952335504858,R2 peripheral
+espanol,6,frutas,claudia,4,0,1,-0.9935690651280801,R1 ultraperipheral
+espanol,6,frutas,tomate rosa,6,0.5,1,-0.729689155787377,R2 peripheral
+espanol,6,frutas,nuez,1,0.5,1,-0.7253066075845753,R2 peripheral
+espanol,6,ropa,abrigo,1,0.616508400292184,22,2.4611843950391434,R2 peripheral
+espanol,6,ropa,accesorio,2,0.5,1,-0.5995538314930623,R2 peripheral
+espanol,6,ropa,americana,3,0.5,1,-0.743924701416217,R2 peripheral
+espanol,6,ropa,amuleto,4,0,2,0.8660254037844387,R1 ultraperipheral
+espanol,6,ropa,anillo,5,0.24489795918367352,6,0.7731483725505628,R2 peripheral
+espanol,6,ropa,anorak,1,0,2,-0.6523621288055561,R1 ultraperipheral
+espanol,6,ropa,aparato,3,0.5,1,-0.743924701416217,R2 peripheral
+espanol,6,ropa,banador,6,0.7160493827160495,4,0.9717315962146993,R3 non-hub connector
+espanol,6,ropa,bata,2,0.5,1,-0.5995538314930623,R2 peripheral
+espanol,6,ropa,bermuda,7,0.5,1,-0.8159149851170282,R2 peripheral
+espanol,6,ropa,bikini,3,0.625,2,-0.3606907643230144,R3 non-hub connector
+espanol,6,ropa,blusa,7,0.375,3,-0.5953974215718855,R2 peripheral
+espanol,6,ropa,bolsa,2,0,2,-0.373055717373461,R1 ultraperipheral
+espanol,6,ropa,bolso,2,0.8148148148148149,3,-0.14655760325385966,R4 non-hub kinless
+espanol,6,ropa,boomer,3,0.5,1,-0.743924701416217,R2 peripheral
+espanol,6,ropa,bota,8,0.5510204081632653,9,0.514443402768482,R2 peripheral
+espanol,6,ropa,botas de futbol,8,0,2,-0.7565344158360031,R1 ultraperipheral
+espanol,6,ropa,boton,6,0.5,1,-0.8502651466878618,R2 peripheral
+espanol,6,ropa,braga,6,0,4,0.9717315962146993,R1 ultraperipheral
+espanol,6,ropa,brazalete,4,0,2,0.8660254037844387,R1 ultraperipheral
+espanol,6,ropa,bufanda,2,0.6944444444444444,5,0.30643862498534297,R3 non-hub connector
+espanol,6,ropa,cadena,5,0.375,3,-0.28993063970646116,R2 peripheral
+espanol,6,ropa,calcetin,8,0.802962962962963,14,1.4222847017716855,R4 non-hub kinless
+espanol,6,ropa,calzoncillo,6,0.8,2,-0.24293289905367474,R3 non-hub connector
+espanol,6,ropa,camisa,7,0.6269387755102042,18,1.0584843050166852,R3 non-hub connector
+espanol,6,ropa,camisa larga,1,0.5,1,-0.8080394549977911,R2 peripheral
+espanol,6,ropa,camiseta,7,0.6523668639053255,28,2.1610721227423992,R3 non-hub connector
+espanol,6,ropa,camiseta con hombreras,1,0,2,-0.6523621288055561,R1 ultraperipheral
+espanol,6,ropa,camiseta corta,2,0.5,2,-0.373055717373461,R2 peripheral
+espanol,6,ropa,camiseta de manga larga,1,0,2,-0.6523621288055561,R1 ultraperipheral
+espanol,6,ropa,camiseta de tirantes,1,0,1,-0.8080394549977911,R1 ultraperipheral
+espanol,6,ropa,camiseta interior,1,0.44897959183673464,5,-0.1853301502288512,R2 peripheral
+espanol,6,ropa,casco,2,0,2,-0.373055717373461,R1 ultraperipheral
+espanol,6,ropa,cazadora,1,0,2,-0.6523621288055561,R1 ultraperipheral
+espanol,6,ropa,chaleco,1,0.650887573964497,7,0.12602450215561875,R3 non-hub connector
+espanol,6,ropa,chandal,1,0.4444444444444444,6,-0.029652824036616218,R2 peripheral
+espanol,6,ropa,chaqueta,1,0.7314285714285714,16,1.5271204378857337,R3 non-hub connector
+espanol,6,ropa,chaqueta corta,1,0,2,-0.6523621288055561,R1 ultraperipheral
+espanol,6,ropa,chaqueta de traje,1,0,2,-0.6523621288055561,R1 ultraperipheral
+espanol,6,ropa,chaqueton,1,0.625,2,-0.6523621288055561,R3 non-hub connector
+espanol,6,ropa,chubasquero,1,0.41000000000000003,15,1.3714431116934986,R2 peripheral
+espanol,6,ropa,chupa,5,0.5,1,-0.9986499812111438,R2 peripheral
+espanol,6,ropa,cinta,9,0.5,1,-1.1760376338064324,R2 peripheral
+espanol,6,ropa,cinturon,3,0.65625,4,0.405777109863391,R3 non-hub connector
+espanol,6,ropa,collar,5,0.698961937716263,8,1.4818677140552454,R3 non-hub connector
+espanol,6,ropa,corbata,3,0.375,6,1.1722449840497964,R2 peripheral
+espanol,6,ropa,crocs,8,0,2,-0.7565344158360031,R1 ultraperipheral
+espanol,6,ropa,culote,3,0.5,4,0.405777109863391,R2 peripheral
+espanol,6,ropa,deportiva,8,0.625,2,-0.7565344158360031,R3 non-hub connector
+espanol,6,ropa,diadema,9,0.65625,4,0.8400268812903088,R3 non-hub connector
+espanol,6,ropa,espinillera,2,0,2,-0.373055717373461,R1 ultraperipheral
+espanol,6,ropa,falda,3,0.7379972565157751,11,3.0884146695158097,R6 connector hub
+espanol,6,ropa,falda pantalon,3,0.5,1,-0.743924701416217,R2 peripheral
+espanol,6,ropa,forro polar,5,0.5,1,-0.9986499812111438,R2 peripheral
+espanol,6,ropa,gafas,5,0.75,3,-0.28993063970646116,R3 non-hub connector
+espanol,6,ropa,goma,9,0,2,-0.5040161287741853,R1 ultraperipheral
+espanol,6,ropa,goma del pelo,9,0.625,2,-0.5040161287741853,R3 non-hub connector
+espanol,6,ropa,gorra,2,0.7933884297520661,8,0.985932967344147,R3 non-hub connector
+espanol,6,ropa,gorro,2,0.6139438085327784,18,3.2509141085401603,R6 connector hub
+espanol,6,ropa,guantes,5,0.75,3,-0.28993063970646116,R3 non-hub connector
+espanol,6,ropa,horquilla,9,0,3,0.16800537625806178,R1 ultraperipheral
+espanol,6,ropa,jeans,7,0.625,2,-0.7056562033444569,R3 non-hub connector
+espanol,6,ropa,jersey,1,0.7314285714285714,16,1.5271204378857337,R3 non-hub connector
+espanol,6,ropa,lazo,9,0.44897959183673464,5,1.512048386322556,R2 peripheral
+espanol,6,ropa,leggins,7,0.8163265306122449,2,-0.7056562033444569,R4 non-hub kinless
+espanol,6,ropa,leotardo,8,0.75,3,-0.5749661560353624,R3 non-hub connector
+espanol,6,ropa,medias,8,0.5972222222222221,7,0.15130688316720056,R2 peripheral
+espanol,6,ropa,munequera,4,0.5,1,-0.8660254037844387,R2 peripheral
+espanol,6,ropa,pajarita,3,0,2,-0.3606907643230144,R1 ultraperipheral
+espanol,6,ropa,pantalon,7,0.6575963718820861,23,1.6097782138795422,R3 non-hub connector
+espanol,6,ropa,pantalon ancho,7,0,2,-0.7056562033444569,R1 ultraperipheral
+espanol,6,ropa,pantalon corto,7,0.5763888888888888,15,0.7277079596989711,R2 peripheral
+espanol,6,ropa,pantalon de chandal,7,0,2,-0.7056562033444569,R1 ultraperipheral
+espanol,6,ropa,pantalon largo,7,0.14201183431952646,12,0.39693161438125696,R2 peripheral
+espanol,6,ropa,pendiente,5,0.796875,5,0.41878870179822153,R3 non-hub connector
+espanol,6,ropa,peto,9,0.75,1,-1.1760376338064324,R3 non-hub connector
+espanol,6,ropa,pijama,8,0,2,-0.7565344158360031,R1 ultraperipheral
+espanol,6,ropa,playero,8,0.6599999999999999,5,-0.2118296364340809,R3 non-hub connector
+espanol,6,ropa,polo,1,0.7098765432098766,8,0.28170182834785373,R3 non-hub connector
+espanol,6,ropa,prendedor,9,0.5,4,0.8400268812903088,R2 peripheral
+espanol,6,ropa,pullover,7,0.5,1,-0.8159149851170282,R2 peripheral
+espanol,6,ropa,pulsera,5,0.625,9,1.8362273848075867,R3 non-hub connector
+espanol,6,ropa,ropa interior,6,0.84,1,-0.8502651466878618,R4 non-hub kinless
+espanol,6,ropa,sandalia,8,0.625,2,-0.7565344158360031,R3 non-hub connector
+espanol,6,ropa,sombrero,2,0.31404958677685935,9,1.2124310814637485,R2 peripheral
+espanol,6,ropa,sudadera,1,0.6953125,14,1.2157657855012636,R3 non-hub connector
+espanol,6,ropa,sujetador,6,0,4,0.9717315962146993,R1 ultraperipheral
+espanol,6,ropa,termica,6,0.5,1,-0.8502651466878618,R2 peripheral
+espanol,6,ropa,traje,3,0.53125,5,0.7890110469565936,R2 peripheral
+espanol,6,ropa,vaquero,7,0.43827160493827166,13,0.5071903961538283,R2 peripheral
+espanol,6,ropa,vestido,3,0.74,4,0.405777109863391,R3 non-hub connector
+espanol,6,ropa,vestido corto,3,0,2,-0.3606907643230144,R1 ultraperipheral
+espanol,6,ropa,zapatilla,8,0.4600000000000001,7,0.15130688316720056,R2 peripheral
+espanol,6,ropa,neopreno,3,0.5,1,-0.743924701416217,R2 peripheral
+espanol,6,ropa,sueter,1,0,2,-0.6523621288055561,R1 ultraperipheral
+espanol,6,ropa,malla termica,2,0,2,-0.373055717373461,R1 ultraperipheral
+espanol,6,ropa,zapato,8,0.7293277810826888,19,2.330126000774889,R3 non-hub connector
+espanol,6,ropa,bandolera,4,0,1,-0.8660254037844387,R1 ultraperipheral
+espanol,6,ropa,reloj,5,0.4444444444444444,2,-0.6442903104588025,R2 peripheral
+espanol,6,ropa,zapato de montana,5,0.5,1,-0.9986499812111438,R2 peripheral
+espanol,6,ropa,piercing,7,0.7777777777777778,2,-0.7056562033444569,R3 non-hub connector
+espanol,6,ropa,top,6,0.7578125,5,1.5790638438488862,R3 non-hub connector
+espanol,6,ropa,trikini,6,0.5,1,-0.8502651466878618,R2 peripheral
+espanol,6,ropa,mono,3,0,2,-0.3606907643230144,R1 ultraperipheral
+espanol,6,ropa,kimono,2,0.5,1,-0.5995538314930623,R2 peripheral
+espanol,6,ropa,visera,6,0.5,1,-0.8502651466878618,R2 peripheral
+espanol,6,ropa,zapato de deporte,1,0.5,1,-0.8080394549977911,R2 peripheral
+espanol,6,ropa,guante,2,0.375,3,-0.14655760325385966,R2 peripheral
+espanol,6,ropa,plumifero,1,0,2,-0.6523621288055561,R1 ultraperipheral
+espanol,6,ropa,panuelo,2,0.5,1,-0.5995538314930623,R2 peripheral
+espanol,6,ropa,rinonera,3,0.5,1,-0.743924701416217,R2 peripheral
+espanol,6,ropa,rodillera,2,0.5,1,-0.5995538314930623,R2 peripheral
+espanol,6,ropa,vestido largo,3,0,2,-0.3606907643230144,R1 ultraperipheral
+espanol,6,ropa,pamela,2,0,1,-0.5995538314930623,R1 ultraperipheral
+espanol,6,ropa,short,7,0.625,2,-0.7056562033444569,R3 non-hub connector
+ingles,4,animales,bear,1,0.796875,3,0.5262348115842176,R3 non-hub connector
+ingles,4,animales,bee,1,0.31999999999999984,4,1.4032928308912467,R2 peripheral
+ingles,4,animales,bird,2,0.7345679012345678,7,1.2039424205153568,R3 non-hub connector
+ingles,4,animales,bull,3,0.5,1,-0.8889487527734494,R2 peripheral
+ingles,4,animales,butterfly,1,0.72,2,-0.35082320772281156,R3 non-hub connector
+ingles,4,animales,cat,4,0.5637119113573408,24,1.5390360164804109,R2 peripheral
+ingles,4,animales,chicken,3,0.5185185185185186,6,1.777897505546899,R2 peripheral
+ingles,4,animales,cow,3,0.7142857142857143,6,1.777897505546899,R3 non-hub connector
+ingles,4,animales,crocodile,4,0,3,-0.595287515808461,R1 ultraperipheral
+ingles,4,animales,dog,4,0.519742883379247,22,1.3357671086433756,R2 peripheral
+ingles,4,animales,dolphin,2,0.56,3,-0.20065707008589287,R2 peripheral
+ingles,4,animales,duck,3,0.5,1,-0.8889487527734494,R2 peripheral
+ingles,4,animales,eagle,2,0,2,-0.5518069427362052,R1 ultraperipheral
+ingles,4,animales,elephant,4,0.6796875,7,-0.18874970013439007,R3 non-hub connector
+ingles,4,animales,fish,2,0.72,11,2.6085419111166064,R6 connector hub
+ingles,4,animales,giraffe,5,0.7734375,4,-0.15811388300841897,R3 non-hub connector
+ingles,4,animales,goat,3,0,4,0.7111590022187596,R1 ultraperipheral
+ingles,4,animales,hake,3,0,2,-0.3555795011093797,R1 ultraperipheral
+ingles,4,animales,hippopotamus,2,0.71875,3,-0.20065707008589287,R3 non-hub connector
+ingles,4,animales,horse,2,0.53125,5,0.5016426752147319,R2 peripheral
+ingles,4,animales,kangaroo,5,0,2,-0.7905694150420948,R1 ultraperipheral
+ingles,4,animales,kiwi,5,0.5,1,-1.1067971810589328,R2 peripheral
+ingles,4,animales,koala,5,0.375,3,-0.4743416490252569,R2 peripheral
+ingles,4,animales,lion,5,0.69,9,1.4230249470757705,R3 non-hub connector
+ingles,4,animales,monkey,5,0.5955555555555556,9,1.4230249470757705,R2 peripheral
+ingles,4,animales,mouse,3,0.31999999999999984,4,0.7111590022187596,R2 peripheral
+ingles,4,animales,pig,3,0.7222222222222222,2,-0.3555795011093797,R3 non-hub connector
+ingles,4,animales,platypus,5,0,2,-0.7905694150420948,R1 ultraperipheral
+ingles,4,animales,salmon,2,0,2,-0.5518069427362052,R1 ultraperipheral
+ingles,4,animales,shark,2,0,4,0.15049280256441955,R1 ultraperipheral
+ingles,4,animales,snake,2,0.54,6,0.8527925478650443,R2 peripheral
+ingles,4,animales,spider,4,0.625,2,-0.6969219697269786,R3 non-hub connector
+ingles,4,animales,turtle,2,0,1,-0.9029568153865177,R1 ultraperipheral
+ingles,4,animales,panda,1,0,2,-0.35082320772281156,R1 ultraperipheral
+ingles,4,animales,parrot,4,0.625,2,-0.6969219697269786,R3 non-hub connector
+ingles,4,animales,zebra,4,0.625,2,-0.6969219697269786,R3 non-hub connector
+ingles,4,animales,rat,1,0.5,1,-1.2278812270298407,R2 peripheral
+ingles,4,animales,sheep,3,0.7222222222222222,2,-0.3555795011093797,R3 non-hub connector
+ingles,4,animales,tiger,5,0.6111111111111112,6,0.4743416490252569,R2 peripheral
+ingles,4,animales,penguin,2,0,1,-0.9029568153865177,R1 ultraperipheral
+ingles,4,animales,rabbit,3,0.625,2,-0.3555795011093797,R3 non-hub connector
+ingles,4,animales,octopus,2,0,2,-0.5518069427362052,R1 ultraperipheral
+ingles,4,animales,red scorpion,3,0.5,1,-0.8889487527734494,R2 peripheral
+ingles,4,animales,wolf,3,0.5,1,-0.8889487527734494,R2 peripheral
+ingles,4,animales,tuna,2,0,1,-0.9029568153865177,R1 ultraperipheral
+ingles,4,animales,whale,2,0,2,-0.5518069427362052,R1 ultraperipheral
+ingles,4,cuerpo,arm,1,0.3571428571428572,22,0.9753387180925527,R2 peripheral
+ingles,4,cuerpo,back,2,0,1,-0.85398649245344,R1 ultraperipheral
+ingles,4,cuerpo,body,1,0.39669421487603307,8,-0.7752692374581828,R2 peripheral
+ingles,4,cuerpo,ear,3,0.5714285714285714,16,-0.23209875676870725,R2 peripheral
+ingles,4,cuerpo,elbow,2,0,1,-0.85398649245344,R1 ultraperipheral
+ingles,4,cuerpo,eye,3,0.37953599048185593,31,1.2599646796015544,R2 peripheral
+ingles,4,cuerpo,eyebrow,1,0,1,-1.6505732152335506,R1 ultraperipheral
+ingles,4,cuerpo,face,2,0.6666666666666667,2,-0.4494665749754948,R3 non-hub connector
+ingles,4,cuerpo,feet,1,0.44897959183673464,15,0.10003474031718497,R2 peripheral
+ingles,4,cuerpo,finger,1,0.5945303210463734,16,0.22507816571366607,R2 peripheral
+ingles,4,cuerpo,foot,1,0.5293005671077504,14,-0.02500868507929613,R2 peripheral
+ingles,4,cuerpo,hair,3,0.530321046373365,15,-0.3315696525267247,R2 peripheral
+ingles,4,cuerpo,hand,1,0.4609733700642791,23,1.1003821434890337,R2 peripheral
+ingles,4,cuerpo,head,1,0.598079561042524,14,-0.02500868507929613,R2 peripheral
+ingles,4,cuerpo,knee,2,0.33999999999999986,8,1.9776529298921772,R2 peripheral
+ingles,4,cuerpo,leg,1,0.39485766758494034,25,1.350468994281996,R2 peripheral
+ingles,4,cuerpo,mouth,3,0.5325987144168962,20,0.16578482626336252,R2 peripheral
+ingles,4,cuerpo,neck,2,0.591715976331361,4,0.3595732599803958,R2 peripheral
+ingles,4,cuerpo,nose,3,0.433641975308642,26,0.7626102008114672,R2 peripheral
+ingles,4,cuerpo,shoulder,2,0.6228373702422145,6,1.1686130949362863,R3 non-hub connector
+ingles,4,cuerpo,teeth,1,0.59375,4,-1.275442939044107,R2 peripheral
+ingles,4,cuerpo,stomach,2,0.375,3,-0.044946657497549496,R2 peripheral
+ingles,4,cuerpo,toe,2,0.62,2,-0.4494665749754948,R2 peripheral
+ingles,4,cuerpo,tooth,3,0.4444444444444444,2,-1.6246912973809515,R2 peripheral
+ingles,4,cuerpo,tummy,2,0.5,1,-0.85398649245344,R2 peripheral
+ingles,4,frutas,apple,1,0.42743764172335597,29,2.0008338410711586,R2 peripheral
+ingles,4,frutas,banana,1,0.4444444444444444,26,1.687450227409411,R2 peripheral
+ingles,4,frutas,blueberry,1,0,5,-0.5062350682228234,R1 ultraperipheral
+ingles,4,frutas,carrot,2,0.4152249134948096,12,0.4162467908432331,R2 peripheral
+ingles,4,frutas,garlic,2,0.48,3,-0.9059488977176248,R2 peripheral
+ingles,4,frutas,grape,2,0.5,2,-1.0528595297799423,R2 peripheral
+ingles,4,frutas,kiwi,2,0.48,3,-0.9059488977176248,R2 peripheral
+ingles,4,frutas,lemon,1,0.39669421487603307,8,-0.1928514545610756,R2 peripheral
+ingles,4,frutas,lettuce,2,0.48347107438016523,13,0.5631574229055506,R2 peripheral
+ingles,4,frutas,mango,1,0,2,-0.8196186818845711,R1 ultraperipheral
+ingles,4,frutas,melon,2,0.4444444444444444,4,-0.7590382656553072,R2 peripheral
+ingles,4,frutas,mushroom,2,0,6,-0.46521700153067214,R1 ultraperipheral
+ingles,4,frutas,onion,2,0.2975206611570247,9,-0.0244851053437195,R2 peripheral
+ingles,4,frutas,orange,1,0.4984567901234568,19,0.9562217955319995,R2 peripheral
+ingles,4,frutas,pea,1,0,1,-0.924079886438487,R1 ultraperipheral
+ingles,4,frutas,pear,1,0.45368620037807184,15,0.5383769773163358,R2 peripheral
+ingles,4,frutas,pepper,2,0.4444444444444444,10,0.12242552671859804,R2 peripheral
+ingles,4,frutas,pineapple,1,0.4591836734693877,9,-0.08839025000715968,R2 peripheral
+ingles,4,frutas,potato,2,0.4949999999999999,11,0.26933615878091555,R2 peripheral
+ingles,4,frutas,strawberry,1,0.39669421487603307,8,-0.1928514545610756,R2 peripheral
+ingles,4,frutas,tomato,2,0.4591836734693877,27,2.6199062717779964,R6 connector hub
+ingles,4,frutas,peach,1,0,4,-0.6106962727767393,R1 ultraperipheral
+ingles,4,frutas,watermelon,2,0.4986149584487536,10,0.12242552671859804,R2 peripheral
+ingles,4,frutas,cabbage,1,0,1,-0.924079886438487,R1 ultraperipheral
+ingles,4,frutas,lime,1,0,1,-0.924079886438487,R1 ultraperipheral
+ingles,4,ropa,bikini,1,0,2,-0.2567762955065476,R1 ultraperipheral
+ingles,4,ropa,blouse,1,0.691358024691358,4,1.5406577730392865,R3 non-hub connector
+ingles,4,ropa,boot,2,0.6479289940828402,13,1.130241173281366,R3 non-hub connector
+ingles,4,ropa,bra,1,0.5,1,-1.1554933297794647,R2 peripheral
+ingles,4,ropa,cap,3,0.6111111111111112,3,-1.2871226431886607,R2 peripheral
+ingles,4,ropa,coat,3,0.62,5,-0.9929231818883955,R2 peripheral
+ingles,4,ropa,dress,2,0.726643598615917,6,-0.353200366650427,R3 non-hub connector
+ingles,4,ropa,glasses,4,0.625,2,-0.8978514682103313,R3 non-hub connector
+ingles,4,ropa,glove,3,0.5710059171597632,16,0.6251738552630638,R2 peripheral
+ingles,4,ropa,hat,3,0.41617122473246126,21,1.360672508513727,R2 peripheral
+ingles,4,ropa,jacket,3,0.7020408163265306,16,0.6251738552630638,R3 non-hub connector
+ingles,4,ropa,jeans,2,0.7248520710059172,8,0.07064007333008532,R3 non-hub connector
+ingles,4,ropa,jumper,3,0.657439446366782,9,-0.4045242592878648,R3 non-hub connector
+ingles,4,ropa,mittens,5,0,1,-0.9667550799532344,R1 ultraperipheral
+ingles,4,ropa,scarf,3,0.5911111111111111,18,0.9193733165633291,R2 peripheral
+ingles,4,ropa,shirt,4,0.4580498866213152,15,1.371717520876895,R2 peripheral
+ingles,4,ropa,shoe,5,0.7554630593132154,9,0.7519206177414045,R3 non-hub connector
+ingles,4,ropa,shorts,4,0.6875,3,-0.7232692382805447,R3 non-hub connector
+ingles,4,ropa,skirt,4,0.665,10,0.4988063712279618,R3 non-hub connector
+ingles,4,ropa,sock,5,0.7485207100591715,10,0.9667550799532344,R3 non-hub connector
+ingles,4,ropa,socks,2,0.5,1,-1.4128014666017077,R2 peripheral
+ingles,4,ropa,suit,1,0,3,0.6419407387663695,R1 ultraperipheral
+ingles,4,ropa,sweater,4,0.59375,4,-0.5486870083507581,R2 peripheral
+ingles,4,ropa,swimsuit,5,0.625,2,-0.7519206177414045,R3 non-hub connector
+ingles,4,ropa,t-shirt,4,0.717948717948718,14,1.1971352909471082,R3 non-hub connector
+ingles,4,ropa,tie,1,0.5,1,-1.1554933297794647,R2 peripheral
+ingles,4,ropa,tracksuit,1,0.7901234567901234,2,-0.2567762955065476,R3 non-hub connector
+ingles,4,ropa,top,1,0.375,3,0.6419407387663695,R2 peripheral
+ingles,4,ropa,tights,3,0.6627218934911242,6,-0.8458234512382627,R3 non-hub connector
+ingles,4,ropa,trainers,2,0.6172839506172839,5,-0.5651205866406831,R2 peripheral
+ingles,4,ropa,trousers,2,0.7151020408163264,13,1.130241173281366,R3 non-hub connector
+ingles,4,ropa,uniform,4,0,2,-0.8978514682103313,R1 ultraperipheral
+ingles,5,animales,bear,1,0.78125,3,0.4196271637081413,R3 non-hub connector
+ingles,5,animales,bee,1,0.6666666666666667,1,-0.9791300486523294,R3 non-hub connector
+ingles,5,animales,bird,1,0.76,6,2.5177629822488474,R7 kinless hub
+ingles,5,animales,black panther,2,0.5,1,-0.5602351072813446,R2 peripheral
+ingles,5,animales,bunny,3,0.7222222222222222,2,-0.6305105876040588,R3 non-hub connector
+ingles,5,animales,butterfly,4,0.6115702479338844,6,-0.33129457822453967,R2 peripheral
+ingles,5,animales,camel,5,0.5,1,-0.7338319404129164,R2 peripheral
+ingles,5,animales,cat,6,0.6538942107455227,26,0.6153846153846154,R3 non-hub connector
+ingles,5,animales,cheetah,3,0,2,-0.6305105876040588,R1 ultraperipheral
+ingles,5,animales,chicken,4,0.56,3,-0.8282364455613491,R2 peripheral
+ingles,5,animales,cow,5,0.6799999999999999,5,0.47483243203188724,R3 non-hub connector
+ingles,5,animales,crocodile,4,0.628099173553719,6,-0.33129457822453967,R3 non-hub connector
+ingles,5,animales,dinosaurs,2,0,2,-0.2904922778495861,R1 ultraperipheral
+ingles,5,animales,dog,6,0.6009070294784581,25,0.5384615384615384,R2 peripheral
+ingles,5,animales,dolphin,5,0.7222222222222222,2,-0.43166584730171553,R3 non-hub connector
+ingles,5,animales,eagle,4,0,2,-0.993883734673619,R1 ultraperipheral
+ingles,5,animales,elephant,3,0.757396449704142,10,1.5948208980573253,R3 non-hub connector
+ingles,5,animales,emu,2,0.5,1,-0.5602351072813446,R2 peripheral
+ingles,5,animales,fish,2,0.7300832342449465,13,2.6766788458997572,R6 connector hub
+ingles,5,animales,fly,1,0.56,3,0.4196271637081413,R2 peripheral
+ingles,5,animales,fox,3,0.56,3,-0.3523441518963858,R2 peripheral
+ingles,5,animales,frog,3,0.5,1,-0.9086770233117318,R2 peripheral
+ingles,5,animales,giraffe,3,0.729678638941399,10,1.5948208980573253,R3 non-hub connector
+ingles,5,animales,goat,5,0.5,1,-0.7338319404129164,R2 peripheral
+ingles,5,animales,gorilla,1,0.625,2,-0.2797514424720941,R3 non-hub connector
+ingles,5,animales,hamster,2,0.5,1,-0.5602351072813446,R2 peripheral
+ingles,5,animales,hippopotamus,3,0.74,4,-0.07417771618871279,R3 non-hub connector
+ingles,5,animales,horse,5,0.6848072562358276,10,1.9856628975878918,R3 non-hub connector
+ingles,5,animales,jellyfish,2,0,2,-0.2904922778495861,R1 ultraperipheral
+ingles,5,animales,kangaroo,1,0.4444444444444444,2,-0.2797514424720941,R2 peripheral
+ingles,5,animales,leopard,3,0.5,1,-0.9086770233117318,R2 peripheral
+ingles,5,animales,lion,4,0.6486486486486487,19,1.822120180234968,R3 non-hub connector
+ingles,5,animales,monkey,4,0.729766803840878,12,0.6625891564490793,R3 non-hub connector
+ingles,5,animales,mouse,3,0.6983471074380165,11,1.8729873337649983,R3 non-hub connector
+ingles,5,animales,octopus,4,0,4,-0.6625891564490793,R1 ultraperipheral
+ingles,5,animales,panda,5,0.5,1,-0.7338319404129164,R2 peripheral
+ingles,5,animales,parrot,3,0.6666666666666667,3,-0.3523441518963858,R3 non-hub connector
+ingles,5,animales,pig,5,0.7911111111111111,4,0.1726663389206863,R3 non-hub connector
+ingles,5,animales,rabbit,3,0.698961937716263,8,1.0384880266419791,R3 non-hub connector
+ingles,5,animales,shark,2,0.7863894139886578,8,1.3279646987409648,R3 non-hub connector
+ingles,5,animales,sheep,6,0.7346938775510204,3,-1.1538461538461537,R3 non-hub connector
+ingles,5,animales,snail,2,0.6666666666666667,1,-0.5602351072813446,R3 non-hub connector
+ingles,5,animales,snake,4,0.7449999999999999,8,0,R3 non-hub connector
+ingles,5,animales,tiger,4,0.7069387755102041,17,1.4908256020104285,R3 non-hub connector
+ingles,5,animales,koala,1,0,2,-0.2797514424720941,R1 ultraperipheral
+ingles,5,animales,duck,1,0.4444444444444444,2,-0.2797514424720941,R2 peripheral
+ingles,5,animales,kiwi,1,0,2,-0.2797514424720941,R1 ultraperipheral
+ingles,5,animales,turtle,2,0.5800000000000001,6,0.7884790398774478,R2 peripheral
+ingles,5,animales,whale,1,0.75,1,-0.9791300486523294,R3 non-hub connector
+ingles,5,animales,morse,2,0,2,-0.2904922778495861,R1 ultraperipheral
+ingles,5,animales,wolf,3,0,2,-0.6305105876040588,R1 ultraperipheral
+ingles,5,animales,spider,4,0.56,3,-0.8282364455613491,R2 peripheral
+ingles,5,animales,worm,3,0.5,1,-0.9086770233117318,R2 peripheral
+ingles,5,animales,rhino,2,0,1,-0.5602351072813446,R1 ultraperipheral
+ingles,5,animales,mammoth,2,0.5,1,-0.5602351072813446,R2 peripheral
+ingles,5,animales,zebra,3,0.59375,4,-0.07417771618871279,R2 peripheral
+ingles,5,animales,starfish,2,0,1,-0.5602351072813446,R1 ultraperipheral
+ingles,5,animales,rat,3,0.4444444444444444,2,-0.6305105876040588,R2 peripheral
+ingles,5,cuerpo,arm,1,0.6836127636560303,15,0.5328605796556858,R3 non-hub connector
+ingles,5,cuerpo,articulation,2,0.5,1,-1.4224666503076473,R2 peripheral
+ingles,5,cuerpo,back,3,0,1,-0.7071067811865475,R1 ultraperipheral
+ingles,5,cuerpo,body,1,0.6111111111111112,3,-0.6851064595573102,R2 peripheral
+ingles,5,cuerpo,ear,4,0.5925925925925926,26,0.25837838152396375,R2 peripheral
+ingles,5,cuerpo,elbow,2,0,4,-1.0345212002237434,R1 ultraperipheral
+ingles,5,cuerpo,eye,4,0.5555874748635449,36,0.9043243353338731,R2 peripheral
+ingles,5,cuerpo,eyebrow,3,0.5,1,-0.7071067811865475,R2 peripheral
+ingles,5,cuerpo,face,1,0.650887573964497,5,-0.4821119530218109,R3 non-hub connector
+ingles,5,cuerpo,feet,1,0.6769779892920881,17,0.7358550861911851,R3 non-hub connector
+ingles,5,cuerpo,finger,2,0.6048652202498357,22,1.2931515002796792,R2 peripheral
+ingles,5,cuerpo,foot,1,0.7150000000000001,7,-0.2791174464863116,R3 non-hub connector
+ingles,5,cuerpo,hair,4,0.6593204775022957,13,-0.5813513584289185,R3 non-hub connector
+ingles,5,cuerpo,hand,2,0.6983938132064247,16,0.5172606001118717,R3 non-hub connector
+ingles,5,cuerpo,head,2,0.6608977825851812,17,0.6465757501398396,R3 non-hub connector
+ingles,5,cuerpo,heart,4,0.4444444444444444,2,-1.2918919076198188,R2 peripheral
+ingles,5,cuerpo,knee,2,0.4993141289437586,18,0.7758909001678076,R2 peripheral
+ingles,5,cuerpo,leg,1,0.6180363188673438,29,1.953822125404181,R2 peripheral
+ingles,5,cuerpo,lip,3,0,4,1.414213562373095,R1 ultraperipheral
+ingles,5,cuerpo,mouth,4,0.5071074380165289,37,0.9689189307148641,R2 peripheral
+ingles,5,cuerpo,nail,2,0.65625,4,-1.0345212002237434,R3 non-hub connector
+ingles,5,cuerpo,neck,2,0.615702479338843,12,0,R2 peripheral
+ingles,5,cuerpo,nose,4,0.470414201183432,36,0.9043243353338731,R2 peripheral
+ingles,5,cuerpo,shoulder,2,0.5711111111111111,18,0.7758909001678076,R2 peripheral
+ingles,5,cuerpo,teeth,3,0.7421875,4,1.414213562373095,R3 non-hub connector
+ingles,5,cuerpo,toe,2,0.470414201183432,18,0.7758909001678076,R2 peripheral
+ingles,5,cuerpo,stomach,3,0.7407407407407407,2,0,R3 non-hub connector
+ingles,5,cuerpo,moustache,4,0.5,4,-1.162702716857837,R2 peripheral
+ingles,5,cuerpo,tummy,1,0.5,1,-0.8881009660928095,R2 peripheral
+ingles,5,cuerpo,wrist,2,0,2,-1.2931515002796792,R1 ultraperipheral
+ingles,5,cuerpo,tooth,3,0.5,1,-0.7071067811865475,R2 peripheral
+ingles,5,cuerpo,skin,1,0.5,1,-0.8881009660928095,R2 peripheral
+ingles,5,cuerpo,tongue,3,0,1,-0.7071067811865475,R1 ultraperipheral
+ingles,5,frutas,apple,1,0.4970414201183432,26,1.0821126290435226,R2 peripheral
+ingles,5,frutas,avocado,2,0,2,-0.944911182523068,R1 ultraperipheral
+ingles,5,frutas,banana,1,0.6218836565096952,19,0.3934955014703718,R3 non-hub connector
+ingles,5,frutas,bean,3,0.5,1,-0.7858395890060024,R2 peripheral
+ingles,5,frutas,berry,2,0.53125,5,-0.3779644730092272,R2 peripheral
+ingles,5,frutas,blueberry,2,0,3,-0.7559289460184544,R1 ultraperipheral
+ingles,5,frutas,broccoli,3,0.5,1,-0.7858395890060024,R2 peripheral
+ingles,5,frutas,carrot,3,0.6275992438563327,9,1.571679178012005,R3 non-hub connector
+ingles,5,frutas,cherry,3,0.5714285714285714,4,0.09822994862575034,R2 peripheral
+ingles,5,frutas,coco,2,0,1,-1.1338934190276817,R1 ultraperipheral
+ingles,5,frutas,coconut,3,0,2,-0.4911497431287514,R1 ultraperipheral
+ingles,5,frutas,kiwi,3,0.5,1,-0.7858395890060024,R2 peripheral
+ingles,5,frutas,lemon,3,0.59375,4,0.09822994862575034,R2 peripheral
+ingles,5,frutas,lettuce,2,0.5859375,9,0.3779644730092272,R2 peripheral
+ingles,5,frutas,mandarin,1,0,2,-1.2788603797787084,R1 ultraperipheral
+ingles,5,frutas,mango,2,0.375,3,-0.7559289460184544,R2 peripheral
+ingles,5,frutas,melon,3,0,3,-0.19645989725150056,R1 ultraperipheral
+ingles,5,frutas,mushroom,2,0,1,-1.1338934190276817,R1 ultraperipheral
+ingles,5,frutas,onion,2,0.4387755102040817,10,0.5669467095138409,R2 peripheral
+ingles,5,frutas,orange,1,0.6444708680142687,13,-0.1967477507351859,R3 non-hub connector
+ingles,5,frutas,pear,2,0.44897959183673464,10,0.5669467095138409,R2 peripheral
+ingles,5,frutas,pineapple,3,0.6577777777777778,6,0.6876096403802522,R3 non-hub connector
+ingles,5,frutas,potato,2,0.5493827160493827,11,0.7559289460184544,R2 peripheral
+ingles,5,frutas,strawberry,2,0.537037037037037,11,0.7559289460184544,R2 peripheral
+ingles,5,frutas,tomato,2,0.602076124567474,18,2.0788046015507495,R2 peripheral
+ingles,5,frutas,watermelon,3,0.4913494809688581,11,2.1610588697665065,R2 peripheral
+ingles,5,frutas,grape,3,0.5,1,-0.7858395890060024,R2 peripheral
+ingles,5,frutas,lime,3,0.5,1,-0.7858395890060024,R2 peripheral
+ingles,5,ropa,belt,1,0,1,-1.3777589047202659,R1 ultraperipheral
+ingles,5,ropa,boot,2,0.711111111111111,4,1.3675269175156555,R3 non-hub connector
+ingles,5,ropa,cap,3,0.6938775510204083,3,-0.5298944964234876,R3 non-hub connector
+ingles,5,ropa,coat,2,0.7361111111111112,4,1.3675269175156555,R3 non-hub connector
+ingles,5,ropa,dress,4,0.6390532544378698,6,0.3015113445777636,R3 non-hub connector
+ingles,5,ropa,earring,3,0,1,-0.9203430727355311,R1 ultraperipheral
+ingles,5,ropa,glasses,4,0.5951557093425606,7,0.538413115317435,R2 peripheral
+ingles,5,ropa,glove,3,0.6272189349112426,7,0.25100265620059936,R3 non-hub connector
+ingles,5,ropa,hat,3,0.653061224489796,14,1.6175726732927513,R3 non-hub connector
+ingles,5,ropa,jacket,4,0.6880934989043097,12,1.7229219690157922,R3 non-hub connector
+ingles,5,ropa,jeans,1,0.6045918367346939,16,0.5397406018491762,R2 peripheral
+ingles,5,ropa,jumper,4,0.6577777777777778,6,0.3015113445777636,R3 non-hub connector
+ingles,5,ropa,mountain boots,2,0,2,-0.2279211529192758,R1 ultraperipheral
+ingles,5,ropa,pant,3,0.5,1,-0.9203430727355311,R2 peripheral
+ingles,5,ropa,pants,1,0.2777777777777777,5,-0.8664257029684147,R2 peripheral
+ingles,5,ropa,scarf,3,0.6666666666666667,3,-0.5298944964234876,R3 non-hub connector
+ingles,5,ropa,shirt,1,0.5123456790123457,12,0.028407400097324967,R2 peripheral
+ingles,5,ropa,shoe,1,0.6734086853063652,18,0.7954072027251018,R3 non-hub connector
+ingles,5,ropa,short,1,0.6086956521739131,13,0.15624070053528777,R2 peripheral
+ingles,5,ropa,shorts,2,0,1,-1.0256451881367414,R1 ultraperipheral
+ingles,5,ropa,skirt,4,0.5619834710743802,12,1.7229219690157922,R2 peripheral
+ingles,5,ropa,sock,1,0.662037037037037,17,0.667573902287139,R3 non-hub connector
+ingles,5,ropa,sweater,4,0.625,2,-0.6460957383809222,R3 non-hub connector
+ingles,5,ropa,t-shirt,1,0.6241211465657113,23,1.4345737049149159,R3 non-hub connector
+ingles,5,ropa,trainers,2,0.6776859504132231,2,-0.2279211529192758,R3 non-hub connector
+ingles,5,ropa,pullover,2,0,2,-0.2279211529192758,R1 ultraperipheral
+ingles,5,ropa,trousers,3,0.6412849494348603,11,1.0318998088246862,R3 non-hub connector
+ingles,5,ropa,underpants,4,0.6666666666666667,1,-0.8829975091205936,R3 non-hub connector
+ingles,5,ropa,sandals,2,0,1,-1.0256451881367414,R1 ultraperipheral
+ingles,5,ropa,handbag,4,0,1,-0.8829975091205936,R1 ultraperipheral
+ingles,5,ropa,tie,4,0.5,1,-0.8829975091205936,R2 peripheral
+ingles,5,ropa,sneaker,4,0,2,-0.6460957383809222,R1 ultraperipheral
+ingles,5,ropa,top,1,0,1,-1.3777589047202659,R1 ultraperipheral
+ingles,5,ropa,underwear,4,0,2,-0.6460957383809222,R1 ultraperipheral
+ingles,6,animales,alligator,1,0.5,1,-0.8310051511018427,R2 peripheral
+ingles,6,animales,ant,2,0.6527777777777778,6,0.9946421351919676,R3 non-hub connector
+ingles,6,animales,bat,3,0.48,3,-0.6685297350406332,R2 peripheral
+ingles,6,animales,bear,4,0.6796875,8,0.6192163137671741,R3 non-hub connector
+ingles,6,animales,bee,2,0.653061224489796,7,1.4090763581886208,R3 non-hub connector
+ingles,6,animales,bird,4,0.7348394768133175,12,1.5345795602056054,R3 non-hub connector
+ingles,6,animales,brown bear,4,0,2,-0.7538285558904728,R1 ultraperipheral
+ingles,6,animales,bug,4,0.5,1,-0.9826693675000806,R2 peripheral
+ingles,6,animales,bull,1,0.5,1,-0.8310051511018427,R2 peripheral
+ingles,6,animales,butterfly,2,0.5625,5,0.5802079121953144,R2 peripheral
+ingles,6,animales,cat,3,0.5877777777777777,36,1.9100849572589518,R2 peripheral
+ingles,6,animales,chicken,1,0.4600000000000001,7,1.1402163701164818,R2 peripheral
+ingles,6,animales,cow,1,0.615702479338843,10,2.125827130725644,R2 peripheral
+ingles,6,animales,crocodile,5,0.6759002770083102,9,0.10189239324240269,R3 non-hub connector
+ingles,6,animales,dog,3,0.5122873345935728,31,1.5193857614559843,R2 peripheral
+ingles,6,animales,dolphin,4,0.5798816568047337,8,0.6192163137671741,R2 peripheral
+ingles,6,animales,duck,1,0.6115702479338844,6,0.8116794499134278,R2 peripheral
+ingles,6,animales,eagle,5,0.4444444444444444,2,-0.8966530605331448,R2 peripheral
+ingles,6,animales,elephant,5,0.5822306238185255,14,0.8151391459392222,R2 peripheral
+ingles,6,animales,fish,4,0.6798159105851413,17,2.678783618253645,R6 connector hub
+ingles,6,animales,fly,2,0.7265625,7,1.4090763581886208,R3 non-hub connector
+ingles,6,animales,fox,3,0.6111111111111112,3,-0.6685297350406332,R2 peripheral
+ingles,6,animales,frog,3,0.6956521739130435,10,-0.12155086091647874,R3 non-hub connector
+ingles,6,animales,giraffe,5,0.6581632653061225,15,0.9577884964785862,R3 non-hub connector
+ingles,6,animales,goose,1,0,2,-0.5024682308987886,R1 ultraperipheral
+ingles,6,animales,gorilla,5,0.375,3,-0.7540037099937807,R2 peripheral
+ingles,6,animales,hamster,5,0.6799999999999999,5,-0.46870500891505296,R3 non-hub connector
+ingles,6,animales,hippopotamus,5,0.5546875,10,0.2445417437817666,R2 peripheral
+ingles,6,animales,horse,3,0.7100591715976331,6,-0.4341102175588527,R3 non-hub connector
+ingles,6,animales,insect,4,0.625,2,-0.7538285558904728,R3 non-hub connector
+ingles,6,animales,jellyfish,3,0.7222222222222222,2,-0.7466695742012266,R3 non-hub connector
+ingles,6,animales,kangaroo,4,0.691358024691358,4,-0.29614693267125713,R3 non-hub connector
+ingles,6,animales,koala,2,0.7222222222222222,2,-0.6630947567946451,R3 non-hub connector
+ingles,6,animales,leopard,1,0.5,1,-0.8310051511018427,R2 peripheral
+ingles,6,animales,lion,5,0.6739130434782609,22,1.9563339502541335,R3 non-hub connector
+ingles,6,animales,lizard,3,0.6875,4,-0.5903898958800397,R3 non-hub connector
+ingles,6,animales,monkey,5,0.6757369614512472,10,0.2445417437817666,R3 non-hub connector
+ingles,6,animales,mouse,1,0.7575442247658689,10,2.125827130725644,R3 non-hub connector
+ingles,6,animales,octopus,4,0.6111111111111112,3,-0.5249877442808649,R2 peripheral
+ingles,6,animales,ostrich,1,0,2,-0.5024682308987886,R1 ultraperipheral
+ingles,6,animales,ox,1,0.5,1,-0.8310051511018427,R2 peripheral
+ingles,6,animales,parrot,4,0.71875,3,-0.5249877442808649,R3 non-hub connector
+ingles,6,animales,penguin,4,0.2777777777777777,5,-0.06730612106164932,R2 peripheral
+ingles,6,animales,rhino,5,0,3,-0.7540037099937807,R1 ultraperipheral
+ingles,6,animales,scorpion,2,0,2,-0.6630947567946451,R1 ultraperipheral
+ingles,6,animales,shark,4,0.6537396121883656,10,1.0768979369863898,R3 non-hub connector
+ingles,6,animales,sheep,1,0.625,2,-0.5024682308987886,R3 non-hub connector
+ingles,6,animales,snail,4,0.375,3,-0.5249877442808649,R2 peripheral
+ingles,6,animales,snake,3,0.609375,9,-0.19969070007707224,R2 peripheral
+ingles,6,animales,spider,2,0.7768595041322315,3,-0.24866053379799197,R3 non-hub connector
+ingles,6,animales,turtle,1,0.757396449704142,4,0.1546056095073196,R3 non-hub connector
+ingles,6,animales,wolf,2,0.6666666666666667,1,-1.0775289797912984,R3 non-hub connector
+ingles,6,animales,capybara,4,0,1,-0.9826693675000806,R1 ultraperipheral
+ingles,6,animales,panda,2,0.625,2,-0.6630947567946451,R3 non-hub connector
+ingles,6,animales,tiger,5,0.5987144168962351,19,1.528385898636042,R2 peripheral
+ingles,6,animales,zebra,4,0.6863905325443787,5,-0.06730612106164932,R3 non-hub connector
+ingles,6,animales,salamander,2,0.5,1,-1.0775289797912984,R2 peripheral
+ingles,6,animales,human,5,0.5,1,-1.0393024110725086,R2 peripheral
+ingles,6,animales,polar bear,4,0.375,3,-0.5249877442808649,R2 peripheral
+ingles,6,animales,rabbit,1,0.6942148760330579,5,0.4831425297103737,R3 non-hub connector
+ingles,6,animales,okapi,5,0.5,1,-1.0393024110725086,R2 peripheral
+ingles,6,animales,pig,1,0.625,2,-0.5024682308987886,R3 non-hub connector
+ingles,6,animales,goat,1,0.5,1,-0.8310051511018427,R2 peripheral
+ingles,6,animales,tortoise,5,0,2,-0.8966530605331448,R1 ultraperipheral
+ingles,6,animales,whale,4,0,3,-0.5249877442808649,R1 ultraperipheral
+ingles,6,animales,pigeon,1,0,2,-0.5024682308987886,R1 ultraperipheral
+ingles,6,animales,rat,1,0.56,3,-0.17393131069573448,R2 peripheral
+ingles,6,cuerpo,ankle,1,0.56,3,-0.6647700293478881,R2 peripheral
+ingles,6,cuerpo,arm,2,0.5073012439156301,29,1.1144047473486283,R2 peripheral
+ingles,6,cuerpo,back,3,0.5,1,-1.1327701959495946,R2 peripheral
+ingles,6,cuerpo,beard,3,0,2,-0.6607826143039303,R1 ultraperipheral
+ingles,6,cuerpo,body,3,0.54,6,1.2271677122787277,R2 peripheral
+ingles,6,cuerpo,bone,4,0.4444444444444444,2,-1.3435174235552294,R2 peripheral
+ingles,6,cuerpo,ear,4,0.4897959183673469,29,0.772522518544257,R2 peripheral
+ingles,6,cuerpo,elbow,2,0.6599999999999999,5,-0.8521918656195393,R3 non-hub connector
+ingles,6,cuerpo,eye,4,0.6074586697424067,28,0.6941506688368686,R2 peripheral
+ingles,6,cuerpo,eyebrow,3,0.6666666666666667,2,-0.6607826143039303,R3 non-hub connector
+ingles,6,cuerpo,face,1,0.7272727272727273,4,-0.5318160234783105,R3 non-hub connector
+ingles,6,cuerpo,feet,2,0.4718792866941015,19,0.2949894919452251,R2 peripheral
+ingles,6,cuerpo,finger,2,0.5062499999999999,27,0.9505216962679477,R2 peripheral
+ingles,6,cuerpo,foot,2,0.5590277777777778,15,-0.032776610216136155,R2 peripheral
+ingles,6,cuerpo,freckle,2,0.5,1,-1.1799579677809007,R2 peripheral
+ingles,6,cuerpo,hair,4,0.6347554630593132,15,-0.32468337735918046,R3 non-hub connector
+ingles,6,cuerpo,hand,2,0.6294214876033059,30,1.1963462728889687,R3 non-hub connector
+ingles,6,cuerpo,head,3,0.7444444444444445,6,1.2271677122787277,R3 non-hub connector
+ingles,6,cuerpo,heart,3,0.7107438016528926,3,-0.18879503265826575,R3 non-hub connector
+ingles,6,cuerpo,knee,1,0.549127640036731,21,1.728402076304509,R2 peripheral
+ingles,6,cuerpo,leg,2,0.5850340136054422,25,0.786638645187267,R2 peripheral
+ingles,6,cuerpo,lip,4,0,2,-1.3435174235552294,R1 ultraperipheral
+ingles,6,cuerpo,mouth,4,0.2681359044995407,28,0.6941506688368686,R2 peripheral
+ingles,6,cuerpo,neck,3,0.743764172335601,6,1.2271677122787277,R3 non-hub connector
+ingles,6,cuerpo,nose,4,0.5441376188320506,30,0.8508943682516454,R2 peripheral
+ingles,6,cuerpo,shoulder,1,0.64,15,0.9306780410870433,R3 non-hub connector
+ingles,6,cuerpo,stomach,3,0.64,5,0.7551801306330632,R3 non-hub connector
+ingles,6,cuerpo,teeth,1,0.7,4,-0.5318160234783105,R3 non-hub connector
+ingles,6,cuerpo,toe,1,0.6474622770919067,14,0.7977240352174657,R3 non-hub connector
+ingles,6,cuerpo,peni,2,0,1,-1.1799579677809007,R1 ultraperipheral
+ingles,6,cuerpo,moustache,3,0.4444444444444444,2,-0.6607826143039303,R2 peripheral
+ingles,6,cuerpo,nail,2,0.4444444444444444,2,-1.0980164422405603,R2 peripheral
+ingles,6,cuerpo,tummy,3,0.5,1,-1.1327701959495946,R2 peripheral
+ingles,6,cuerpo,tooth,1,0.4444444444444444,2,-0.7977240352174657,R2 peripheral
+ingles,6,cuerpo,tongue,1,0.5,1,-0.9306780410870433,R2 peripheral
+ingles,6,frutas,apple,1,0.614320987654321,26,1.7054817003221692,R2 peripheral
+ingles,6,frutas,avocado,1,0.625,2,-0.7504119481417546,R3 non-hub connector
+ingles,6,frutas,banana,1,0.657986111111111,25,1.6031527983028393,R3 non-hub connector
+ingles,6,frutas,beans,2,0,2,-0.6549210399944798,R1 ultraperipheral
+ingles,6,frutas,berry,3,0.4444444444444444,2,-0.19034674690672035,R2 peripheral
+ingles,6,frutas,carrot,4,0.7304890738813736,12,0.7289455447033455,R3 non-hub connector
+ingles,6,frutas,cherry,1,0.5972222222222221,7,-0.23876743804510378,R2 peripheral
+ingles,6,frutas,coco,2,0.5,2,-0.6549210399944798,R2 peripheral
+ingles,6,frutas,coconut,1,0.625,2,-0.7504119481417546,R3 non-hub connector
+ingles,6,frutas,corn,3,0.5,1,-0.7613869876268811,R2 peripheral
+ingles,6,frutas,dragon fruit,2,0.5,1,-0.9168894559922717,R2 peripheral
+ingles,6,frutas,garlic,4,0,1,-1.01418510567422,R1 ultraperipheral
+ingles,6,frutas,grape,1,0.49382716049382713,6,-0.34109634006443396,R2 peripheral
+ingles,6,frutas,kaki,4,0,2,-0.855718682912623,R1 ultraperipheral
+ingles,6,frutas,kiwi,4,0.6484375,8,0.09507985365695805,R3 non-hub connector
+ingles,6,frutas,lemon,2,0.5,8,0.9168894559922717,R2 peripheral
+ingles,6,frutas,lettuce,4,0.5546875,10,0.41201269918015176,R2 peripheral
+ingles,6,frutas,lime,2,0.5,1,-0.9168894559922717,R2 peripheral
+ingles,6,frutas,mandarin,4,0,2,-0.855718682912623,R1 ultraperipheral
+ingles,6,frutas,mango,2,0.6111111111111112,3,-0.39295262399668784,R2 peripheral
+ingles,6,frutas,melon,5,0.5925925925925926,4,0,R2 peripheral
+ingles,6,frutas,olive,3,0.75,1,-0.7613869876268811,R3 non-hub connector
+ingles,6,frutas,onion,4,0.6122448979591837,4,-0.5387858373894293,R2 peripheral
+ingles,6,frutas,orange,2,0.7419651056014692,10,1.4408262879878555,R3 non-hub connector
+ingles,6,frutas,peach,3,0.5,4,0.9517337345336012,R2 peripheral
+ingles,6,frutas,pear,2,0.7221644120707595,9,1.1788578719900635,R3 non-hub connector
+ingles,6,frutas,pineapple,1,0.6213151927437641,12,0.27287707205154704,R3 non-hub connector
+ingles,6,frutas,potato,4,0.45679012345679015,13,0.8874119674649423,R2 peripheral
+ingles,6,frutas,sprout,3,0.5,1,-0.7613869876268811,R2 peripheral
+ingles,6,frutas,strawberry,3,0.765,5,1.522773975253762,R3 non-hub connector
+ingles,6,frutas,tomato,4,0.6922660897782585,20,1.9966769267961202,R3 non-hub connector
+ingles,6,frutas,spinach,1,0.375,3,-0.6480830461224245,R2 peripheral
+ingles,6,frutas,watermelon,5,0.7455621301775148,4,0,R3 non-hub connector
+ingles,6,frutas,mushroom,1,0,1,-0.8527408501610848,R1 ultraperipheral
+ingles,6,frutas,pepper,4,0,2,-0.855718682912623,R1 ultraperipheral
+ingles,6,ropa,bikini,1,0.7777777777777778,2,0,R3 non-hub connector
+ingles,6,ropa,boot,2,0.49382716049382713,6,0.21547290184283363,R2 peripheral
+ingles,6,ropa,boots,2,0.5,1,-0.6224772719904084,R2 peripheral
+ingles,6,ropa,bracelet,3,0.5,1,-0.9547032697824668,R2 peripheral
+ingles,6,ropa,cap,4,0.5,1,-0.7071067811865475,R2 peripheral
+ingles,6,ropa,coat,4,0.64,5,2.1213203435596424,R3 non-hub connector
+ingles,6,ropa,dress,2,0.711111111111111,7,0.38306293660948204,R3 non-hub connector
+ingles,6,ropa,flip flops,4,0.625,2,0,R3 non-hub connector
+ingles,6,ropa,glasses,1,0.6666666666666667,3,1.414213562373095,R3 non-hub connector
+ingles,6,ropa,glove,5,0.628099173553719,5,-0.6288721857330791,R3 non-hub connector
+ingles,6,ropa,handbag,6,0,1,-0.83884918410162,R1 ultraperipheral
+ingles,6,ropa,hat,3,0.7098765432098766,7,1.3365845776954535,R3 non-hub connector
+ingles,6,ropa,hoody,4,0.5,1,-0.7071067811865475,R2 peripheral
+ingles,6,ropa,jacket,3,0.7744,7,1.3365845776954535,R3 non-hub connector
+ingles,6,ropa,jeans,6,0.6599999999999999,10,1.1184655788021602,R3 non-hub connector
+ingles,6,ropa,jumper,3,0.765625,5,0.5728219618694801,R3 non-hub connector
+ingles,6,ropa,kilt,2,0,2,-0.45488723722375995,R1 ultraperipheral
+ingles,6,ropa,mountain boots,2,0,1,-0.6224772719904084,R1 ultraperipheral
+ingles,6,ropa,pants,5,0.24489795918367352,6,-0.4941138602188479,R2 peripheral
+ingles,6,ropa,purse,2,0,2,-0.45488723722375995,R1 ultraperipheral
+ingles,6,ropa,pyjama,4,0.625,2,0,R3 non-hub connector
+ingles,6,ropa,scarf,6,0.5,1,-0.83884918410162,R2 peripheral
+ingles,6,ropa,shirt,5,0.6368366285119667,17,0.988227720437696,R3 non-hub connector
+ingles,6,ropa,shoe,2,0.7071072883657763,20,2.5617333885759113,R6 connector hub
+ingles,6,ropa,short,6,0.6122448979591837,8,0.6835067426013202,R2 peripheral
+ingles,6,ropa,shorts,2,0,2,-0.45488723722375995,R1 ultraperipheral
+ingles,6,ropa,skirt,5,0.7345679012345679,6,-0.4941138602188479,R3 non-hub connector
+ingles,6,ropa,sock,2,0.677734375,16,1.8913732495093174,R3 non-hub connector
+ingles,6,ropa,suit,1,0.4444444444444444,2,0,R2 peripheral
+ingles,6,ropa,sweater,3,0.65625,4,0.19094065395649334,R3 non-hub connector
+ingles,6,ropa,swimming suit,2,0,2,-0.45488723722375995,R1 ultraperipheral
+ingles,6,ropa,swimsuit,1,0.4444444444444444,2,0,R2 peripheral
+ingles,6,ropa,t-shirt,5,0.7013888888888888,21,1.527261022494621,R3 non-hub connector
+ingles,6,ropa,trainers,2,0.6111111111111112,3,-0.28729720245711154,R2 peripheral
+ingles,6,ropa,trousers,6,0.7377777777777779,11,1.3359449969025803,R3 non-hub connector
+ingles,6,ropa,underpants,5,0.6666666666666667,3,-0.8983888367615417,R3 non-hub connector
+ingles,6,ropa,tracksuit,2,0.5,1,-0.6224772719904084,R2 peripheral
+ingles,6,ropa,raincoat,4,0.5,1,-0.7071067811865475,R2 peripheral
+ingles,6,ropa,tights,4,0.5,1,-0.7071067811865475,R2 peripheral
+ingles,6,ropa,uniform,4,0.48,3,0.7071067811865475,R2 peripheral
+ingles,6,ropa,smoking,2,0,1,-0.6224772719904084,R1 ultraperipheral
+ingles,6,ropa,sunglasses,1,0,1,-1.414213562373095,R1 ultraperipheral
+ingles,6,ropa,mittens,3,0.5,1,-0.9547032697824668,R2 peripheral
+ingles,6,ropa,top,3,0.4444444444444444,2,-0.5728219618694801,R2 peripheral
+ingles,6,ropa,panty,3,0,1,-0.9547032697824668,R1 ultraperipheral
+ingles,6,ropa,underwear,2,0.625,2,-0.45488723722375995,R3 non-hub connector
+ingles,6,ropa,sneakers,6,0.5,1,-0.83884918410162,R2 peripheral
+ingles,6,ropa,watch,6,0,2,-0.6213697660012,R1 ultraperipheral

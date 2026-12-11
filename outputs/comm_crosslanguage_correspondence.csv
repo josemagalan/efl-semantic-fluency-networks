@@ -1,0 +1,53 @@
+curso,category,en_community,en_size,es_community,jaccard,prop_en_in_best_es,en_quadrant,en_top,es_quadrant,es_top,correspondence
+4,animales,1,5,5,0.18181818181818182,0.4,peripheral/emerging,"bear, bee, butterfly",motor,"gato, perro, mariposa",low
+4,animales,2,14,2,0.2916666666666667,0.5,motor,"fish, bird, horse",motor,"ballena, tiburon, pez",medium
+4,animales,3,12,1,0.15625,0.4166666666666667,peripheral/emerging,"cow, chicken, pig",motor,"serpiente, oso, pajaro",low
+4,animales,4,7,5,0.15384615384615385,0.2857142857142857,motor,"cat, dog, elephant",motor,"gato, perro, mariposa",low
+4,animales,5,8,3,0.2,0.375,motor,"lion, giraffe, monkey",peripheral/emerging,"koala, canguro, caracol",low
+4,cuerpo,1,9,3,0.21739130434782608,0.5555555555555556,motor,"hand, leg, arm",motor,"pie, pierna, dedo",low
+4,cuerpo,2,9,3,0.16666666666666666,0.4444444444444444,peripheral/emerging,"shoulder, neck, knee",motor,"pie, pierna, dedo",low
+4,cuerpo,3,6,4,0.29411764705882354,0.8333333333333334,motor,"eye, nose, hair",motor,"ojo, nariz, boca",medium
+4,frutas,1,13,6,0.3333333333333333,0.38461538461538464,motor,"apple, banana, orange",motor,"naranja, mandarina, limon",medium
+4,frutas,2,12,5,0.2,0.25,basic/transversal,"tomato, lettuce, watermelon",niche/specialised,"melon, sandia, melocoton",low
+4,ropa,1,7,5,0.11764705882352941,0.2857142857142857,peripheral/emerging,"blouse, tracksuit, suit",motor,"pantalon, camiseta, camisa",low
+4,ropa,2,6,5,0.2,0.5,motor,"trousers, boot, jeans",motor,"pantalon, camiseta, camisa",low
+4,ropa,3,8,6,0.2857142857142857,0.5,motor,"hat, jacket, scarf",peripheral/emerging,"bufanda, chancla, gorra",medium
+4,ropa,4,7,5,0.1875,0.42857142857142855,motor,"t-shirt, shirt, skirt",motor,"pantalon, camiseta, camisa",low
+4,ropa,5,4,2,0.25,0.75,peripheral/emerging,"shoe, sock, swimsuit",motor,"calcetin, zapato, playero",medium
+5,animales,1,10,5,0.14814814814814814,0.4,peripheral/emerging,"bird, bear, fly",basic/transversal,"pez, tiburon, cocodrilo",low
+5,animales,2,13,5,0.1724137931034483,0.38461538461538464,peripheral/emerging,"fish, shark, turtle",basic/transversal,"pez, tiburon, cocodrilo",low
+5,animales,3,14,6,0.25,0.42857142857142855,motor,"elephant, giraffe, mouse",motor,"tigre, leon, jirafa",medium
+5,animales,4,10,6,0.08333333333333333,0.2,motor,"lion, tiger, monkey",motor,"tigre, leon, jirafa",low
+5,animales,5,7,1,0.13793103448275862,0.5714285714285714,peripheral/emerging,"horse, pig, cow",niche/specialised,"caballo, vaca, oveja",low
+5,animales,6,3,3,0.5,0.6666666666666666,motor,"dog, cat, sheep",niche/specialised,"gato, perro, ajolote",high
+5,cuerpo,1,7,3,0.1,0.2857142857142857,basic/transversal,"leg, arm, feet",motor,"oreja, nariz, boca",low
+5,cuerpo,2,10,2,0.4,0.6,motor,"head, hand, finger",motor,"brazo, mano, dedo",medium
+5,cuerpo,3,6,3,0.16666666666666666,0.5,peripheral/emerging,"teeth, stomach, lip",motor,"oreja, nariz, boca",low
+5,cuerpo,4,7,3,0.29411764705882354,0.7142857142857143,niche/specialised,"eye, mouth, nose",motor,"oreja, nariz, boca",medium
+5,frutas,1,4,5,0.4444444444444444,1,motor,"apple, banana, orange",motor,"manzana, platano, mandarina",medium
+5,frutas,2,12,1,0.11764705882352941,0.3333333333333333,motor,"tomato, strawberry, potato",motor,"tomate, lechuga, zanahoria",low
+5,frutas,3,12,2,0.23809523809523808,0.4166666666666667,peripheral/emerging,"carrot, watermelon, pineapple",motor,"fresa, melocoton, kiwi",low
+5,ropa,1,8,6,0.29411764705882354,0.625,motor,"t-shirt, shoe, sock",motor,"camiseta, calcetin, pantalon",medium
+5,ropa,2,6,3,0.09090909090909091,0.3333333333333333,peripheral/emerging,"boot, coat, trainers",motor,"pantalon corto, polo, medias",low
+5,ropa,3,6,4,0.3333333333333333,0.6666666666666666,niche/specialised,"trousers, hat, glove",motor,"bufanda, gorro, gorra",medium
+5,ropa,4,10,6,0.2,0.4,basic/transversal,"jacket, skirt, glasses",motor,"camiseta, calcetin, pantalon",low
+6,animales,1,17,8,0.23333333333333334,0.4117647058823529,peripheral/emerging,"mouse, cow, turtle",motor,"caballo, vaca, cerdo",low
+6,animales,2,10,1,0.15625,0.5,peripheral/emerging,"fly, bee, ant",motor,"serpiente, arana, caracol",low
+6,animales,3,9,4,0.16666666666666666,0.2222222222222222,motor,"cat, dog, frog",niche/specialised,"gato, perro, colibri",low
+6,animales,4,15,5,0.24242424242424243,0.5333333333333333,motor,"fish, bird, shark",motor,"pez, tiburon, delfin",low
+6,animales,5,13,3,0.25,0.5384615384615384,motor,"lion, tiger, elephant",motor,"leon, tigre, elefante",medium
+6,cuerpo,1,7,3,0.13043478260869565,0.42857142857142855,peripheral/emerging,"knee, shoulder, toe",motor,"ojo, boca, cabeza",low
+6,cuerpo,2,9,2,0.4,0.6666666666666666,motor,"hand, arm, leg",motor,"brazo, pierna, pie",medium
+6,cuerpo,3,10,3,0.11538461538461539,0.3,peripheral/emerging,"head, neck, heart",motor,"ojo, boca, cabeza",low
+6,cuerpo,4,7,3,0.3,0.8571428571428571,motor,"eye, nose, ear",motor,"ojo, boca, cabeza",medium
+6,frutas,1,9,7,0.2,0.3333333333333333,motor,"apple, banana, pineapple",motor,"manzana, platano, fresa",low
+6,frutas,2,8,2,0.23529411764705882,0.5,motor,"orange, pear, lemon",motor,"mandarina, naranja, kiwi",low
+6,frutas,3,6,1,0.08,0.3333333333333333,peripheral/emerging,"strawberry, peach, berry",motor,"lechuga, tomate, zanahoria",low
+6,frutas,4,10,1,0.24,0.6,motor,"tomato, carrot, potato",motor,"lechuga, tomate, zanahoria",low
+6,frutas,5,2,6,0.2,1,peripheral/emerging,"watermelon, melon",niche/specialised,"sandia, melon, melocoton",low
+6,ropa,1,4,6,0.07692307692307693,0.25,peripheral/emerging,"glasses, bikini, suit",peripheral/emerging,"top, banador, calzoncillo",low
+6,ropa,2,12,8,0.2,0.3333333333333333,motor,"shoe, sock, dress",motor,"calcetin, zapato, bota",low
+6,ropa,3,8,6,0.125,0.25,basic/transversal,"jacket, hat, jumper",peripheral/emerging,"top, banador, calzoncillo",low
+6,ropa,4,8,1,0.11538461538461539,0.375,peripheral/emerging,"coat, uniform, flip flops",motor,"abrigo, jersey, chaqueta",low
+6,ropa,5,6,7,0.16666666666666666,0.5,motor,"t-shirt, shirt, skirt",motor,"camiseta, pantalon, camisa",low
+6,ropa,6,6,7,0.10526315789473684,0.3333333333333333,niche/specialised,"trousers, jeans, short",motor,"camiseta, pantalon, camisa",low

@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and the dataset."
+title: "L1–L2 semantic fluency networks in Spanish EFL children: analysis code"
+type: software
+license: MIT
+repository-code: "https://github.com/josemagalan/efl-semantic-fluency-networks"
+authors:
+  - family-names: Suárez-Coalla
+    given-names: Paz
+    affiliation: "University of Oviedo"
+    orcid: "https://orcid.org/0000-0001-9772-2680"
+  - family-names: Esteban Saster
+    given-names: Cristina
+    affiliation: "Universidad de Burgos"
+    orcid: "https://orcid.org/0009-0000-8750-2043"
+  - family-names: Pérez-Litago
+    given-names: Uxue
+    affiliation: "University of Oviedo"
+    orcid: "https://orcid.org/0000-0002-8317-8159"
+  - family-names: Galán
+    given-names: José Manuel
+    affiliation: "Universidad de Burgos"
+    email: jmgalan@ubu.es
+    orcid: "https://orcid.org/0000-0003-3360-7602"
+preferred-citation:
+  type: article
+  title: "Spanish children's L2 semantic fluency reveals restricted lexical-semantic exploration and L1-based conceptual anchoring"
+  status: submitted
+  authors:
+    - family-names: Suárez-Coalla
+      given-names: Paz
+      affiliation: "University of Oviedo"
+      orcid: "https://orcid.org/0000-0001-9772-2680"
+    - family-names: Esteban Saster
+      given-names: Cristina
+      affiliation: "Universidad de Burgos"
+      orcid: "https://orcid.org/0009-0000-8750-2043"
+    - family-names: Pérez-Litago
+      given-names: Uxue
+      affiliation: "University of Oviedo"
+      orcid: "https://orcid.org/0000-0002-8317-8159"
+    - family-names: Galán
+      given-names: José Manuel
+      affiliation: "Universidad de Burgos"
+      email: jmgalan@ubu.es
+      orcid: "https://orcid.org/0000-0003-3360-7602"
