@@ -11,10 +11,24 @@ paper and its Supplementary Material. The data are 192 Spanish children in
 grades 4–6 who did semantic fluency tasks (animals, fruits and vegetables, body
 parts, clothing) in Spanish (L1) and English (L2, foreign language).
 
+## Data
+
+The responses (724 tasks, 9,070 written responses in production order) are
+deposited in RIUBU, the institutional repository of the Universidad de Burgos,
+under a CC BY 4.0 licence:
+
+> Suárez-Coalla, P., Pérez-Litago, U., Esteban Saster, C., & Galán, J. M. (2026).
+> *Semantic fluency responses in Spanish (L1) and English (L2) from Spanish primary-school
+> children* [Dataset]. Universidad de Burgos. https://doi.org/10.71486/nf65-z469
+
+The published norms used to code the responses are listed, with their
+references, in [`data/README.md`](data/README.md).
+
 ## Reproduce
 
-1. Download the responses from RIUBU and the published norms, and place them as
-   described in [`data/README.md`](data/README.md).
+1. Download `semantic_fluency.csv` from RIUBU (https://doi.org/10.71486/nf65-z469)
+   and the published norms, and place them as described in
+   [`data/README.md`](data/README.md).
 2. From the repository root:
 
    ```bash
@@ -82,5 +96,5 @@ code; response-level files are regenerated from the deposit and not committed.
 
 ## Licence and citation
 
-Code: MIT (see `LICENSE`). Data: CC BY 4.0, in RIUBU. Please cite the article and
-the dataset; `CITATION.cff` has the details.
+Code: MIT (see `LICENSE`). Data: CC BY 4.0, in RIUBU (https://doi.org/10.71486/nf65-z469). Please cite the
+article and the dataset; `CITATION.cff` has the details.

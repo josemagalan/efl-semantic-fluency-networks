@@ -21,7 +21,11 @@ data/
 `semantic_fluency.csv`: one row per child × language × category task (724 tasks,
 192 children, grades 4–6), responses in production order in `response_sequence`.
 Deposited in RIUBU, the institutional repository of the Universidad de Burgos,
-under CC BY 4.0: [RIUBU DOI]. The deposit's `codebook.csv` describes the columns.
+under CC BY 4.0. The deposit's `codebook.csv` describes the columns.
+
+> Suárez-Coalla, P., Pérez-Litago, U., Esteban Saster, C., & Galán, J. M. (2026).
+> *Semantic fluency responses in Spanish (L1) and English (L2) from Spanish primary-school
+> children* [Dataset]. Universidad de Burgos. https://doi.org/10.71486/nf65-z469
 
 ## Published norms
 

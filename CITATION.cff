@@ -44,3 +44,22 @@ preferred-citation:
       affiliation: "Universidad de Burgos"
       email: jmgalan@ubu.es
       orcid: "https://orcid.org/0000-0003-3360-7602"
+references:
+  - type: data
+    title: "Semantic fluency responses in Spanish (L1) and English (L2) from Spanish primary-school children"
+    authors:
+      - family-names: Suárez-Coalla
+        given-names: Paz
+      - family-names: Pérez-Litago
+        given-names: Uxue
+      - family-names: Esteban Saster
+        given-names: Cristina
+      - family-names: Galán
+        given-names: José Manuel
+    year: 2026
+    publisher:
+      name: "Universidad de Burgos"
+    repository: "https://riubu.ubu.es"
+    doi: "10.71486/nf65-z469"
+    url: "https://hdl.handle.net/10259/11928"
+    license: CC-BY-4.0
