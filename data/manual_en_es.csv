@@ -1,0 +1,92 @@
+category,word_clean,es_equiv,note_or_status
+cuerpo,feet,pie,plural
+frutas,carrot,zanahoria,
+cuerpo,toe,dedo,dedo del pie -> dedo
+frutas,potato,patata,
+frutas,lettuce,lechuga,
+ropa,short,pantalon,pantalón corto -> pantalón
+cuerpo,teeth,diente,plural
+frutas,onion,cebolla,
+ropa,glasses,gafas,
+cuerpo,body,cuerpo,
+frutas,pepper,pimiento,
+animales,octopus,pulpo,
+frutas,berry,baya,
+ropa,tracksuit,chandal,
+animales,penguin,pinguino,
+frutas,blueberry,arandano,
+frutas,mushroom,champinon,
+animales,jellyfish,medusa,
+animales,panda,panda,
+animales,snail,caracol,
+frutas,avocado,aguacate,
+frutas,garlic,ajo,
+animales,bat,murcielago,
+animales,bunny,conejo,
+animales,rhino,rinoceronte,
+cuerpo,tummy,tripa,
+frutas,coco,coco,
+frutas,coconut,coco,
+frutas,lime,lima,
+ropa,underwear,calzoncillo,ropa interior -> calzoncillo
+animales,insect,insecto,
+animales,kiwi,kiwi,
+animales,polar bear,oso,oso polar -> oso
+frutas,mandarin,mandarina,
+frutas,olive,aceituna,
+frutas,spinach,espinaca,
+ropa,flip flops,chancla,
+ropa,handbag,bolso,
+ropa,kilt,falda,kilt -> falda
+ropa,mittens,manopla,
+ropa,mountain boots,bota,
+animales,alligator,caiman,
+animales,black panther,pantera,
+animales,brown bear,oso,
+animales,bug,bicho,
+animales,capybara,capibara,
+animales,dinosaurs,dinosaurio,
+animales,emu,emu,
+animales,goose,ganso,
+animales,mammoth,mamut,
+animales,morse,morsa,
+animales,okapi,okapi,
+animales,platypus,ornitorrinco,
+animales,red scorpion,escorpion,
+animales,salamander,salamandra,
+animales,scorpion,escorpion,
+animales,starfish,estrella,estrella de mar -> estrella
+cuerpo,articulation,articulacion,
+cuerpo,freckle,peca,
+cuerpo,peni,pene,
+frutas,bean,judia,
+frutas,beans,judia,
+frutas,broccoli,brocoli,
+frutas,cabbage,repollo,
+frutas,corn,maiz,
+frutas,dragon fruit,pitaya,
+frutas,kaki,caqui,
+frutas,pea,guisante,
+frutas,sprout,brote,
+ropa,boots,bota,
+ropa,earring,pendiente,
+ropa,hoody,sudadera,
+ropa,pant,pantalon,
+ropa,panty,braga,
+ropa,purse,bolso,
+ropa,smoking,esmoquin,
+ropa,sneaker,zapatilla,
+ropa,sneakers,zapatilla,
+ropa,sunglasses,gafas,
+ropa,swimming suit,banador,
+animales,coat,,not a category member
+cuerpo,bear,,not a category member
+cuerpo,had,,not a word
+cuerpo,nice,,not a word
+cuerpo,mouse,,unclear (mouth?)
+frutas,green,,fragment
+frutas,juice,,not a category member
+frutas,salad,,not a category member
+ropa,cup,,unclear (cap?)
+ropa,equipment,,not a category member
+ropa,kit,,not a category member
