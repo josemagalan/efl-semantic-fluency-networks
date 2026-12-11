@@ -17,13 +17,13 @@
 #   aoa_submitted  AoA exactly as in the submitted inventory (mixed scales), for comparison
 #
 # Inputs : outputs/responses_clean.csv, norms_token_level.csv,
-#          data/word_frequency_norm_inventory.csv
+#          data/norms_used/word_norm_inventory_submitted.csv
 # Outputs: outputs/models_*.csv
 # =============================================================================
 
 suppressMessages({library(tidyverse); library(lme4); library(emmeans); library(parameters); library(performance)})
 emm_options(lmer.df = "asymptotic")
-derived_dir <- Sys.getenv("SEM2L_DERIVED", "data/derived")
+used_dir <- Sys.getenv("SEM2L_NORMS_USED", "data/norms_used")
 out_dir  <- Sys.getenv("SEM2L_OUT",  "outputs")
 
 safe_lmer <- function(formula, data) {                  # as in the original Rmd
@@ -43,8 +43,8 @@ clean <- read_csv(file.path(out_dir, "responses_clean.csv"), show_col_types = FA
 word_norms <- read_csv(file.path(out_dir, "norms_token_level.csv"), show_col_types = FALSE) |>
   distinct(language, category, word_clean, aoa_alonso, freq_subtlex, fam_moreno, typ_moreno,
            aoa_moreno, aoa_native_z)
-submitted <- read_csv(file.path(derived_dir, "word_frequency_norm_inventory.csv"), show_col_types = FALSE) |>
-  select(language, category, word_clean, aoa_submitted = aoa)
+submitted <- read_csv(file.path(used_dir, "word_norm_inventory_submitted.csv"), show_col_types = FALSE) |>
+  select(language, category, word_clean, aoa_submitted)
 
 d <- clean |>
   left_join(word_norms |> mutate(across(c(language, category), as.character)),

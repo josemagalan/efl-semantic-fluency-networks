@@ -24,18 +24,18 @@
 #          (Scott et al., 2019), each z-scored within its full norm
 #   * Writes token-level norms, a source/scale table and a coverage table.
 #
-# Inputs : data/responses_long_one_word_per_row.csv, data/bilingual_translation_pairs.csv,
-#          data/bilingual_equivalence_by_word.csv, norm files in data/
+# Inputs : data/derived/responses_long_one_word_per_row.csv, data/manual_en_es.csv,
+#          norm values in data/norms_used/ (00c_extract_norms.R)
 # Outputs: outputs/norms_token_level.csv, norms_sources.csv,
 #          norms_coverage.csv, norms_english_concept_choice.csv
 # =============================================================================
 
-suppressMessages({library(tidyverse); library(readxl)})
+suppressMessages(library(tidyverse))
 
 data_dir <- Sys.getenv("SEM2L_DATA", "data")
 out_dir  <- Sys.getenv("SEM2L_OUT",  "outputs")
-norm_dir <- Sys.getenv("SEM2L_NORMS", "data/norms")
 derived_dir <- Sys.getenv("SEM2L_DERIVED", "data/derived")
+used_dir <- Sys.getenv("SEM2L_NORMS_USED", "data/norms_used")
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
 normalize_text <- function(x) {            # same as build_word_norm_inventory.R
@@ -47,35 +47,19 @@ resp <- read_csv(file.path(derived_dir, "responses_long_one_word_per_row.csv"),
                  show_col_types = FALSE) |>
   mutate(word_clean = str_squish(word_clean))
 
-# ---- norm files ----------------------------------------------------------------
-alonso <- read_excel(list.files(norm_dir, "Alonso.*\\.xlsx$", full.names = TRUE)[1]) |>
-  transmute(es = normalize_text(word),
-            aoa_alonso = averageAoA,
-            freq_subtlex = `WrittenFreq_Subtlex-ESP_Log`) |>
-  group_by(es) |> summarise(across(everything(), \(x) mean(x, na.rm = TRUE)), .groups = "drop") |>
-  mutate(across(-es, \(x) ifelse(is.nan(x), NA, x)))
-
-moreno_raw <- read_excel(list.files(norm_dir, "Moreno.*\\.xls$", full.names = TRUE)[1])
-names(moreno_raw) <- tolower(gsub("[^A-Za-z0-9]+", "_", names(moreno_raw)))
-moreno <- moreno_raw |>
-  transmute(es = spanish, aoa_moreno = as.numeric(aoa),
-            fam_moreno = as.numeric(fam), typ_moreno = as.numeric(tip)) |>
-  separate_rows(es, sep = "\\s*/\\s*") |>
-  mutate(es = normalize_text(es)) |>
-  group_by(es) |> summarise(across(everything(), \(x) mean(x, na.rm = TRUE)), .groups = "drop") |>
-  mutate(across(-es, \(x) ifelse(is.nan(x), NA, x)))
-
-glasgow <- read_excel(list.files(norm_dir, "Scott.*\\.xls$", full.names = TRUE)[1],
-                      sheet = 1, skip = 2, col_names = FALSE) |>
-  select(word = 1, aoa = 21) |>                       # AoA mean column, as in build_word_norm_inventory.R
-  mutate(en = normalize_text(word), aoa = suppressWarnings(as.numeric(aoa))) |>
-  mutate(aoa = if_else(!is.na(aoa) & abs(aoa) > 100, aoa / 1000, aoa)) |>
-  filter(!is.na(aoa)) |>
-  group_by(en) |> summarise(aoa_glasgow = mean(aoa), .groups = "drop")
+# ---- norm values (data/norms_used/, written by 00c_extract_norms.R) -------------
+# Read with utils::read.csv, which recovers the written doubles exactly (readr's
+# parser can differ in the last bit), so the results do not depend on whether the
+# values were just extracted or read from the repository.
+read_exact <- function(f) as_tibble(utils::read.csv(file.path(used_dir, f), encoding = "UTF-8", stringsAsFactors = FALSE))
+alonso  <- read_exact("alonso_aoa_frequency.csv")
+moreno  <- read_exact("moreno_norms.csv")
+glasgow <- read_exact("glasgow_aoa.csv")
+ref     <- read_exact("norm_reference_stats.csv")
 
 # z-scores within the FULL norm (reference = whole published norm)
-alonso_aoa_mu <- mean(alonso$aoa_alonso, na.rm = TRUE); alonso_aoa_sd <- sd(alonso$aoa_alonso, na.rm = TRUE)
-glasgow_mu    <- mean(glasgow$aoa_glasgow);             glasgow_sd    <- sd(glasgow$aoa_glasgow)
+alonso_aoa_mu <- ref$mean[ref$variable == "aoa_alonso"];  alonso_aoa_sd <- ref$sd[ref$variable == "aoa_alonso"]
+glasgow_mu    <- ref$mean[ref$variable == "aoa_glasgow"]; glasgow_sd    <- ref$sd[ref$variable == "aoa_glasgow"]
 
 # ---- concept map ----------------------------------------------------------------
 # Plural -> singular. (1) If the Spanish children themselves wrote the singular,
@@ -94,9 +78,7 @@ sing_es <- function(x) {
             TRUE ~ x)
 }
 
-eq <- read_csv(file.path(derived_dir, "bilingual_equivalence_by_word.csv"), show_col_types = FALSE)
-en_pairs <- eq |>
-  filter(language == "ingles", !is.na(translation_candidates)) |>
+en_pairs <- read_csv(file.path(used_dir, "translation_candidates.csv"), show_col_types = FALSE) |>
   select(category, word_clean, es = translation_candidates) |>
   separate_rows(es, sep = "\\s*\\|\\s*") |>
   mutate(es_orig = normalize_text(es), es = sing_es(es_orig), map_source = "norm translation pairs")

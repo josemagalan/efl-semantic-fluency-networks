@@ -20,7 +20,7 @@
 #     responses_clean.csv, with serial positions renumbered after removing
 #     repetitions.
 #
-# Inputs : data/responses_long_one_word_per_row.csv, data/word_frequency_norm_inventory.csv,
+# Inputs : data/derived/responses_long_one_word_per_row.csv, data/norms_used/word_norm_inventory_submitted.csv,
 #          data/manual_en_es.csv
 # Outputs: outputs/responses_clean.csv,
 #          outputs/review_repetitions_intrusions.csv  (for the team)
@@ -33,6 +33,7 @@ suppressMessages(library(tidyverse))
 data_dir <- Sys.getenv("SEM2L_DATA", "data")
 out_dir  <- Sys.getenv("SEM2L_OUT",  "outputs")
 derived_dir <- Sys.getenv("SEM2L_DERIVED", "data/derived")
+used_dir <- Sys.getenv("SEM2L_NORMS_USED", "data/norms_used")
 drop_opt <- Sys.getenv("SEM2L_DROP_INTRUSIONS", "manual")   # default: drop responses judged non-members / non-words
 
 resp <- read_csv(file.path(derived_dir, "responses_long_one_word_per_row.csv"),
@@ -45,9 +46,8 @@ resp <- read_csv(file.path(derived_dir, "responses_long_one_word_per_row.csv"),
   mutate(is_repetition = duplicated(word_clean)) |>
   ungroup()
 
-inv <- read_csv(file.path(derived_dir, "word_frequency_norm_inventory.csv"), show_col_types = FALSE)
-in_cat_norms <- inv |>
-  filter(!is.na(moreno_aoa) | !is.na(izura_aoa) | !is.na(moreno_typicality) | !is.na(izura_typicality)) |>
+in_cat_norms <- read_csv(file.path(used_dir, "word_norm_inventory_submitted.csv"), show_col_types = FALSE) |>
+  filter(in_category_norms) |>
   distinct(language, category, word_clean) |> mutate(in_category_norms = TRUE)
 
 manual <- read_csv(file.path(data_dir, "manual_en_es.csv"), show_col_types = FALSE)

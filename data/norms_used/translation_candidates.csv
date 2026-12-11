@@ -1,0 +1,143 @@
+category,word_clean,translation_candidates,translation_sources
+animales,ant,hormiga,Moreno
+animales,bear,oso,Izura | Moreno
+animales,bee,abeja,Izura | Moreno
+animales,bird,pajaro,Izura | Moreno
+animales,bull,toro,Izura | Moreno
+animales,butterfly,mariposa,Izura | Moreno
+animales,camel,camello,Izura
+animales,cat,gato,Izura | Moreno
+animales,cheetah,guepardo,Izura
+animales,chicken,pollo,Izura | Moreno
+animales,cow,vaca,Izura | Moreno
+animales,crocodile,cocodrilo,Izura | Moreno
+animales,dog,perro,Izura | Moreno
+animales,dolphin,delfin,Izura
+animales,duck,pato,Izura | Moreno
+animales,eagle,aguila,Izura | Moreno
+animales,elephant,elefante,Izura | Moreno
+animales,fish,pez,Izura
+animales,fly,mosca,Izura | Moreno
+animales,fox,raposo | zorro,Izura | Moreno
+animales,frog,rana,Izura
+animales,giraffe,jirafa,Izura | Moreno
+animales,goat,cabra,Izura | Moreno
+animales,gorilla,gorila,Izura
+animales,hake,merluza,Moreno
+animales,hamster,hamster,Izura | Moreno
+animales,hippopotamus,hipopotamo,Izura | Moreno
+animales,horse,caballo,Izura | Moreno
+animales,kangaroo,canguro,Izura | Moreno
+animales,koala,koala,Izura
+animales,leopard,leopardo,Izura
+animales,lion,leon,Izura | Moreno
+animales,lizard,lagartija | lagarto,Izura | Izura | Moreno
+animales,monkey,mono | mono/s,Izura | Moreno
+animales,mouse,raton,Izura | Moreno
+animales,okapi,okapi,Moreno
+animales,ostrich,avestruz,Izura
+animales,ox,buey,Izura | Moreno
+animales,parrot,loro,Izura | Moreno
+animales,pig,cerdo | gorrino,Izura | Izura | Moreno
+animales,pigeon,paloma,Izura
+animales,rabbit,conejo,Izura | Moreno
+animales,rat,rata,Izura | Moreno
+animales,salmon,salmon,Izura
+animales,shark,tiburon,Izura
+animales,sheep,oveja,Izura | Moreno
+animales,snake,culebra | serpiente,Izura | Moreno
+animales,spider,arana,Izura | Moreno
+animales,tiger,tigre,Izura | Moreno
+animales,tortoise,tortuga,Moreno
+animales,tuna,bonito,Moreno
+animales,turtle,tortuga,Izura
+animales,whale,ballena,Izura | Moreno
+animales,wolf,lobo,Izura | Moreno
+animales,worm,gusano,Izura | Moreno
+animales,zebra,cebra,Izura | Moreno
+cuerpo,ankle,tobillo,Izura | Moreno
+cuerpo,arm,brazo,Izura | Moreno
+cuerpo,back,espalda,Izura | Moreno
+cuerpo,beard,barba,Izura
+cuerpo,bone,hueso,Izura | Moreno
+cuerpo,ear,oido | oreja,Izura | Izura | Moreno
+cuerpo,elbow,codo,Izura | Moreno
+cuerpo,eye,ojo,Izura | Moreno
+cuerpo,eyebrow,ceja,Izura | Moreno
+cuerpo,face,cara,Izura | Moreno
+cuerpo,finger,dedo,Izura | Moreno
+cuerpo,foot,pie,Izura | Moreno
+cuerpo,hair,cabello | pelo,Izura | Izura | Moreno
+cuerpo,hand,mano,Izura | Moreno
+cuerpo,head,cabeza,Izura | Moreno
+cuerpo,heart,corazon,Izura | Moreno
+cuerpo,knee,rodilla,Izura | Moreno
+cuerpo,leg,pierna,Izura | Moreno
+cuerpo,lip,labio,Izura | Moreno
+cuerpo,moustache,bigote,Izura
+cuerpo,mouth,boca,Izura | Moreno
+cuerpo,nail,una,Izura
+cuerpo,neck,cuello,Izura | Moreno
+cuerpo,nose,nariz,Izura | Moreno
+cuerpo,shoulder,hombro,Izura | Moreno
+cuerpo,skin,piel,Izura
+cuerpo,stomach,estomago | vientre,Izura | Moreno | Moreno
+cuerpo,tongue,lengua,Izura | Moreno
+cuerpo,tooth,diente,Izura | Moreno
+cuerpo,wrist,muneca | muneca/s,Izura | Moreno
+frutas,apple,manzana,Moreno
+frutas,avocado,aguacate,Moreno
+frutas,banana,platano,Moreno
+frutas,cherry,cereza | guinda | picota,Moreno
+frutas,coconut,coco,Moreno
+frutas,grape,uva,Moreno
+frutas,kiwi,kiwi,Moreno
+frutas,lemon,limon,Moreno
+frutas,mango,mango,Moreno
+frutas,melon,melon,Moreno
+frutas,orange,naranja,Moreno
+frutas,peach,fresquilla | melocoton,Moreno
+frutas,pear,pera,Moreno
+frutas,pineapple,pina,Moreno
+frutas,strawberry,fresa,Moreno
+frutas,tomato,tomate,Moreno
+frutas,watermelon,sandia,Moreno
+ropa,belt,cinturon | correa,Izura | Izura | Moreno
+ropa,bikini,biquini,Izura
+ropa,blouse,blusa,Izura | Moreno
+ropa,boot,bota,Izura | Moreno
+ropa,bra,sujetado | sujetador,Izura | Moreno
+ropa,bracelet,pulsera,Izura
+ropa,cap,gorra,Izura | Moreno
+ropa,coat,abrigo,Izura | Moreno
+ropa,dress,vestido,Izura | Moreno
+ropa,glove,guante,Izura
+ropa,hat,gorro | sombrero,Izura | Izura | Moreno
+ropa,jacket,americana | cazadora | chaqueta,Izura | Izura | Moreno
+ropa,jeans,jeans | tejano,Izura
+ropa,jumper,sueter,Izura
+ropa,pants,bragas | calzoncillos | pantalon,Izura | Moreno
+ropa,pullover,jersey,Izura
+ropa,pyjama,pijama,Izura
+ropa,raincoat,chubasquero | gabardina | impermeable,Izura | Izura | Moreno
+ropa,sandals,sandalia,Izura
+ropa,scarf,bufanda,Izura | Moreno
+ropa,shirt,camisa,Izura | Moreno
+ropa,shoe,zapato,Moreno
+ropa,shorts,shorts,Izura
+ropa,skirt,falda,Izura | Moreno
+ropa,sneakers,playero,Moreno
+ropa,sock,calcetin | ejecutivos,Izura | Moreno
+ropa,socks,calcetines,Izura
+ropa,suit,traje,Izura | Moreno
+ropa,sweater,jersey | sudadera,Izura | Moreno
+ropa,swimsuit,banador,Izura | Moreno
+ropa,t-shirt,camiseta | niqui,Izura | Moreno
+ropa,tie,corbata,Izura | Moreno
+ropa,tights,medias | panty,Izura
+ropa,top,top,Izura
+ropa,trainers,deportivas | zapatilla,Izura
+ropa,trousers,pantalon | pantaloon,Izura | Moreno
+ropa,underpants,calzoncillos | calzones,Izura | Moreno
+ropa,uniform,uniforme,Moreno
+ropa,watch,reloj,Izura

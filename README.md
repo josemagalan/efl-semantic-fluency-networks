@@ -21,14 +21,16 @@ under a CC BY 4.0 licence:
 > *Semantic fluency responses in Spanish (L1) and English (L2) from Spanish primary-school
 > children* [Dataset]. Universidad de Burgos. https://doi.org/10.71486/nf65-z469
 
-The published norms used to code the responses are listed, with their
-references, in [`data/README.md`](data/README.md).
+The values from published norms that the analysis uses (age of acquisition,
+frequency, familiarity, typicality and translation pairs) are included in
+`data/norms_used/`, extracted from the original norms by
+`R/00c_extract_norms.R`; [`data/README.md`](data/README.md) gives their sources.
 
 ## Reproduce
 
 1. Download `semantic_fluency.csv` from RIUBU (https://doi.org/10.71486/nf65-z469)
-   and the published norms, and place them as described in
-   [`data/README.md`](data/README.md).
+   into `data/`. The published norms are optional (see
+   [`data/README.md`](data/README.md)).
 2. From the repository root:
 
    ```bash
@@ -55,6 +57,7 @@ paper are in `outputs/R_sessionInfo.txt` and `requirements.txt`.
 |---|---|---|
 | 0a | `R/00a_import_riubu.R` | Splits each task's response sequence into one response per row, in production order |
 | 0b | `R/00b_norm_inventory.R` | Word-level norm inventory and English → Spanish translation candidates |
+| 0c | `R/00c_extract_norms.R` | Extracts the norm values used into `data/norms_used/` (0b and 0c run only when the published norms are present) |
 | 1 | `R/01_norms.R` | Maps every response to one Spanish concept and assigns its norms (primary coding and sensitivity codings S1, S2) |
 | 2 | `R/02_clean_corpus.R` | Removes within-task repetitions and English responses that are not category members or not words |
 | 3 | `R/03_models.R` | Mixed-effects models: productivity, serial position × AoA, lexical properties |
