@@ -17,7 +17,7 @@ The responses (724 tasks, 9,070 written responses in production order) are
 deposited in RIUBU, the institutional repository of the Universidad de Burgos,
 under a CC BY 4.0 licence:
 
-> Suárez-Coalla, P., Pérez-Litago, U., Esteban Saster, C., & Galán, J. M. (2026).
+> Suárez-Coalla, P., Pérez-Litago, U., García Castro, L., Esteban Saster, C., & Galán, J. M. (2026).
 > *Semantic fluency responses in Spanish (L1) and English (L2) from Spanish primary-school
 > children* [Dataset]. Universidad de Burgos. https://doi.org/10.71486/nf65-z469
 
