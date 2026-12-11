@@ -1,0 +1,17 @@
+# Input data: downloaded by the user (data/README.md)
+data/semantic_fluency.csv
+data/norms/
+data/derived/
+# Response-level outputs: regenerated from the RIUBU deposit
+outputs/responses_clean.csv
+outputs/norms_token_level.csv
+outputs/review_repetitions_intrusions.csv
+outputs/*_iterations*.csv
+outputs/*.docx
+# System
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.DS_Store
+node_modules/
