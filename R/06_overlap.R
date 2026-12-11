@@ -18,7 +18,8 @@
 #   * extra model adding concept-level lexical controls (AoA, frequency,
 #     typicality; harmonized norms), as the Discussion suggests centrality may
 #     partly reflect item-level availability;
-#   * window option (SEM2L_WINDOW = 2) for the Goñi-style sensitivity check.
+#   * window option (SEM2L_WINDOW = 2) for the Goñi-style sensitivity check;
+#   * sensitivity adding the L1 lexical availability index as a control.
 # Inputs : outputs/responses_clean.csv, norms_token_level.csv
 # Outputs: outputs/overlap_*.csv
 # =============================================================================
@@ -28,6 +29,7 @@ suppressMessages(library(parameters))
 out_dir <- Sys.getenv("SEM2L_OUT", "outputs")
 window  <- as.integer(Sys.getenv("SEM2L_WINDOW", "1"))
 tag     <- if (window == 1) "" else paste0("_window", window)
+set.seed(20261214)   # eigen_centrality() starts ARPACK from a random vector: fix it so results do not depend on what ran before
 
 clean <- load_clean(out_dir)
 edges <- condition_edges(build_transitions(clean, window))
@@ -122,4 +124,40 @@ res <- expand_grid(centrality = specs, outcome = c("presence", "count"), lexical
   pmap_dfr(\(centrality, outcome, lexical) fit(centrality, outcome, lexical)) |>
   select(centrality, outcome, lexical_controls, n, OR = Coefficient, CI_low, CI_high, p)
 write_csv(res, file.path(out_dir, paste0("overlap_centrality_models", tag, ".csv")))
+
+# ---- sensitivity: L1 lexical availability (position-weighted) ------------------------
+# Lexical availability index of each Spanish concept in its grade x category
+# (Lopez Chavez & Strassburger, 1991): sum over positions i of
+# exp(-2.3 (i - 1) / (n - 1)) x f_i / I, where f_i = children who produced the
+# concept at position i, n = last position reached and I = children with the
+# Spanish task. Each child counts once per concept, at its first position.
+# Added as a further control: does L1 centrality predict L2 production beyond
+# how readily and how early children produce the concept in Spanish?
+avail <- clean |> filter(language == "espanol") |>
+  inner_join(cmap |> filter(language == "espanol") |> select(category, word_clean, concept),
+             by = c("category", "word_clean"), relationship = "many-to-many") |>
+  group_by(curso, category, participant_stable_id, concept) |>
+  summarise(pos = min(serial_position), .groups = "drop") |>
+  group_by(curso, category) |>
+  mutate(n_pos = max(pos), n_inf = n_distinct(participant_stable_id)) |>
+  group_by(curso, category, concept) |>
+  summarise(availability = sum(exp(-2.3 * (pos - 1) / (first(n_pos) - 1))) / first(n_inf), .groups = "drop")
+ov_av <- ov |>
+  left_join(avail |> mutate(curso = factor(curso, levels = levels(ov$curso))), by = c("curso", "category", "concept")) |>
+  group_by(curso, category) |> mutate(availability_z = as.numeric(scale(availability))) |> ungroup()
+fit_av <- function(cent, outcome, controls) {
+  dd <- ov_av |> filter(!is.na(.data[[cent]]), !is.na(producers_z), !is.na(availability_z))
+  rhs <- paste(cent, "+", controls, "+ curso + category")
+  m <- if (outcome == "presence") glm(as.formula(paste("appears_in_L2 ~", rhs)), binomial, dd)
+       else glm(as.formula(paste("cbind(n_l2_producers, n_l2_nonproducers) ~", rhs)), quasibinomial, dd)
+  model_parameters(m, exponentiate = TRUE, ci = 0.95) |> as_tibble() |>
+    filter(Parameter == cent) |>
+    mutate(centrality = cent, outcome = outcome, controls = controls, n = nobs(m),
+           r_centrality_availability = cor(dd[[cent]], dd$availability_z))
+}
+res_av <- expand_grid(centrality = specs, outcome = c("presence", "count"),
+                      controls = c("producers_z", "producers_z + availability_z", "availability_z")) |>
+  pmap_dfr(\(centrality, outcome, controls) fit_av(centrality, outcome, controls)) |>
+  select(centrality, outcome, controls, n, OR = Coefficient, CI_low, CI_high, p, r_centrality_availability)
+write_csv(res_av, file.path(out_dir, paste0("overlap_centrality_models_availability", tag, ".csv")))
 message("06_overlap.R done (window = ", window, ")")

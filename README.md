@@ -63,7 +63,7 @@ paper are in `outputs/R_sessionInfo.txt` and `requirements.txt`.
 | 3 | `R/03_models.R` | Mixed-effects models: productivity, serial position × AoA, lexical properties |
 | 4 | `R/04_networks.R` | Transition networks (adjacent and window-2), identical-node-set networks, null models, accumulation curves |
 | 5 | `R/05_robustness.R` | Transition-matched and child-matched resampling (1,000 iterations) |
-| 6 | `R/06_overlap.R` | Cross-language concept overlap; L1 centrality as predictor of L2 production |
+| 6 | `R/06_overlap.R` | Cross-language concept overlap; L1 centrality as predictor of L2 production, with a sensitivity analysis controlling for L1 lexical availability |
 | 7 | `R/07_communities.R` | Louvain communities, Guimerà–Amaral roles, thematic maps, continuity across grades and languages |
 | – | `python/build_supp_tables.py` | Supplementary Tables S1–S19 → `outputs/supp_tables/tables.json` |
 | – | `python/figures_main.py`, `figures_code.py`, `figure_thematic_map.py` | Figures |

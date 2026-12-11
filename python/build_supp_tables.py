@@ -38,14 +38,16 @@ T["S3"] = {"title": "Corpus preparation.", "cols": ["Item", "Value"], "rows": [
 # S4 productivity params
 pp = pd.read_csv(f"{O}/models_productivity_parameters_full.csv")
 lab = lambda s: s.replace("languageingles", "Language [English]").replace("curso", "Grade ").replace("categoryfrutas", "Category [fruits & veg.]").replace("categorycuerpo", "Category [body parts]").replace("categoryropa", "Category [clothing]").replace("sexnino", "Sex [boy]").replace(":", " × ").replace("serial_position_10", "Serial position (/10)").replace("serial_position", "Serial position")
-T["S4"] = {"title": "Mixed-effects model of the number of valid responses per task (Gaussian, REML; random intercept for child). Reference levels: Spanish, Grade 4, animals, girl.",
+T["S4"] = {"title": "Mixed-effects model of the number of valid responses per task, with the language × grade × category interaction (Gaussian, REML; random intercept for child). Reference levels: Spanish, Grade 4, animals, girl.",
            "cols": ["Term", "Estimate", "SE", "95% CI", "p"],
            "rows": [[lab(r.Parameter) if r.Effects=="fixed" else ("SD child intercept" if "Intercept" in r.Parameter else "SD residual"), f(r.Coefficient), f(r.SE), f"[{f(r.CI_low)}, {f(r.CI_high)}]" if r.Effects=="fixed" else "", p(r.p) if r.Effects=="fixed" else ""] for r in pp.itertuples()]}
 # S5 contrasts + LRT
 pc = pd.read_csv(f"{O}/models_productivity_contrasts.csv"); lrt = pd.read_csv(f"{O}/models_productivity_threeway_LRT.csv").iloc[1]
-T["S5"] = {"title": f"Spanish − English difference in valid responses (estimated marginal means from Table S4). Adding the language × grade × category interaction improved fit, χ²({int(lrt.Df)}) = {lrt.Chisq:.1f}, p {p(lrt['Pr(>Chisq)'])}.",
+BY = {"curso": "Grade", "category": "Category", "cell": "Grade × category"}
+lev = lambda r: str(int(r.curso)) if r.by == "curso" else (CAT[r.category] if r.by == "category" else f"{int(r.curso)}, {CAT[r.category]}")
+T["S5"] = {"title": f"Spanish − English difference in valid responses (estimated marginal means from the model in Table S4), by grade and by category (averaged over the other factor) and in each grade × category cell. Compared with a model with all two-way interactions, the language × grade × category interaction improved fit, χ²({int(lrt.Df)}) = {lrt.Chisq:.1f}, p {p(lrt['Pr(>Chisq)'])}.",
            "cols": ["By", "Level", "Difference", "SE", "95% CI", "z", "p"],
-           "rows": [[("Grade" if r.by=="curso" else "Category"), (str(int(r.curso)) if r.by=="curso" else CAT[r.category]), f(r.estimate), f(r.SE), f"[{f(r['asymp.LCL'])}, {f(r['asymp.UCL'])}]", f(r['z.ratio']), p(r['p.value'])] for _, r in pc.iterrows()]}
+           "rows": [[BY[r.by], lev(r), f(r.estimate), f(r.SE), f"[{f(r['asymp.LCL'])}, {f(r['asymp.UCL'])}]", f(r['z.ratio']), p(r['p.value'])] for _, r in pc.iterrows()]}
 iv = pd.read_csv(f"{O}/models_individual_variation.csv")
 T["S6"] = {"title": "Individual variation: children who completed tasks in both languages (mean Spanish minus mean English valid responses per child).",
            "cols": ["Grade", "Children", "Mean difference", "SD", "Range", "Spanish > English", "SD Spanish", "SD English"],
@@ -121,10 +123,17 @@ oc1 = pd.read_csv(f"{O}/overlap_centrality_models.csv").assign(net="Adjacent"); 
 oc = pd.concat([oc1, oc2]); oc = oc[oc.centrality.isin(["strength_z","degree_z","eigenvector_z","pagerank_z"]) & (oc.outcome == "count")]
 oc = oc[(oc.net == "Adjacent") | oc.centrality.isin(["eigenvector_z","pagerank_z"])]
 CEN = {"strength_z": "Strength", "degree_z": "Degree", "eigenvector_z": "Eigenvector", "pagerank_z": "PageRank"}
-oc = oc.assign(o=oc.centrality.map(list(CEN).index)).sort_values(["outcome","o","net","lexical_controls"])
-T["S16"] = {"title": "L1 centrality as a predictor of L2 production of the same concept. Unit: Spanish concept × grade × category. Quasi-binomial model of the proportion of children of the same grade who produced the concept in English. All models control for the number of Spanish producers (z), grade and category; ‘+ lexical’ adds the concept's AoA, frequency and typicality. OR per SD of centrality within network.",
+oc = oc.assign(ctrl=oc.lexical_controls.astype(int))
+# sensitivity: + L1 lexical availability index (06_overlap.R)
+av1 = pd.read_csv(f"{O}/overlap_centrality_models_availability.csv").assign(net="Adjacent"); av2 = pd.read_csv(f"{O}/overlap_centrality_models_availability_window2.csv").assign(net="Window 2")
+av = pd.concat([av1, av2]); av = av[av.centrality.isin(["eigenvector_z","pagerank_z"]) & (av.outcome == "count") & (av.controls == "producers_z + availability_z")].assign(ctrl=2)
+r_av = av1[(av1.centrality == "eigenvector_z") & (av1.outcome == "count") & (av1.controls == "producers_z + availability_z")].r_centrality_availability.iloc[0]
+oc = pd.concat([oc, av], ignore_index=True)
+oc = oc.assign(o=oc.centrality.map(list(CEN).index)).sort_values(["o","net","ctrl"])
+CTRL = {0: "producers, grade, category", 1: "+ lexical", 2: "+ L1 availability"}
+T["S16"] = {"title": f"L1 centrality as a predictor of L2 production of the same concept. Unit: Spanish concept × grade × category. Quasi-binomial model of the proportion of children of the same grade who produced the concept in English. All models control for the number of Spanish producers (z), grade and category; ‘+ lexical’ adds the concept's AoA, frequency and typicality; ‘+ L1 availability’ adds the concept's lexical availability index in Spanish (producers weighted by the position at which they produced it; López Chávez and Strassburger's formula, see Callealta & Gallego, 2016), which correlates r = {r_av:.2f} with eigenvector centrality, so the two cannot be separated in these data. OR per SD of centrality within network.",
             "cols": ["L1 centrality", "Network", "Controls", "n", "OR", "95% CI", "p"],
-            "rows": [[CEN[r.centrality], r.net, "+ lexical" if r.lexical_controls else "producers, grade, category", str(r.n), f(r.OR), f"[{f(r.CI_low)}, {f(r.CI_high)}]", p(r.p)] for r in oc.itertuples()]}
+            "rows": [[CEN[r.centrality], r.net, CTRL[r.ctrl], str(int(r.n)), f(r.OR), f"[{f(r.CI_low)}, {f(r.CI_high)}]", p(r.p)] for r in oc.itertuples()]}
 # S17 communities & roles
 ob = pd.read_csv(f"{O}/comm_observed_summary.csv"); sh = pd.read_csv(f"{O}/comm_shared_concepts_summary.csv"); nm = pd.read_csv(f"{O}/comm_spanish_node_matched_summary.csv")
 rows = []

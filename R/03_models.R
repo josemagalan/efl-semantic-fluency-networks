@@ -57,17 +57,21 @@ task <- d |>
   group_by(participant_stable_id, curso, sex, language, category) |>
   summarise(n_valid = n(), .groups = "drop")      # repetitions already removed
 
-m_prod   <- safe_lmer(n_valid ~ language * curso + language * category + sex + (1 | participant_stable_id), task)
+# Reference model with every two-way interaction, so that the likelihood-ratio test
+# isolates the language x grade x category terms (6 df).
+m_prod2  <- safe_lmer(n_valid ~ (language + curso + category)^2 + sex + (1 | participant_stable_id), task)
 m_prod3  <- safe_lmer(n_valid ~ language * curso * category + sex + (1 | participant_stable_id), task)
-prod_lrt <- anova(m_prod, m_prod3)                # test of the 3-way terms (reported even if null)
+prod_lrt <- anova(m_prod2, m_prod3)               # test of the 3-way terms (reported even if null)
+m_prod   <- m_prod3                               # reported model: Table S4, contrasts, ICC
 
+# Spanish - English contrasts from the full model: by grade and by category
+# (averaged over the other factor) and in each grade x category cell.
+prod_emm <- list(curso = emmeans(m_prod, ~ language | curso),
+                 category = emmeans(m_prod, ~ language | category),
+                 cell = emmeans(m_prod, ~ language | curso * category))
+prod_contr  <- imap_dfr(prod_emm, \(e, b) e |> contrast("pairwise") |> confint() |> as_tibble() |> mutate(by = b))
+prod_tests  <- imap_dfr(prod_emm, \(e, b) e |> contrast("pairwise") |> as_tibble() |> mutate(by = b))
 prod_params <- model_parameters(m_prod, effects = "all", ci = 0.95) |> as_tibble()
-prod_contr  <- bind_rows(
-  emmeans(m_prod, ~ language | curso)    |> contrast("pairwise") |> confint() |> as_tibble() |> mutate(by = "curso"),
-  emmeans(m_prod, ~ language | category) |> contrast("pairwise") |> confint() |> as_tibble() |> mutate(by = "category"))
-prod_tests  <- bind_rows(
-  emmeans(m_prod, ~ language | curso)    |> contrast("pairwise") |> as_tibble() |> mutate(by = "curso"),
-  emmeans(m_prod, ~ language | category) |> contrast("pairwise") |> as_tibble() |> mutate(by = "category"))
 prod_icc    <- performance::icc(m_prod)
 
 # individual variation: children with both languages, mean ES minus mean EN
