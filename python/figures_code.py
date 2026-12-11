@@ -22,13 +22,18 @@ plt.rcParams.update({"font.size": 9, "axes.titlesize": 9, "axes.labelsize": 9, "
                      "ytick.labelsize": 7, "legend.fontsize": 8, "axes.spines.top": False,
                      "axes.spines.right": False, "savefig.dpi": 400, "savefig.bbox": "tight",
                      "axes.titlelocation": "left"})
-FOCAL, OTHER, ES_C, EN_C = "#1f5fa8", "#c9c9c9", "#1f5fa8", "#d9822b"
+FOCAL, OTHER = "#1f5fa8", "#c9c9c9"
+ES_C, EN_C = "#D55E00", "#0072B2"   # same language colours as the main figures
 
 cl = pd.read_csv(OUT / "responses_clean.csv", dtype={"participant_stable_id": str})
 nt = pd.read_csv(OUT / "norms_token_level.csv", usecols=["language", "category", "word_clean", "concept_es"]) \
        .drop_duplicates(["language", "category", "word_clean"])
 nt["concept"] = nt.concept_es   # one concept per word (01_norms.R)
 cmap_w = {(r.language, r.category, r.word_clean): r.concept for r in nt.itertuples()}
+# label each word with its most frequent written form (accents restored, lower case)
+_disp = cl.assign(form=cl.word_original.str.strip().str.lower()).groupby(["language", "category", "word_clean"]).form \
+          .agg(lambda x: x.value_counts().index[0])
+DISP = {k: v for k, v in _disp.items()}
 
 
 def build(lang, grade, cat):
@@ -68,7 +73,7 @@ for n in Gen:
 center = np.mean(np.array(list(pos_es.values())), axis=0)
 
 
-def draw(ax, G, pos, concmap, title, letter, n_children, nlab=6):
+def draw(ax, G, pos, concmap, title, letter, n_children, nlab=6, lang=None, cat=None):
     w = np.array([d["weight"] for *_, d in G.edges(data=True)])
     nx.draw_networkx_edges(G, pos, ax=ax, width=0.2 + 0.3 * w, edge_color="#a0a0a0", alpha=0.35)
     nodes = sorted(G, key=lambda n: concmap.get(n) in shared)
@@ -84,7 +89,7 @@ def draw(ax, G, pos, concmap, title, letter, n_children, nlab=6):
             if all(np.hypot(*(cand - q)) > 0.32 for q in placed):
                 break
         placed.append(cand)
-        ax.annotate(n, p, xytext=cand, fontsize=7, ha="center", va="center",
+        ax.annotate(DISP.get((lang, cat, n), n), p, xytext=cand, fontsize=7, ha="center", va="center",
                     arrowprops=dict(arrowstyle="-", lw=0.4, color="#555555"),
                     path_effects=[pe.withStroke(linewidth=2, foreground="white")])
     ax.set_title(f"{title}\n{G.number_of_nodes()} words, {G.number_of_edges()} edges, {n_children} children", pad=4)
@@ -96,8 +101,8 @@ allp = np.array(list(pos_es.values()))
 fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.6))
 for ax in axes:
     ax.set_xlim(allp[:, 0].min() - 0.3, allp[:, 0].max() + 0.3); ax.set_ylim(allp[:, 1].min() - 0.3, allp[:, 1].max() + 0.3)
-draw(axes[0], Ges, pos_es, conc_es, "Spanish (L1), Grade 5, animals", "a", nes)
-draw(axes[1], Gen, pos_en, conc_en, "English (L2), Grade 5, animals", "b", nen)
+draw(axes[0], Ges, pos_es, conc_es, "Spanish (L1), Grade 5, animals", "a", nes, lang="espanol", cat=cat)
+draw(axes[1], Gen, pos_en, conc_en, "English (L2), Grade 5, animals", "b", nen, lang="ingles", cat=cat)
 fig.legend(handles=legend_h, loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.5, 0.0))
 fig.subplots_adjust(wspace=0.12, bottom=0.06, top=0.84)
 fig.savefig(FIG / "fig_networks_grade5_animals.png"); plt.close(fig)

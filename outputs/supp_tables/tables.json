@@ -1075,7 +1075,7 @@
   ]
  },
  "S10": {
-  "title": "Network metrics observed and after equating data volume (1,000 resamples per grade × category). Means over the 12 grade × category networks; interval = 2.5th–97.5th percentile of the mean difference across resamples.",
+  "title": "Network metrics observed and after equating data volume (1,000 resamples per grade × category). Means over the 12 grade × category networks; interval = 2.5th–97.5th percentile of the mean difference across resamples. For the resampled conditions, cells Spanish > English is the mean number of cells (out of 12) across the 1,000 resamples.",
   "cols": [
    "Metric",
    "Condition",
@@ -1323,7 +1323,7 @@
   ]
  },
  "S13": {
-  "title": "Children and transitions that the Spanish data need to reach the size (nodes) of the English network, adding whole sequences in random order (1,000 iterations), and distinct words at equal numbers of transitions (accumulation curves, 200 orders).",
+  "title": "Children and transitions that the Spanish data need to reach the size (nodes) of the English network, adding whole sequences in random order (1,000 iterations), and distinct words at equal numbers of transitions (accumulation curves, 200 orders). English children = children with at least one transition (two or more valid responses).",
   "cols": [
    "Grade",
    "Category",
@@ -1833,8 +1833,8 @@
    [
     "Nodes",
     "Identical node sets",
-    "31.3",
-    "31.7",
+    "31.8",
+    "31.8",
     "0",
     "—"
    ],
@@ -1865,10 +1865,10 @@
    [
     "Largest community (share of nodes)",
     "Identical node sets",
-    "0.342",
-    "0.341",
-    "7",
-    ".700"
+    "0.331",
+    "0.338",
+    "6",
+    "1.000"
    ],
    [
     "Hubs (share of nodes)",
@@ -1897,8 +1897,8 @@
    [
     "Connectors (share of nodes)",
     "Identical node sets",
-    "0.290",
-    "0.395",
+    "0.287",
+    "0.391",
     "2",
     ".014"
    ],
@@ -1913,7 +1913,7 @@
    [
     "Mean participation coefficient",
     "Identical node sets",
-    "0.475",
+    "0.471",
     "0.496",
     "4",
     ".204"

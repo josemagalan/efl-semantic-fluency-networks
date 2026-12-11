@@ -73,7 +73,7 @@ community_profile <- function(g, memb) {
     mutate(across(c(callon_centrality, internal_weight), \(x) replace_na(x, 0)),
            callon_density = internal_weight / n_words * 100)
   list(roles = roles, comms = comms,
-       summary = tibble(n_nodes = vcount(g), n_communities = length(sizes),
+       summary = tibble(n_nodes = vcount(g), n_communities = sum(sizes >= 2),   # isolated nodes are not communities
                         n_communities_3plus = sum(sizes >= 3),
                         largest_prop = max(sizes) / vcount(g),
                         hubs = sum(roles$z >= 2.5), prop_hubs = mean(roles$z >= 2.5),
@@ -188,7 +188,7 @@ shared_summary <- conds |> pmap_dfr(\(language, curso, category) {
   s <- shared |> filter(curso == !!curso, category == !!category) |> pull(concept)
   e <- cedges |> filter(language == !!language, curso == !!curso, category == !!category, from %in% s, to %in% s)
   g <- graph_from_data_frame(e |> select(from, to, weight), directed = FALSE, vertices = tibble(name = s))
-  g <- induced_subgraph(g, degree(g) > 0)          # isolated shared concepts carry no community information
+  # same vertex set as 04_networks.R (shared concepts with no edge among them stay, as isolates)
   bl <- best_louvain(g)
   bind_cols(tibble(language = language, curso = curso, category = category),
             community_profile(g, bl$membership)$summary, tibble(q_best = bl$q_best))

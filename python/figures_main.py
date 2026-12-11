@@ -111,7 +111,7 @@ for lang, c, dx, src, col, ls, lab in (("espanol", ES_C, -0.08, ob, "n_nodes", "
     m, s = by_grade(src, lang, col)
     ax.errorbar(np.array(GR) + dx, m, yerr=s, color=c, ls=ls, marker="o" if ls == "-" else "s",
                 mfc=c if ls == "-" else "white", ms=4, lw=1.3, capsize=2)
-ax.set_title("Nodes (observed networks)"); ax.set_ylabel("Nodes")
+ax.set_title("Nodes (observed and transition-matched)"); ax.set_ylabel("Nodes")
 letter(ax, "a")
 for ax, col, ttl, lab, L in ((axes[0, 1], "density", "Density, identical nodes", "Density", "b"),
                              (axes[1, 0], "clustering_average_local", "Local clustering, identical nodes", "Clustering", "c"),
@@ -129,7 +129,7 @@ fig.savefig(FIG / "main_fig4_size_control.png"); plt.close(fig)
 # ---- Figure 5: overlap and L1 centrality --------------------------------------------------
 # Methods: Figure 5
 # 1. Panel a: proportion of the Spanish concepts in each Spanish network that children of the same grade also produced in English (English words mapped to one Spanish concept).
-# 2. Panel b: quasi-binomial models of the proportion of children producing each Spanish concept in English, per SD of L1 centrality, controlling for the number of Spanish producers, grade and category; open points add the concept's AoA, frequency and typicality.
+# 2. Panel b: quasi-binomial models of the proportion of children producing each Spanish concept in English, per SD of L1 centrality, controlling for the number of Spanish producers, grade and category; open points add the concept's AoA, frequency and typicality; triangles add the concept's L1 lexical availability index (eigenvector centrality and PageRank).
 # 3. Error bars are 95% confidence intervals; log scale.
 ov = pd.read_csv(OUT / "overlap_summary.csv")
 oc = pd.read_csv(OUT / "overlap_centrality_models.csv")
@@ -145,17 +145,24 @@ a1.yaxis.set_major_locator(matplotlib.ticker.MultipleLocator(0.05))
 a1.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0, decimals=0))
 letter(a1, "a")
 CEN = [("strength_z", "Strength"), ("degree_z", "Degree"), ("eigenvector_z", "Eigenvector centrality"), ("pagerank_z", "PageRank")]
+av = pd.read_csv(OUT / "overlap_centrality_models_availability.csv")
+av = av[(av.outcome == "count") & (av.controls == "producers_z + availability_z")]
 for i, (cz, lab) in enumerate(CEN):
-    for lex, dy, mfc in ((False, -0.12, "#333333"), (True, 0.12, "white")):
-        r = oc[(oc.centrality == cz) & (oc.outcome == "count") & (oc.lexical_controls == lex)].iloc[0]
-        a2.errorbar(r.OR, i + dy, xerr=[[r.OR - r.CI_low], [r.CI_high - r.OR]], fmt="o", color="#333333",
+    rows = [(oc[(oc.centrality == cz) & (oc.outcome == "count") & (oc.lexical_controls == lex)].iloc[0], mfc, "o")
+            for lex, mfc in ((False, "#333333"), (True, "white"))]
+    if cz in ("eigenvector_z", "pagerank_z"):
+        rows.append((av[av.centrality == cz].iloc[0], "#333333", "^"))
+    offsets = (-0.18, 0.0, 0.18) if len(rows) == 3 else (-0.12, 0.12)
+    for (r, mfc, mk), dy in zip(rows, offsets):
+        a2.errorbar(r.OR, i + dy, xerr=[[r.OR - r.CI_low], [r.CI_high - r.OR]], fmt=mk, color="#333333",
                     mfc=mfc, ms=5, capsize=2, lw=1.1)
 a2.axvline(1, color="#888888", ls="--", lw=0.8)
 a2.set_xscale("log"); a2.set_xticks([0.1, 0.25, 0.5, 1, 2], ["0.10", "0.25", "0.50", "1", "2"])
 a2.set_yticks(range(len(CEN)), [c[1] for c in CEN]); a2.invert_yaxis()
 a2.set_xlabel("Odds ratio per SD of L1 centrality (log scale)")
 a2.legend(handles=[Line2D([], [], marker="o", ls="", color="#333333", label="producers, grade, category"),
-                   Line2D([], [], marker="o", ls="", color="#333333", mfc="white", label="+ AoA, frequency, typicality")],
+                   Line2D([], [], marker="o", ls="", color="#333333", mfc="white", label="+ AoA, frequency, typicality"),
+                   Line2D([], [], marker="^", ls="", color="#333333", label="+ L1 lexical availability")],
           loc="lower left", title="Controls", title_fontsize=8)
 letter(a2, "b")
 fig.tight_layout()

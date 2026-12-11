@@ -82,7 +82,7 @@ for m in ML:
     for pr, plab in [("transition_matched", "Transition-matched"), ("participant_matched", "Child-matched")]:
         r = rb[(rb.procedure==pr)&(rb.metric==m)].iloc[0]
         rows.append([ML[m], plab, f(r.espanol_mean, 3), f(r.ingles_mean, 3), f"{r.diff_mean:.3f} [{r.diff_lo:.3f}, {r.diff_hi:.3f}]", f"{r.mean_cells_es_greater_of_12:.1f}"])
-T["S10"] = {"title": "Network metrics observed and after equating data volume (1,000 resamples per grade × category). Means over the 12 grade × category networks; interval = 2.5th–97.5th percentile of the mean difference across resamples.",
+T["S10"] = {"title": "Network metrics observed and after equating data volume (1,000 resamples per grade × category). Means over the 12 grade × category networks; interval = 2.5th–97.5th percentile of the mean difference across resamples. For the resampled conditions, cells Spanish > English is the mean number of cells (out of 12) across the 1,000 resamples.",
            "cols": ["Metric", "Condition", "Spanish", "English", "Difference [range]", "Cells Spanish > English (of 12)"], "rows": rows}
 # S11 identical nodes & S12 null
 sh_ = pd.read_csv(f"{O}/net_shared_concepts_metrics.csv"); nm_ = pd.read_csv(f"{O}/net_null_models.csv")
@@ -105,7 +105,7 @@ acc_ = pd.read_csv(f"{O}/net_accumulation_at_equal_transitions.csv")
 
 # ---- Tables S13–S19 and JSON ----
 nmm = pd.read_csv(f"{O}/net_node_matched_summary.csv").merge(acc_.rename(columns={"grade":"curso","es_nodes":"acc_es","en_nodes":"acc_en","transitions":"acc_tr"}), on=["curso","category"])
-T["S13"] = {"title": "Children and transitions that the Spanish data need to reach the size (nodes) of the English network, adding whole sequences in random order (1,000 iterations), and distinct words at equal numbers of transitions (accumulation curves, 200 orders).",
+T["S13"] = {"title": "Children and transitions that the Spanish data need to reach the size (nodes) of the English network, adding whole sequences in random order (1,000 iterations), and distinct words at equal numbers of transitions (accumulation curves, 200 orders). English children = children with at least one transition (two or more valid responses).",
             "cols": ["Grade", "Category", "English nodes", "English children", "Spanish children needed", "% of English children", "Spanish transitions needed", "% of English transitions", "Distinct words at equal transitions (Spanish / English)"],
             "rows": [[str(r.curso), CAT[r.category], str(r.en_nodes), str(r.en_children), f(r.children_used_mean,1), f"{r.children_used_mean/r.en_children:.0%}", f(r.transitions_used_mean,0), f"{r.transitions_used_mean/r.en_transitions:.0%}", f"{r.acc_es:.0f} / {r.acc_en:.0f} (at {r.acc_tr:.0f})"] for r in nmm.itertuples()]}
 # S14 window-2 sensitivity
