@@ -1,5 +1,12 @@
 # L1–L2 semantic fluency networks in Spanish EFL children: analysis code
 
+[![R ≥ 4.3](https://img.shields.io/badge/R-%E2%89%A5%204.3-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
+[![Python ≥ 3.10](https://img.shields.io/badge/Python-%E2%89%A5%203.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Node.js ≥ 18](https://img.shields.io/badge/Node.js-%E2%89%A5%2018-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Code licence: MIT](https://img.shields.io/badge/code%20licence-MIT-yellow)](LICENSE)
+[![Data DOI](https://img.shields.io/badge/data%20DOI-10.71486%2Fnf65--z469-blue)](https://doi.org/10.71486/nf65-z469)
+[![Data licence: CC BY 4.0](https://img.shields.io/badge/data%20licence-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
+
 Analysis code for
 
 > Suárez-Coalla, P., Esteban Saster, C., Pérez-Litago, U., & Galán, J. M. *Spanish children's L2
