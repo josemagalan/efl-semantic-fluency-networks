@@ -22,12 +22,12 @@
 #       S1 AoA Moreno (concept-level, same norm both languages, 1–7 ratings)
 #       S2 language-native AoA: Spanish words Alonso, English words Glasgow
 #          (Scott et al., 2019), each z-scored within its full norm
-#   * Writes token-level norms, a source/scale table and a coverage table.
+#   * Writes token-level norms and a source/scale table (coverage: 02_clean_corpus.R).
 #
 # Inputs : data/derived/responses_long_one_word_per_row.csv, data/manual_en_es.csv,
 #          norm values in data/norms_used/ (00c_extract_norms.R)
 # Outputs: outputs/norms_token_level.csv, norms_sources.csv,
-#          norms_coverage.csv, norms_english_concept_choice.csv
+#          norms_english_concept_choice.csv
 # =============================================================================
 
 suppressMessages(library(tidyverse))
@@ -170,26 +170,7 @@ sources <- tribble(
 )
 write_csv(sources, file.path(out_dir, "norms_sources.csv"))
 
-coverage <- tokens |>
-  group_by(language, category) |>
-  summarise(n_tokens = n(),
-            mapped_to_concept = mean(map_source != "unmapped"),
-            aoa_alonso = mean(!is.na(aoa_alonso)),
-            freq_subtlex = mean(!is.na(freq_subtlex)),
-            fam_moreno = mean(!is.na(fam_moreno)),
-            typ_moreno = mean(!is.na(typ_moreno)),
-            aoa_moreno_S1 = mean(!is.na(aoa_moreno)),
-            aoa_native_S2 = mean(!is.na(aoa_native_z)),
-            .groups = "drop")
-coverage <- bind_rows(coverage,
-  tokens |> group_by(language) |>
-    summarise(category = "all", n_tokens = n(),
-              mapped_to_concept = mean(map_source != "unmapped"),
-              aoa_alonso = mean(!is.na(aoa_alonso)), freq_subtlex = mean(!is.na(freq_subtlex)),
-              fam_moreno = mean(!is.na(fam_moreno)), typ_moreno = mean(!is.na(typ_moreno)),
-              aoa_moreno_S1 = mean(!is.na(aoa_moreno)), aoa_native_S2 = mean(!is.na(aoa_native_z)),
-              .groups = "drop")) |>
-  mutate(across(where(is.double) & !n_tokens, \(x) round(x, 3)))
-write_csv(coverage, file.path(out_dir, "norms_coverage.csv"))
+# Norm coverage (Table S2) is computed in 02_clean_corpus.R, on the analysed
+# responses (after removing repetitions and excluded responses).
 
 message("01_norms.R done: ", nrow(tokens), " tokens")

@@ -24,7 +24,7 @@ T["S1"] = {"title": "Lexical norms: sources, scales and assignment to responses.
            "rows": s.astype(str).values.tolist()}
 # S2 coverage
 c = pd.read_csv(f"{O}/norms_coverage.csv")
-T["S2"] = {"title": "Proportion of response tokens with a value for each norm, by language and category.", "cols": ["Language", "Category", "Tokens", "Mapped to concept", "AoA", "Frequency", "Familiarity / typicality", "AoA S1", "AoA S2"],
+T["S2"] = {"title": "Proportion of analysed response tokens (after cleaning; Table S3) with a value for each norm, by language and category.", "cols": ["Language", "Category", "Tokens", "Mapped to concept", "AoA", "Frequency", "Familiarity / typicality", "AoA S1", "AoA S2"],
            "rows": [[LANG[r.language], CAT.get(r.category, "All"), str(r.n_tokens), f(r.mapped_to_concept), f(r.aoa_alonso), f(r.freq_subtlex), f(r.fam_moreno), f(r.aoa_moreno_S1), f(r.aoa_native_S2)] for r in c.itertuples()]}
 # S3 cleaning
 cl_ = pd.read_csv(f"{O}/responses_clean.csv")

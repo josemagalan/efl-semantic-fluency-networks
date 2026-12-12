@@ -68,7 +68,7 @@
   ]
  },
  "S2": {
-  "title": "Proportion of response tokens with a value for each norm, by language and category.",
+  "title": "Proportion of analysed response tokens (after cleaning; Table S3) with a value for each norm, by language and category.",
   "cols": [
    "Language",
    "Category",
@@ -84,7 +84,7 @@
    [
     "Spanish",
     "Animals",
-    "1595",
+    "1594",
     "1.00",
     "0.91",
     "0.90",
@@ -95,7 +95,7 @@
    [
     "Spanish",
     "Body parts",
-    "1525",
+    "1522",
     "1.00",
     "0.95",
     "0.94",
@@ -117,7 +117,7 @@
    [
     "Spanish",
     "Clothing",
-    "1260",
+    "1257",
     "1.00",
     "0.87",
     "0.79",
@@ -128,7 +128,7 @@
    [
     "English",
     "Animals",
-    "953",
+    "949",
     "1.00",
     "0.97",
     "0.97",
@@ -139,29 +139,29 @@
    [
     "English",
     "Body parts",
-    "1019",
+    "1010",
+    "1.00",
+    "1.00",
+    "1.00",
     "0.99",
     "0.99",
-    "0.99",
-    "0.98",
-    "0.98",
     "0.91"
    ],
    [
     "English",
     "Fruits & vegetables",
-    "665",
-    "0.99",
+    "658",
+    "1.00",
     "0.95",
     "0.95",
-    "0.95",
-    "0.95",
+    "0.96",
+    "0.96",
     "0.91"
    ],
    [
     "English",
     "Clothing",
-    "790",
+    "777",
     "1.00",
     "0.99",
     "0.97",
@@ -172,7 +172,7 @@
    [
     "Spanish",
     "All",
-    "5643",
+    "5636",
     "1.00",
     "0.89",
     "0.87",
@@ -183,7 +183,7 @@
    [
     "English",
     "All",
-    "3427",
+    "3394",
     "1.00",
     "0.98",
     "0.97",

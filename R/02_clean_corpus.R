@@ -21,10 +21,11 @@
 #     repetitions.
 #
 # Inputs : data/derived/responses_long_one_word_per_row.csv, data/norms_used/word_norm_inventory_submitted.csv,
-#          data/manual_en_es.csv
+#          data/manual_en_es.csv, outputs/norms_token_level.csv (01_norms.R)
 # Outputs: outputs/responses_clean.csv,
 #          outputs/review_repetitions_intrusions.csv  (for the team)
 #          outputs/cleaning_summary.csv
+#          outputs/norms_coverage.csv     (Table S2, on the analysed responses)
 # Switch : SEM2L_DROP_INTRUSIONS = "manual" (default: drop the English responses that
 #          manual_en_es.csv marks as non-members or non-words), "none", "vegetables", "all"
 # =============================================================================
@@ -116,4 +117,25 @@ summary_tbl <- tibble(
             sum(types$flag == "manual_flag", na.rm = TRUE),
             sum(types$flag == "not_in_category_norms", na.rm = TRUE)))
 write_csv(summary_tbl, file.path(out_dir, "cleaning_summary.csv"))
+
+# ---- norm coverage on the analysed responses (Table S2) ----------------------
+# 01_norms.R attaches norms to every response (9,070 tokens). Coverage is reported
+# for the responses that enter the analyses, so that Table S2 refers to the same
+# corpus as Table S3 and the models (9,030 tokens with the default drop option).
+norm_tok <- read_csv(file.path(out_dir, "norms_token_level.csv"), show_col_types = FALSE) |>
+  semi_join(clean |> select(task_id, serial_position = serial_position_original),
+            by = c("task_id", "serial_position"))
+stopifnot(nrow(norm_tok) == nrow(clean))
+coverage_of <- function(d) summarise(d,
+  n_tokens = n(),
+  mapped_to_concept = mean(map_source != "unmapped"),
+  aoa_alonso = mean(!is.na(aoa_alonso)), freq_subtlex = mean(!is.na(freq_subtlex)),
+  fam_moreno = mean(!is.na(fam_moreno)), typ_moreno = mean(!is.na(typ_moreno)),
+  aoa_moreno_S1 = mean(!is.na(aoa_moreno)), aoa_native_S2 = mean(!is.na(aoa_native_z)),
+  .groups = "drop")
+coverage <- bind_rows(
+  norm_tok |> group_by(language, category) |> coverage_of(),
+  norm_tok |> group_by(language) |> coverage_of() |> mutate(category = "all", .after = language)) |>
+  mutate(across(where(is.double) & !n_tokens, \(x) round(x, 3)))
+write_csv(coverage, file.path(out_dir, "norms_coverage.csv"))
 message("02_clean_corpus.R done (drop option: ", drop_opt, ")")
